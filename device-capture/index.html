@@ -4,12 +4,12 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <script>if(location.hostname==='www.cableminttools.com'){location.replace('https://cableminttools.com'+location.pathname+location.search+location.hash);}</script>
-<title>CableMint Device Capture | Android Field Documentation — Pro Required</title>
-<meta name="description" content="Explore CableMint Device Capture for Android. Active CableMint Pro access required: scan labels, verify MAC addresses and serial numbers, organize records, and sync with your workspace.">
+<title>CCTV Device Documentation App | CableMint Device Capture</title>
+<meta name="description" content="Document CCTV cameras, access control and network installs. Scan MAC addresses and serial numbers, organize devices by location, and sync to the web. Android Pro app.">
 <meta name="theme-color" content="#15313c">
 <meta property="og:type" content="website">
-<meta property="og:title" content="CableMint Device Capture — Capture. Verify. Organize.">
-<meta property="og:description" content="Android device documentation for low-voltage, CCTV and IT field teams. Learn how label capture, project records, offline queueing and web sync work together.">
+<meta property="og:title" content="CableMint Device Capture — Scan Labels. Organize Installs.">
+<meta property="og:description" content="Scan device MAC addresses and serial numbers on site, assign locations, and sync job records to the web. CableMint Pro required.">
 <meta property="og:url" content="https://cableminttools.com/device-capture/">
 <meta property="og:image" content="https://cableminttools.com/hero-v6.png">
 <meta name="twitter:card" content="summary_large_image">
@@ -37,7 +37,7 @@ footer{background:#fff;border-top:1px solid var(--line);padding:32px 0}.footer{d
 @media(prefers-reduced-motion:reduce){*,*:before,*:after{scroll-behavior:auto!important;transition:none!important;transform:none!important}}
 
 /* Clear Pro requirement and a shorter mobile-friendly feature section */
-.pro-requirement{margin-top:24px;background:#fff;border:2px solid #e6ad5c;border-left:7px solid #e6ad5c;border-radius:12px;padding:16px 19px;box-shadow:0 8px 23px rgba(25,50,58,.08)}
+.pro-requirement{margin-top:20px;background:#fff;border:2px solid #e6ad5c;border-left:7px solid #e6ad5c;border-radius:12px;padding:16px 19px;box-shadow:0 8px 23px rgba(25,50,58,.08)}
 .pro-requirement strong{display:block;color:#593d18;font-size:17px;line-height:1.35;margin-bottom:5px}
 .pro-requirement span{display:block;color:#655136;font-size:14px;line-height:1.5}
 .features{grid-template-columns:repeat(2,minmax(0,1fr))}
@@ -46,6 +46,15 @@ section.block{padding:56px 0}
 .faq details[open]{background:#f9fcfa;border-radius:11px;padding:20px}
 @media(max-width:680px){.features{grid-template-columns:1fr}.hero{padding:42px 0 46px}section.block{padding:46px 0}.pro-requirement{padding:13px 14px;margin-top:18px}.pro-requirement strong{font-size:15px}}
 
+.buyer-fit{display:flex;flex-wrap:wrap;gap:8px;margin-top:18px}
+.buyer-fit span{display:inline-flex;align-items:center;background:#f5fffa;border:1px solid #c9e9d8;border-radius:999px;padding:6px 11px;font-size:12px;font-weight:800;color:#225a45}
+.hero-price{font-size:16px!important;margin-top:15px!important;color:#163c34!important;font-weight:850}
+.hero-price small{display:block;margin-top:3px;color:#526574;font-size:12px;font-weight:500}
+.pro-requirement a{font-weight:850;text-decoration:underline;text-underline-offset:2px;color:#276449}
+.job-example{background:#fff;border:1px solid var(--line);border-radius:18px;padding:28px;max-width:860px;margin:0 auto;box-shadow:0 7px 24px rgba(17,52,64,.045)}
+.job-example h3{font-size:22px;margin:0 0 9px}.job-example p{margin:0;color:var(--muted)}
+.job-example ol{margin:19px 0 0;padding-left:21px;display:grid;gap:9px}.job-example li{padding-left:4px}
+@media(max-width:680px){.buyer-fit{margin-top:15px}.job-example{padding:20px}.hero-price{font-size:15px!important}}
 /* Device Capture real-app demo and accessible screenshot gallery */
 .demo-wrap{width:min(100%,355px);margin-inline:auto}
 .demo-topline{display:flex;justify-content:center;gap:8px;flex-wrap:wrap;margin:0 0 12px}
@@ -75,13 +84,15 @@ section.block{padding:56px 0}
 </head>
 <body>
 <a class="skip" href="#main">Skip to content</a>
-<header><nav class="wrap nav" aria-label="Main navigation"><a class="brand" href="/" aria-label="CableMint Tools home"><img src="/logo.png" alt="">CableMint Tools</a><div class="navlinks"><a href="/">Home</a><a href="/field-tools/">Field Tools</a><a href="/store/">Digital Downloads</a><a class="navcta" href="/field-tools/">Open Workspace</a></div></nav></header>
+<header><nav class="wrap nav" aria-label="Main navigation"><a class="brand" href="/" aria-label="CableMint Tools home"><img src="/logo.png" alt="">CableMint Tools</a><div class="navlinks"><a href="/">Home</a><a href="/field-tools/">Field Tools</a><a href="/store/">Digital Downloads</a><a class="navcta" href="/pricing/" data-app-cta="nav_pricing">See Pro pricing</a></div></nav></header>
 <main id="main">
 <section class="hero" aria-labelledby="hero-title"><div class="wrap hero-grid">
-<div><div class="eyebrow"><span class="dot" aria-hidden="true"></span> Now on Google Play • Pro required</div><h1 id="hero-title">Device details, <em>captured in the field.</em></h1><p>Meet CableMint Device Capture: an Android app for low-voltage, security, and IT technicians who need reliable device records without juggling loose photos and notes.</p>
-<div class="pro-requirement" role="note"><strong>Active CableMint Pro account required</strong><span>Device Capture is a Pro-only Android app. A free CableMint account alone does not unlock device capture or syncing inside the Android app.</span></div>
-<a class="demo-inline" href="#demo">Watch the 27-second demo ↓</a><div class="actions"><a class="btn primary" href="https://play.google.com/store/apps/details?id=com.cableminttools.devicecapture" target="_blank" rel="noopener noreferrer" data-app-cta="play_download_top" aria-label="Get CableMint Device Capture on Google Play">Get it on Google Play ↗</a><a class="btn secondary" href="/pricing/" data-app-cta="pricing_top">View Pro plans</a></div>
-<p class="statusnote">Available on Google Play. An active CableMint Pro account is required to use the Android app. Availability may vary by country or device.</p>
+<div><div class="eyebrow"><span class="dot" aria-hidden="true"></span> Android app for low-voltage installers</div><h1 id="hero-title">Scan device labels. <em>Know what went where.</em></h1><p>Document CCTV cameras, access control readers and network equipment while you install. Scan a label, verify its MAC address or serial number, save the device under its project and room, and sync records to the web workspace.</p>
+<div class="buyer-fit" aria-label="Designed for"><span>CCTV &amp; security</span><span>Access control</span><span>Networking &amp; low voltage</span></div>
+<div class="pro-requirement" role="note"><strong>Device Capture requires CableMint Pro</strong><span>Subscribe on the CableMint website, install the Android app from Google Play, then sign in. A free account does not unlock scanning or sync in the Android app. <a href="#how-it-works">See the three steps</a>.</span></div>
+<p class="hero-price">From $4.99/month or $39/year <small>Software subscription. No physical equipment included.</small></p>
+<div class="actions"><a class="btn primary" href="/pricing/" data-app-cta="pricing_top">View Pro plans &amp; subscribe</a><a class="btn secondary" href="#demo" data-app-cta="watch_demo_top">Watch 27-second demo</a></div>
+<p class="statusnote">Already subscribed? <a href="https://play.google.com/store/apps/details?id=com.cableminttools.devicecapture" target="_blank" rel="noopener noreferrer" data-app-cta="play_download_top" style="color:#087b55;text-decoration:underline;font-weight:900">Get the Android app on Google Play ↗</a>. Device and country availability may vary.</p>
 </div>
 <div class="demo-wrap" id="demo" aria-label="Actual Device Capture app demonstration"><div class="demo-topline"><span class="demo-tag">27-second app demo</span><span class="demo-tag">Synthetic test data</span></div><div class="demo-phone"><video id="app-demo-video" muted autoplay playsinline loop controls preload="metadata" poster="/device-capture/media/poster.jpg" aria-label="CableMint Device Capture demo: scan, verify, save, and sync">
 <source src="/device-capture/media/personal-demo.mp4" type="video/mp4">
@@ -107,8 +118,10 @@ Your browser does not support embedded videos. <a href="/device-capture/media/pe
 <article class="feature"><span class="glyph" aria-hidden="true">↻</span><h3>Keep working offline</h3><p>Queue captures without a connection and sync when you reconnect.</p></article>
 <article class="feature"><span class="glyph" aria-hidden="true">⇄</span><h3>Sync to the web workspace</h3><p>Review your saved project records from CableMint's web workspace and get duplicate warnings.</p></article></div></div></section>
 
-<section class="bottomcta"><div class="wrap cta-grid"><div><h2>Make your next installation easier to document.</h2><p>Download CableMint Device Capture from Google Play, then sign in with an active CableMint Pro account to use the Android app. Not subscribed yet? Review the Pro plans first.</p><div class="sub">The Android app requires Pro access. Free online calculators remain separate and available on the web.</div></div><div class="actions"><a class="btn light" href="https://play.google.com/store/apps/details?id=com.cableminttools.devicecapture" target="_blank" rel="noopener noreferrer" data-app-cta="play_download_bottom">Get it on Google Play ↗</a><a class="btn light" href="/pricing/" data-app-cta="pricing_bottom">Pro plans</a></div></div></section>
+<section class="block" id="how-it-works"><div class="wrap"><div class="sectiontitle"><span class="small">FROM INSTALL TO HANDOFF</span><h2>A simpler way to document a job.</h2><p>No need to hunt through photos and spreadsheets to find which device was installed in which room.</p></div><div class="job-example"><h3>Example: documenting a CCTV installation</h3><p>As each camera goes up, keep the important identification and location details together:</p><ol><li><strong>Capture:</strong> Scan the camera label; review and correct the MAC address or serial number before saving.</li><li><strong>Organize:</strong> Assign the project, building, floor, room and device type.</li><li><strong>Sync:</strong> Save in the field, queue records when offline, and review them in the CableMint web workspace once connected.</li></ol></div></div></section>
+<section class="bottomcta"><div class="wrap cta-grid"><div><h2>Spend less time typing device details.</h2><p>Start with CableMint Pro at $4.99/month or $39/year. Then download Device Capture from Google Play and sign in to document your next low-voltage installation.</p><div class="sub">Android Device Capture requires an active Pro subscription. Free web calculators are separate.</div></div><div class="actions"><a class="btn light" href="/pricing/" data-app-cta="pricing_bottom">View Pro plans</a><a class="btn light" href="https://play.google.com/store/apps/details?id=com.cableminttools.devicecapture" target="_blank" rel="noopener noreferrer" data-app-cta="play_download_bottom">Google Play ↗</a></div></div></section>
 <section class="block"><div class="wrap"><div class="sectiontitle"><span class="small">QUESTIONS</span><h2>Good to know.</h2></div><div class="faq">
+<details><summary>How do I start using Device Capture?</summary><p>First, sign in or create a CableMint account and <a href="/pricing/" style="color:#08764e;text-decoration:underline">choose a Pro subscription</a>. Then install Device Capture from Google Play and sign in with the same account.</p></details>
 <details><summary>Where can I download the Android app?</summary><p>Get CableMint Device Capture from <a href="https://play.google.com/store/apps/details?id=com.cableminttools.devicecapture" target="_blank" rel="noopener noreferrer" style="color:#08764e;text-decoration:underline">Google Play</a>. You need an active CableMint Pro account to use it. If you cannot open the listing, check your Google Play country and device compatibility.</p></details>
 <details open><summary>Do I need Pro to use Device Capture?</summary><p><strong>Yes. Active CableMint Pro access is required for the Android app.</strong> A free account alone is not enough. See <a href="/pricing/" style="color:#08764e;text-decoration:underline">Pro pricing and plans</a> to get started.</p></details>
 <details><summary>Does it work without service?</summary><p>Device Capture supports an offline queue for captured records. When a connection returns, queued changes can sync to the web workspace.</p></details>
