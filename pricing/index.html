@@ -3,8 +3,10 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Pricing | CableMint Tools</title>
-<meta name="description" content="CableMint Field Tools pricing.">
+<title>CableMint Pro Pricing | Device Capture &amp; Field Tools</title>
+<meta name="description" content="CableMint Pro starts at $4.99/month or $39/year. Includes Android Device Capture for low-voltage equipment records plus premium web workspace features.">
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-R5K0LXZLD9"></script>
+<script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments)}gtag('js',new Date());gtag('config','G-R5K0LXZLD9');</script>
 <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
 <style>
 :root{--ink:#152733;--green:#18b979;--bg:#f4f7f6;--line:#dce6e1;--muted:#63717a}
@@ -21,11 +23,11 @@
 <style>.cm-account-nav{display:flex;justify-content:flex-end;align-items:center;gap:10px;padding:10px max(4%,calc((100% - 960px)/2));background:#fff;border-bottom:1px solid #dce6e1;font-family:Arial,Helvetica,sans-serif}.cm-account-nav a{text-decoration:none;font-size:14px;font-weight:800;color:#152733;border:1px solid #b7d2c4;border-radius:9px;padding:8px 13px}.cm-account-nav a:last-child{background:#138756;border-color:#138756;color:#fff}@media(max-width:600px){.cm-account-nav{padding:10px 4%}.cm-account-nav a{font-size:13px;padding:8px 10px}}</style>
 </head>
 <body>
-<nav class="cm-account-nav" aria-label="Account navigation"><a href="/field-tools/?auth=login">Log In</a><a href="/field-tools/?auth=signup">Sign Up Free</a></nav>
+<nav class="cm-account-nav" aria-label="Account navigation"><a href="/field-tools/?auth=login">Log In</a><a href="/field-tools/?auth=signup">Create Account</a></nav>
 <main class="wrap">
 <div class="top"><a href="/">← CableMint Tools</a></div>
-<h1>CableMint Field Tools Pricing</h1>
-<p class="muted">Practical tools for low-voltage, networking, security, and IT field work.</p><p class="muted"><strong>Digital software only:</strong> CableMint Field Tools Pro is an online software subscription. No physical product is included or shipped.</p>
+<h1>CableMint Pro Pricing</h1>
+<p class="muted">Pro powers the <a href="/device-capture/" style="color:#09835b;font-weight:850">Android Device Capture app</a> and premium CableMint web workspace tools for low-voltage, CCTV, security and network technicians.</p><p class="muted"><strong>Digital software only:</strong> CableMint Pro is an online software subscription. No physical product is included or shipped.</p>
 
 <div class="plans">
 <section class="card">
@@ -37,6 +39,7 @@
 <li>Installable PWA access</li>
 <li>No account required</li>
 </ul>
+<p class="muted"><strong>Android Device Capture is not part of the Free tier.</strong></p>
 <a class="btn secondary" href="/field-tools/" style="display:inline-block;text-decoration:none">Open Free Tools</a>
 </section>
 
@@ -45,6 +48,7 @@
 <div class="price">$4.99/month</div>
 <p><strong>or $39/year</strong></p>
 <ul class="features">
+<li><strong>Android Device Capture:</strong> scan device labels, verify MAC addresses and serial numbers, and save project/location records</li>
 <li>Unlimited saved projects</li>
 <li>PDF job reports</li>
 <li>Company branding</li>
@@ -69,7 +73,7 @@
 <p class="muted" style="margin:10px 0 0">By subscribing, you agree to the Terms of Service. Please review our Privacy Policy and Refund Policy before checkout.</p>
 </div>
 
-<div class="note"><strong>Live billing:</strong> CableMint Pro subscriptions are processed securely through Dodo Payments. Sign in to your CableMint account before subscribing so Pro access can be matched automatically.</div>
+<div class="note"><strong>Getting started:</strong> Create a CableMint account or sign in, choose a Pro plan, then install <a href="https://play.google.com/store/apps/details?id=com.cableminttools.devicecapture" target="_blank" rel="noopener noreferrer" style="font-weight:850;color:#645018">Device Capture from Google Play</a> and sign in with the same account. Pro subscriptions are processed securely through Dodo Payments.</div>
 </main>
 
 <script>
@@ -106,6 +110,10 @@ async function openCheckout(plan){
       throw new Error(data.error || "Unable to start checkout.");
     }
 
+    if(typeof gtag === "function"){
+      const amount = plan === "annual" ? 39 : 4.99;
+      gtag("event","begin_checkout",{currency:"USD",value:amount,items:[{item_id:"cablemint_pro_"+plan,item_name:"CableMint Pro "+plan,price:amount,quantity:1}]});
+    }
     window.location.href = data.checkout_url;
   }catch(error){
     alert(error.message || "Unable to start checkout. Please try again.");
