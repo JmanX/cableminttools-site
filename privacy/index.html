@@ -38,6 +38,9 @@ h2{margin-top:30px}
 <h2>Camera, barcode, OCR, and photo handling</h2>
 <p>CableMint Device Capture may request access to your camera or photo library so you can scan equipment labels and attach project evidence. Device-label images used for barcode/OCR recognition are intended for temporary processing and are not uploaded or retained as cloud project photos unless you explicitly choose to save or upload an image through a feature that stores project evidence. Gap/Punch List photos that you choose to save are uploaded to private cloud storage associated with your account and project.</p>
 
+<p>Device Capture uses Google ML Kit to read barcodes and text on your device. ML Kit does not send scan images or the resulting barcode and text values to Google. It sends technical and usage measurements to Google over HTTPS, including device and app information, an installation identifier, scanner settings, timing, errors and feature-use events. Automatic barcode zoom can also send a scan-session identifier, changes in zoom level and the coordinates of a possible barcode. Google uses these measurements to diagnose, maintain and improve ML Kit and detect misuse. CableMint syncs the equipment details you save and the Gap photos you choose to save as project evidence.</p>
+<p>See <a href="https://developers.google.com/ml-kit/terms">Google ML Kit Terms &amp; Privacy</a> and the <a href="https://policies.google.com/privacy">Google Privacy Policy</a>.</p>
+
 <h2>How we use information</h2>
 <p>We use information to provide account access, sync project data, store and retrieve project records and files, generate reports, provide subscription features, support users, troubleshoot problems, prevent abuse, secure the Services, and improve CableMint Tools.</p>
 
