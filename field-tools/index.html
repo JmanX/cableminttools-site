@@ -2,6 +2,18 @@
 <html lang="en">
 <head>
 <meta charset="UTF-8">
+<meta name="referrer" content="no-referrer">
+<script>
+(() => {
+  const fragment = new URLSearchParams(location.hash.slice(1));
+  if (fragment.get('type') === 'recovery') {
+    history.replaceState(null, '', location.pathname);
+    const origin = location.hostname === 'www.cableminttools.com' ? 'https://cableminttools.com' : location.origin;
+    location.replace(origin + '/android/recover/#' + fragment.toString());
+    document.write('<plaintext hidden>');
+  }
+})();
+</script>
 <script>if(location.hostname==='www.cableminttools.com'){location.replace('https://cableminttools.com'+location.pathname+location.search+location.hash);}</script>
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <title>CableMint Field Tools</title>
@@ -12,6 +24,7 @@
 <link rel="icon" href="../logo.png">
 <link rel="apple-touch-icon" href="../logo.png">
 <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+<script src="./password-controls.js?v=20261201-password"></script>
 <script src="https://cdn.jsdelivr.net/npm/jspdf@2.5.1/dist/jspdf.umd.min.js"></script>
 <script src="https://cdn.jsdelivr.net/npm/jspdf-autotable@3.8.4/dist/jspdf.plugin.autotable.min.js"></script>
 <script async src="https://www.googletagmanager.com/gtag/js?id=G-R5K0LXZLD9"></script>
@@ -47,6 +60,7 @@ footer{padding:26px 0;text-align:center;color:var(--muted);font-size:13px}
 .cm-device-crosspromo p{color:#4e6768;font-size:13px;margin:4px 0 0}
 .cm-device-crosspromo a{background:#147c58;color:#fff;display:inline-flex;align-items:center;justify-content:center;min-height:42px;padding:10px 14px;border-radius:9px;font-size:13px;font-weight:900;white-space:nowrap}
 @media(max-width:670px){.cm-device-crosspromo .inside{display:block}.cm-device-crosspromo a{margin-top:13px;white-space:normal}}
+[hidden]{display:none!important}
 </style>
 </head>
 <body>
@@ -55,30 +69,38 @@ footer{padding:26px 0;text-align:center;color:var(--muted);font-size:13px}
 <main><div class="wrap">
 <div class="accountbar" id="accountBar">
 <div class="accountleft"><div class="accounttitle">CableMint Account <span id="proChip"></span></div><div class="accountmeta" id="accountMeta">Not signed in · Free access</div></div>
-<div class="accountactions"><button id="accountToggle" class="acctsecondary" type="button">Sign In / Create Account</button><button id="installBtn" class="installbtn" type="button">Install App</button><a id="upgradeBtn" class="acctprimary" href="/pricing/">Upgrade to Pro</a><button id="signOutBtn" class="acctsecondary" type="button" style="display:none">Sign Out</button></div>
-<div class="authform" id="authForm" style="flex-basis:100%">
+<div class="accountactions"><button id="accountToggle" class="acctsecondary" type="button">Sign In / Create Account</button><button id="installBtn" class="installbtn" type="button">Install App</button><a id="upgradeBtn" class="acctprimary" href="/pricing/">Upgrade to Pro</a><button id="accountSecurityBtn" class="acctsecondary" type="button" hidden>Account security</button><button id="signOutBtn" class="acctsecondary" type="button" style="display:none">Sign Out</button></div>
+<form class="authform" id="authForm" style="flex-basis:100%">
 <div class="authgrid">
-<div class="field"><label>Email</label><input id="authEmail" type="email" autocomplete="email" placeholder="you@example.com"></div>
-<div class="field"><label for="authPassword">Password</label><div class="passwordwrap"><input id="authPassword" type="password" autocomplete="current-password" minlength="6" placeholder="6+ characters"><button id="authPasswordToggle" class="passwordtoggle" type="button" aria-label="Show password" aria-pressed="false" aria-controls="authPassword">Show</button></div></div>
-<button id="signInBtn" class="acctprimary" type="button">Sign In</button>
+<div class="field"><label for="authEmail">Email</label><input id="authEmail" type="email" autocomplete="username" placeholder="you@example.com" required></div>
+<div class="field" id="signInCredentials"><label for="authPassword">Password</label><div class="passwordwrap"><input id="authPassword" type="password" autocomplete="current-password"><button id="authPasswordToggle" class="passwordtoggle" type="button" aria-label="Show password" aria-pressed="false" aria-controls="authPassword">Show</button></div></div>
+<div class="field" id="registrationCredentials" hidden>
+  <label for="signUpPassword">New password</label>
+  <div class="passwordwrap"><input id="signUpPassword" type="password" autocomplete="new-password" aria-describedby="registrationHelp"><button id="signUpPasswordToggle" class="passwordtoggle" type="button" aria-label="Show new password" aria-pressed="false" aria-controls="signUpPassword">Show</button></div>
+  <small id="registrationHelp">Use at least 15 characters and no more than 72 UTF-8 bytes. Spaces and Unicode are allowed.</small>
+</div>
+<button id="signInBtn" class="acctprimary" type="submit">Sign In</button>
 <button id="signUpBtn" class="acctsecondary" type="button">Create Account</button>
 </div><div class="authaux"><button id="forgotPasswordBtn" type="button">Forgot password?</button></div>
 <div class="authmsg" id="authMsg" role="status">Use the same email address you use at Dodo checkout so Pro access can be matched automatically.</div>
-</div>
-<div class="authform" id="resetRequestForm" style="flex-basis:100%">
+</form>
+<form class="authform" id="resetRequestForm" style="flex-basis:100%">
 <h2 style="font-size:22px;margin:0 0 8px">Reset your CableMint password</h2>
 <p class="recoverynote">Enter the email for your CableMint account. We'll email you a secure link to choose a new password.</p>
 <div class="field"><label for="resetRequestEmail">Account email address</label><input id="resetRequestEmail" type="email" autocomplete="email" inputmode="email" placeholder="you@example.com" required></div>
-<div class="recoveryactions"><button id="resetRequestSubmit" class="confirm" type="button">Send reset link</button><button id="resetRequestCancel" class="cancel" type="button">Back to Sign In</button></div>
+<div class="recoveryactions"><button id="resetRequestSubmit" class="confirm" type="submit">Send reset link</button><button id="resetRequestCancel" class="cancel" type="button">Back to Sign In</button></div>
 <div class="authmsg" id="resetRequestMsg" role="status"></div>
-</div>
-<div class="authform" id="recoveryForm" style="flex-basis:100%">
-  <h2 style="font-size:20px;margin-bottom:8px">Set a new password</h2>
-  <p class="recoverynote">Enter a new password for your CableMint Tools account.</p>
-  <div class="field"><label for="recoveryPassword">New password</label><div class="passwordwrap"><input id="recoveryPassword" type="password" autocomplete="new-password" minlength="8" placeholder="At least 8 characters"><button id="recoveryPasswordToggle" class="passwordtoggle" type="button" aria-label="Show new password" aria-pressed="false" aria-controls="recoveryPassword">Show</button></div></div>
-  <div class="recoveryactions"><button id="recoveryUpdate" class="confirm" type="button">Update password</button><button id="recoveryCancel" class="cancel" type="button">Cancel</button></div>
-  <div class="authmsg" id="recoveryMsg" role="status"></div>
-</div>
+</form>
+<section id="accountSecurity" style="flex-basis:100%" hidden>
+  <h2>Change password</h2>
+  <form id="passwordChangeForm">
+    <div class="field"><label for="currentPassword">Current password</label><input id="currentPassword" type="password" autocomplete="current-password" required></div>
+    <div class="field"><label for="nextPassword">New password</label><input id="nextPassword" type="password" autocomplete="new-password" aria-describedby="changeHelp" required></div>
+    <p id="changeHelp">Use at least 15 characters and no more than 72 UTF-8 bytes. Spaces and Unicode are allowed.</p>
+    <button id="passwordChangeSubmit" class="acctprimary" type="submit">Change password</button>
+  </form>
+  <p id="accountSecurityMsg" role="status"></p>
+</section>
 </div>
 <div class="viewtoggle" role="tablist" aria-label="Field Tools sections">
   <button class="viewbtn active" id="calculatorsViewBtn" data-view="calculators" type="button">Calculators<small>Free field tools</small></button>
@@ -359,6 +381,7 @@ let currentGapFilter='open';
 async function refreshAccount(){
   const {data:{user}}=await sb.auth.getUser();
   currentUser=user||null;
+  $('accountSecurityBtn').hidden=!user;
   if(user)$('authForm').classList.remove('show');
   currentIsPro=false;
   const meta=$('accountMeta'),chip=$('proChip'),toggle=$('accountToggle'),out=$('signOutBtn'),upgrade=$('upgradeBtn');
@@ -393,52 +416,6 @@ async function refreshAccount(){
   refreshCaptureAccess();
   await Promise.all([renderSaved(),refreshGapList()]);
 }
-$('authPasswordToggle').addEventListener('click',()=>{const input=$('authPassword'),button=$('authPasswordToggle'),visible=input.type==='password';input.type=visible?'text':'password';button.textContent=visible?'Hide':'Show';button.setAttribute('aria-label',visible?'Hide password':'Show password');button.setAttribute('aria-pressed',String(visible));});
-$('recoveryPasswordToggle').addEventListener('click',()=>{const input=$('recoveryPassword'),button=$('recoveryPasswordToggle'),visible=input.type==='password';input.type=visible?'text':'password';button.textContent=visible?'Hide':'Show';button.setAttribute('aria-label',visible?'Hide new password':'Show new password');button.setAttribute('aria-pressed',String(visible));});
-function showResetRequest(prefill=''){
-  $('authForm').classList.remove('show');
-  $('recoveryForm').classList.remove('show');
-  $('resetRequestForm').classList.add('show');
-  if(prefill)$('resetRequestEmail').value=prefill;
-  $('resetRequestMsg').textContent='';
-  $('accountBar').scrollIntoView({block:'start'});
-  $('resetRequestEmail').focus({preventScroll:true});
-}
-$('forgotPasswordBtn').addEventListener('click',()=>showResetRequest($('authEmail').value.trim()));
-$('resetRequestEmail').addEventListener('keydown',e=>{if(e.key==='Enter')$('resetRequestSubmit').click();});
-$('resetRequestSubmit').addEventListener('click',async()=>{
-  const input=$('resetRequestEmail'),button=$('resetRequestSubmit');
-  const email=input.value.trim();input.value=email;
-  if(!email||!input.checkValidity()){$('resetRequestMsg').textContent='Enter a valid email address.';input.focus();return;}
-  button.disabled=true;$('resetRequestMsg').textContent='Sending password reset link…';
-  try{
-    const {error}=await sb.auth.resetPasswordForEmail(email,{redirectTo:'https://www.cableminttools.com/field-tools/'});
-    $('resetRequestMsg').textContent=error?'Unable to send the link: '+error.message:'If this account exists, a reset link has been sent. Check your inbox and spam folder.';
-  }catch(e){$('resetRequestMsg').textContent='Unable to request a reset link right now. Please try again.';}
-  finally{button.disabled=false;}
-});
-$('resetRequestCancel').addEventListener('click',()=>{
-  $('resetRequestForm').classList.remove('show');$('authForm').classList.add('show');
-  $('authEmail').value=$('resetRequestEmail').value.trim();
-  const u=new URL(window.location.href);u.searchParams.set('auth','login');
-  history.replaceState(null,'',u.pathname+u.search+u.hash);
-});
-$('recoveryUpdate').addEventListener('click',async()=>{
-  const password=$('recoveryPassword').value;
-  if(password.length<8){$('recoveryMsg').textContent='Use at least 8 characters.';return;}
-  $('recoveryUpdate').disabled=true;
-  $('recoveryMsg').textContent='Updating password…';
-  const {error}=await sb.auth.updateUser({password});
-  $('recoveryUpdate').disabled=false;
-  if(error){$('recoveryMsg').textContent=error.message;return;}
-  $('recoveryPassword').value='';
-  $('recoveryForm').classList.remove('show');
-  await sb.auth.signOut();
-  $('authForm').classList.add('show');
-  $('authMsg').textContent='Password updated successfully. Sign in using your new password.';
-});
-$('recoveryCancel').addEventListener('click',async()=>{$('recoveryForm').classList.remove('show');$('recoveryPassword').value='';await sb.auth.signOut();});
-$('accountToggle').addEventListener('click',()=>{$('resetRequestForm').classList.remove('show');$('authForm').classList.toggle('show');});
 function reviewReturnTarget(){
  const raw=new URLSearchParams(window.location.search).get('return');
  if(!raw)return null;
@@ -449,50 +426,171 @@ function reviewReturnTarget(){
  }catch(e){}
  return null;
 }
-$('signInBtn').addEventListener('click',async()=>{
-  $('authMsg').textContent='Signing in…';
-  const {error}=await sb.auth.signInWithPassword({email:$('authEmail').value.trim(),password:$('authPassword').value});
-  if(error){$('authMsg').textContent=error.message;return}
-  $('authMsg').textContent='Signed in.';
+const {newPasswordProblem} = window.CableMintPasswordControls;
+const authOrigin = location.hostname === 'www.cableminttools.com' ? 'https://cableminttools.com' : location.origin;
+
+function bindPasswordToggle(field, control, label) {
+  $(control).addEventListener('click', () => {
+    const input = $(field), button = $(control), visible = input.type === 'password';
+    input.type = visible ? 'text' : 'password';
+    button.textContent = visible ? 'Hide' : 'Show';
+    button.setAttribute('aria-label', (visible ? 'Hide ' : 'Show ') + label);
+    button.setAttribute('aria-pressed', String(visible));
+  });
+}
+bindPasswordToggle('authPassword', 'authPasswordToggle', 'password');
+bindPasswordToggle('signUpPassword', 'signUpPasswordToggle', 'new password');
+
+function showAuth(mode = 'login') {
+  $('resetRequestForm').classList.remove('show');
+  $('authForm').classList.add('show');
+  const signup = mode === 'signup';
+  $('signInCredentials').hidden = signup;
+  $('registrationCredentials').hidden = !signup;
+  $('forgotPasswordBtn').hidden = signup;
+  $('signUpBtn').type = signup ? 'submit' : 'button';
+  $('signInBtn').type = signup ? 'button' : 'submit';
+  $('signUpBtn').textContent = signup ? 'Create Account' : 'Create an account';
+  $('signInBtn').textContent = signup ? 'Back to Sign In' : 'Sign In';
+  $('authMsg').textContent = '';
+  $('authPassword').value = '';
+  $('signUpPassword').value = '';
+}
+
+$('signInBtn').addEventListener('click', event => {
+  if (!$('registrationCredentials').hidden) { event.preventDefault(); showAuth(); }
+});
+$('signUpBtn').addEventListener('click', event => {
+  if ($('registrationCredentials').hidden) { event.preventDefault(); showAuth('signup'); }
+});
+$('accountToggle').addEventListener('click', () => {
+  if ($('authForm').classList.contains('show')) $('authForm').classList.remove('show');
+  else showAuth();
+});
+
+function showResetRequest() {
   $('authForm').classList.remove('show');
-  const returnToReview=reviewReturnTarget();
-  if(returnToReview){window.location.assign(returnToReview);return;}
+  $('authPassword').value = '';
+  $('signUpPassword').value = '';
+  $('resetRequestForm').classList.add('show');
+  $('resetRequestEmail').value = $('authEmail').value.trim();
+  $('resetRequestMsg').textContent = '';
+  $('accountBar').scrollIntoView({block:'start'});
+  $('resetRequestEmail').focus({preventScroll:true});
+}
+$('forgotPasswordBtn').addEventListener('click', showResetRequest);
+$('resetRequestCancel').addEventListener('click', () => {
+  $('authEmail').value = $('resetRequestEmail').value.trim();
+  showAuth();
+});
+$('resetRequestForm').addEventListener('submit', async event => {
+  event.preventDefault();
+  const button = $('resetRequestSubmit'), email = $('resetRequestEmail').value.trim();
+  if (button.disabled || !email) return;
+  button.disabled = true;
+  $('resetRequestMsg').textContent = 'Requesting a reset email…';
+  try {
+    const {error} = await sb.auth.resetPasswordForEmail(email, {redirectTo:authOrigin + '/android/recover/'});
+    $('resetRequestMsg').textContent = error ? authError(error, 'Could not request a reset link. Please try again.') :
+      'If this account exists, a reset link has been sent. Check your inbox and spam folder.';
+  } catch {
+    $('resetRequestMsg').textContent = 'Could not request a reset link. Check your connection and try again.';
+  } finally { button.disabled = false; }
+});
+
+function authError(error, fallback) {
+  return error?.status === 429 ? 'Too many requests. Wait before trying again.' : fallback;
+}
+
+$('authForm').addEventListener('submit', async event => {
+  event.preventDefault();
+  const signup = !$('registrationCredentials').hidden;
+  const button = $(signup ? 'signUpBtn' : 'signInBtn');
+  const field = $(signup ? 'signUpPassword' : 'authPassword');
+  const email = $('authEmail').value.trim(), password = field.value;
+  if (button.disabled || !email) return;
+  const problem = signup ? newPasswordProblem(password) : !password ? 'Enter your password.' : null;
+  if (problem) { $('authMsg').textContent = problem; return; }
+  button.disabled = true;
+  $('authMsg').textContent = signup ? 'Creating account…' : 'Signing in…';
+  try {
+    const {data,error} = signup ? await sb.auth.signUp({email,password,options:{emailRedirectTo:authOrigin + '/field-tools/'}}) :
+      await sb.auth.signInWithPassword({email,password});
+    if (data?.session?.user) {
+      $('authMsg').textContent = 'Signed in.';
+      $('authForm').classList.remove('show');
+      const destination = reviewReturnTarget();
+      if (destination) window.location.assign(destination);
+      else await refreshAccount();
+    } else if (signup && !error) {
+      $('authMsg').textContent = 'Check your email to confirm your account, then sign in.';
+    } else {
+      $('authMsg').textContent = authError(error, signup ? 'Could not create the account. Check your email and password requirements.' :
+        'Could not sign in. Check your email and password.');
+    }
+  } catch { $('authMsg').textContent = 'Could not make the request. Check your connection and try again.'; }
+  finally { button.disabled = false; field.value = ''; }
+});
+
+$('accountSecurityBtn').addEventListener('click', () => {
+  if (!currentUser) return;
+  $('accountSecurity').hidden = !$('accountSecurity').hidden;
+  $('accountSecurityMsg').textContent = '';
+  if ($('accountSecurity').hidden) $('passwordChangeForm').reset();
+});
+$('passwordChangeForm').addEventListener('submit', async event => {
+  event.preventDefault();
+  const userId = currentUser?.id;
+  const button = $('passwordChangeSubmit');
+  if (button.disabled || !userId) return;
+  const currentPassword = $('currentPassword').value, password = $('nextPassword').value;
+  const problem = newPasswordProblem(password);
+  if (problem) { $('accountSecurityMsg').textContent = problem; return; }
+  button.disabled = true;
+  $('accountSecurityMsg').textContent = 'Updating password…';
+  try {
+    const {data:sessionData,error:sessionError} = await sb.auth.getSession();
+    if (sessionError || sessionData.session?.user?.id !== userId) {
+      $('accountSecurityMsg').textContent = 'The account changed. Sign in again to change your password.';
+      return;
+    }
+    const {data,error} = await sb.auth.updateUser({password,current_password:currentPassword});
+    $('accountSecurityMsg').textContent = !error && data.user?.id === userId ? 'Password changed.' :
+      error?.code === 'reauthentication_needed' ? 'Sign out and sign in again before changing your password.' :
+      authError(error, 'Could not change the password. Check your current password and the new password requirements.');
+  } catch { $('accountSecurityMsg').textContent = 'Could not change the password. Check your connection and try again.'; }
+  finally { button.disabled = false; $('passwordChangeForm').reset(); }
+});
+
+function clearPasswords() {
+  $('authPassword').value = '';
+  $('signUpPassword').value = '';
+  $('passwordChangeForm').reset();
+  $('accountSecurity').hidden = true;
+}
+$('signOutBtn').addEventListener('click', async () => {
+  clearPasswords();
+  await sb.auth.signOut();
   await refreshAccount();
 });
-$('signUpBtn').addEventListener('click',async()=>{
-  $('authMsg').textContent='Creating account…';
-  const email=$('authEmail').value.trim(),password=$('authPassword').value;
-  const {data,error}=await sb.auth.signUp({email,password,options:{emailRedirectTo:'https://www.cableminttools.com/field-tools/'}});
-  if(error){$('authMsg').textContent=error.message;return}
-  if(data.session){$('authMsg').textContent='Account created and signed in.';$('authForm').classList.remove('show');await refreshAccount();}
-  else $('authMsg').textContent='Account created. Check your email to confirm your address, then return here and sign in.';
-});
-$('signOutBtn').addEventListener('click',async()=>{await sb.auth.signOut();await refreshAccount()});
-sb.auth.onAuthStateChange(event=>setTimeout(()=>{
-  if(event==='PASSWORD_RECOVERY'){
-    $('authForm').classList.remove('show');
-    $('resetRequestForm').classList.remove('show');
-    $('recoveryForm').classList.add('show');
-    $('recoveryMsg').textContent='Your recovery link is valid. Choose a new password.';
-    $('accountBar').scrollIntoView({block:'start'});
-    $('recoveryPassword').focus({preventScroll:true});
-  }
-  refreshAccount();
-},0));
-refreshAccount();
-const requestedAuthView=new URLSearchParams(window.location.search).get('auth');
-if(requestedAuthView==='forgot'){
-  showResetRequest();
-}else if(requestedAuthView==='login'||requestedAuthView==='signup'){
-  sb.auth.getSession().then(({data:{session}})=>{
-   const returnToReview=reviewReturnTarget();
-   if(session?.user&&returnToReview)window.location.assign(returnToReview);
-   else if(session?.user)$('authForm').classList.remove('show');
-  }).catch(()=>{});
-  $('authForm').classList.add('show');
-  $('authMsg').textContent=requestedAuthView==='signup'?'New to CableMint? Enter an email and password, then select Create Account. You may need to confirm your email.':'Welcome back. Enter your email and password, then select Sign In.';
+window.addEventListener('pagehide', clearPasswords);
+sb.auth.onAuthStateChange(event => setTimeout(() => {
+  if (event === 'SIGNED_OUT') clearPasswords();
+  void refreshAccount();
+}, 0));
+void refreshAccount();
+const requestedAuthView = new URLSearchParams(location.search).get('auth');
+if (requestedAuthView === 'forgot') showResetRequest();
+else if (requestedAuthView === 'login' || requestedAuthView === 'signup') {
+  showAuth(requestedAuthView);
   $('accountBar').scrollIntoView({block:'start'});
   $('authEmail').focus({preventScroll:true});
+  void sb.auth.getSession().then(({data:{session}}) => {
+    if (!session?.user) return;
+    const destination = reviewReturnTarget();
+    if (destination) window.location.assign(destination);
+    else $('authForm').classList.remove('show');
+  }).catch(() => {});
 }
 
 function refreshWorkspaceProjectLabel(){
