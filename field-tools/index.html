@@ -24,7 +24,8 @@
 <link rel="icon" href="../logo.png">
 <link rel="apple-touch-icon" href="../logo.png">
 <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
-<script src="./password-controls.js?v=20261201-password"></script>
+<script src="./password-controls.js"></script>
+<script src="/field-tools/credential-preferences.js"></script>
 <script src="https://cdn.jsdelivr.net/npm/jspdf@2.5.1/dist/jspdf.umd.min.js"></script>
 <script src="https://cdn.jsdelivr.net/npm/jspdf-autotable@3.8.4/dist/jspdf.plugin.autotable.min.js"></script>
 <script async src="https://www.googletagmanager.com/gtag/js?id=G-R5K0LXZLD9"></script>
@@ -61,6 +62,7 @@ footer{padding:26px 0;text-align:center;color:var(--muted);font-size:13px}
 .cm-device-crosspromo a{background:#147c58;color:#fff;display:inline-flex;align-items:center;justify-content:center;min-height:42px;padding:10px 14px;border-radius:9px;font-size:13px;font-weight:900;white-space:nowrap}
 @media(max-width:670px){.cm-device-crosspromo .inside{display:block}.cm-device-crosspromo a{margin-top:13px;white-space:normal}}
 [hidden]{display:none!important}
+.authpreferences{grid-column:1/-1;display:flex;gap:8px 16px;flex-wrap:wrap;margin:0;border:1px solid #deebe3;border-radius:8px;padding:8px 12px}.authpreferences legend,.authpreferences label{font-weight:650}.authpreferences label{display:inline-flex;align-items:center;gap:6px}.authpreferences small{flex-basis:100%;color:#45645a}
 </style>
 </head>
 <body>
@@ -70,16 +72,17 @@ footer{padding:26px 0;text-align:center;color:var(--muted);font-size:13px}
 <div class="accountbar" id="accountBar">
 <div class="accountleft"><div class="accounttitle">CableMint Account <span id="proChip"></span></div><div class="accountmeta" id="accountMeta">Not signed in · Free access</div></div>
 <div class="accountactions"><button id="accountToggle" class="acctsecondary" type="button">Sign In / Create Account</button><button id="installBtn" class="installbtn" type="button">Install App</button><a id="upgradeBtn" class="acctprimary" href="/pricing/">Upgrade to Pro</a><button id="accountSecurityBtn" class="acctsecondary" type="button" hidden>Account security</button><button id="signOutBtn" class="acctsecondary" type="button" style="display:none">Sign Out</button></div>
-<form class="authform" id="authForm" style="flex-basis:100%">
+<form method="post" class="authform" id="authForm" style="flex-basis:100%">
 <div class="authgrid">
-<div class="field"><label for="authEmail">Email</label><input id="authEmail" type="email" autocomplete="username" placeholder="you@example.com" required></div>
-<div class="field" id="signInCredentials"><label for="authPassword">Password</label><div class="passwordwrap"><input id="authPassword" type="password" autocomplete="current-password"><button id="authPasswordToggle" class="passwordtoggle" type="button" aria-label="Show password" aria-pressed="false" aria-controls="authPassword">Show</button></div></div>
+<div class="field"><label for="authEmail">Email</label><input id="authEmail" name="username" type="email" autocomplete="username" placeholder="you@example.com" required></div>
+<div class="field" id="signInCredentials"><label for="authPassword">Password</label><div class="passwordwrap"><input id="authPassword" name="password" type="password" autocomplete="current-password"><button id="authPasswordToggle" class="passwordtoggle" type="button" aria-label="Show password" aria-pressed="false" aria-controls="authPassword">Show</button></div></div>
 <div class="field" id="registrationCredentials" hidden>
   <label for="signUpPassword">New password</label>
-  <div class="passwordwrap"><input id="signUpPassword" type="password" autocomplete="new-password" aria-describedby="registrationHelp"><button id="signUpPasswordToggle" class="passwordtoggle" type="button" aria-label="Show new password" aria-pressed="false" aria-controls="signUpPassword">Show</button></div>
+  <div class="passwordwrap"><input id="signUpPassword" name="new-password" type="password" autocomplete="new-password" aria-describedby="registrationHelp"><button id="signUpPasswordToggle" class="passwordtoggle" type="button" aria-label="Show new password" aria-pressed="false" aria-controls="signUpPassword">Show</button></div>
   <small id="registrationHelp">Use at least 15 characters and no more than 72 UTF-8 bytes. Spaces and Unicode are allowed.</small>
 </div>
-<button id="signInBtn" class="acctprimary" type="submit">Sign In</button>
+<fieldset class="authpreferences" id="field-preferences" hidden><legend>Sign-in options</legend><label><input id="field-remember-me" type="checkbox"> Remember me</label><label><input id="field-remember-email" type="checkbox"> Remember email</label><label id="field-save-choice" hidden><input id="field-save-password" type="checkbox"> Save password with my browser</label><small>Your browser or password manager handles password saving and autofill.</small></fieldset>
+<button id="signInBtn" class="acctprimary" type="submit" disabled>Sign In</button>
 <button id="signUpBtn" class="acctsecondary" type="button">Create Account</button>
 </div><div class="authaux"><button id="forgotPasswordBtn" type="button">Forgot password?</button></div>
 <div class="authmsg" id="authMsg" role="status">Use the same email address you use at Dodo checkout so Pro access can be matched automatically.</div>
@@ -370,7 +373,9 @@ footer{padding:26px 0;text-align:center;color:var(--muted);font-size:13px}
 const $=id=>document.getElementById(id);
 const SUPABASE_URL='https://kgbrhdjbeosljpwghxte.supabase.co';
 const SUPABASE_KEY='sb_publishable_N8a6FEiRxjl1kz_k798nTQ_CsPpLo0y';
-const sb=window.supabase.createClient(SUPABASE_URL,SUPABASE_KEY);
+const credentialTools=window.CableMintCredentialPreferences;
+const credentialPreferences=credentialTools?.create(SUPABASE_URL);
+const sb=window.supabase.createClient(SUPABASE_URL,SUPABASE_KEY,{auth:credentialPreferences ? {storage:credentialPreferences.storage} : {persistSession:false}});
 let currentUser=null;
 let currentIsPro=false;
 let deviceRefreshSeq=0;
@@ -441,12 +446,29 @@ function bindPasswordToggle(field, control, label) {
 bindPasswordToggle('authPassword', 'authPasswordToggle', 'password');
 bindPasswordToggle('signUpPassword', 'signUpPasswordToggle', 'new password');
 
+if (credentialPreferences) {
+  document.getElementById('field-preferences').hidden = false;
+  document.getElementById('field-save-choice').hidden = !credentialTools.canSaveWithManager();
+  const emailInput = document.getElementById('authEmail');
+  const rememberEmail = document.getElementById('field-remember-email');
+  void credentialPreferences.savedEmail().then(email => {
+    if (email && !emailInput.value) emailInput.value = email;
+    if (email && emailInput.value === email) rememberEmail.checked = true;
+  });
+  rememberEmail.addEventListener('change', () => {
+    if (!rememberEmail.checked) void credentialPreferences.rememberEmail('', false);
+  });
+}
+
+
 function showAuth(mode = 'login') {
   $('resetRequestForm').classList.remove('show');
   $('authForm').classList.add('show');
   const signup = mode === 'signup';
   $('signInCredentials').hidden = signup;
   $('registrationCredentials').hidden = !signup;
+  $('field-preferences').hidden = signup || !credentialPreferences;
+  if ($('authPassword').type === 'text') $('authPasswordToggle').click();
   $('forgotPasswordBtn').hidden = signup;
   $('signUpBtn').type = signup ? 'submit' : 'button';
   $('signInBtn').type = signup ? 'button' : 'submit';
@@ -514,9 +536,15 @@ $('authForm').addEventListener('submit', async event => {
   button.disabled = true;
   $('authMsg').textContent = signup ? 'Creating account…' : 'Signing in…';
   try {
+    await credentialPreferences?.prepareSignIn(!signup && $('field-remember-me').checked);
     const {data,error} = signup ? await sb.auth.signUp({email,password,options:{emailRedirectTo:authOrigin + '/field-tools/'}}) :
       await sb.auth.signInWithPassword({email,password});
     if (data?.session?.user) {
+      // Only an accepted password sign-in may send a credential to the browser manager.
+      if (!signup && data.session.user.email) {
+        await credentialPreferences?.rememberEmail(data.session.user.email, $('field-remember-email').checked);
+        if ($('field-save-password').checked) await credentialTools?.saveWithManager(email, password);
+      }
       $('authMsg').textContent = 'Signed in.';
       $('authForm').classList.remove('show');
       const destination = reviewReturnTarget();
@@ -529,8 +557,14 @@ $('authForm').addEventListener('submit', async event => {
         'Could not sign in. Check your email and password.');
     }
   } catch { $('authMsg').textContent = 'Could not make the request. Check your connection and try again.'; }
-  finally { button.disabled = false; field.value = ''; }
+  finally {
+    credentialPreferences?.cancelSignIn();
+    field.value = '';
+    if ($('authPassword').type === 'text') $('authPasswordToggle').click();
+    button.disabled = false;
+  }
 });
+$('signInBtn').disabled = false;
 
 $('accountSecurityBtn').addEventListener('click', () => {
   if (!currentUser) return;

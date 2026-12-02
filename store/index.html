@@ -444,16 +444,19 @@ applyFilters();makeAnchorVisible();
 <script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','G-R5K0LXZLD9');</script>
 
 <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2.57.0/dist/umd/supabase.min.js"></script>
+<script src="/field-tools/credential-preferences.js"></script>
 <script>
 (function(){
 "use strict";
-const client=window.supabase?.createClient("https://kgbrhdjbeosljpwghxte.supabase.co","sb_publishable_N8a6FEiRxjl1kz_k798nTQ_CsPpLo0y");
+const credentialTools=window.CableMintCredentialPreferences;
+const credentialPreferences=credentialTools?.create("https://kgbrhdjbeosljpwghxte.supabase.co");
+const client=window.supabase?.createClient("https://kgbrhdjbeosljpwghxte.supabase.co","sb_publishable_N8a6FEiRxjl1kz_k798nTQ_CsPpLo0y",{auth:credentialPreferences ? {storage:credentialPreferences.storage} : {persistSession:false}});
 const api="https://kgbrhdjbeosljpwghxte.supabase.co/functions/v1/store-reviews";
 const titles=Object.fromEntries(productCards.map(c=>[c.dataset.product,c.querySelector('h3').textContent.trim()]));
 const listPanel=document.createElement("section");
 listPanel.id="customer-reviews";listPanel.className="cm-reviews";
 listPanel.hidden=true;
-listPanel.innerHTML='<h3 id="cm-review-heading">Customer reviews</h3><p class="cm-sub">Reviews from verified direct purchases. Your name can be hidden.</p><div id="cm-login" class="cm-review-form"><label for="cm-email">CableMint account or checkout email</label><input type="email" id="cm-email" placeholder="you@example.com" autocomplete="email"><label for="cm-password">Password (for existing CableMint accounts)</label><input type="password" id="cm-password" placeholder="Your CableMint password" autocomplete="current-password"><button id="cm-password-signin" type="button">Sign in with my CableMint account</button><button id="cm-send" type="button" class="cm-quiet-button">Or email me a sign-in link</button><p class="cm-muted">Already have a CableMint account? <a id="cm-account-signin" href="/field-tools/?auth=login">Sign in to your account</a>. Otherwise, use the email link above. Use the same email as your Dodo checkout.</p></div><div id="cm-signed" hidden><p class="cm-sub"><span id="cm-signed-email"></span> · <button id="cm-signout" class="cm-review-link" type="button">Sign out</button></p></div><form id="cm-form" class="cm-review-form" hidden><label for="cm-rating">Your rating</label><select id="cm-rating" required><option value="">Choose stars</option><option value="5">★★★★★ — 5 stars</option><option value="4">★★★★☆ — 4 stars</option><option value="3">★★★☆☆ — 3 stars</option><option value="2">★★☆☆☆ — 2 stars</option><option value="1">★☆☆☆☆ — 1 star</option></select><label class="cm-check"><input type="checkbox" id="cm-anon"> Post anonymously (show “Anonymous” instead of my name)</label><div id="cm-name-area"><label for="cm-name">Public display name</label><input id="cm-name" type="text" maxlength="60" placeholder="Your name"></div><label for="cm-feedback">Written review (optional)</label><textarea id="cm-feedback" maxlength="1500" placeholder="How did this tool work for you?"></textarea><button type="submit">Submit review</button></form><p id="cm-review-status" role="status" aria-live="polite"></p><div id="cm-review-list"></div>';
+listPanel.innerHTML='<h3 id="cm-review-heading">Customer reviews</h3><p class="cm-sub">Reviews from verified direct purchases. Your name can be hidden.</p><form method="post" id="cm-login" class="cm-review-form"><label for="cm-email">CableMint account or checkout email</label><input type="email" id="cm-email" name="username" placeholder="you@example.com" autocomplete="username" required><label for="cm-password">Password (for existing CableMint accounts)</label><input type="password" id="cm-password" name="password" placeholder="Your CableMint password" autocomplete="current-password"><button id="cm-password-toggle" class="cm-quiet-button" type="button" aria-controls="cm-password" aria-label="Show password" aria-pressed="false">Show password</button><fieldset id="review-preferences" hidden><legend>Sign-in options</legend><label class="cm-check"><input id="review-remember-me" type="checkbox"> Remember me</label><label class="cm-check"><input id="review-remember-email" type="checkbox"> Remember email</label><label class="cm-check" id="review-save-choice" hidden><input id="review-save-password" type="checkbox"> Save password with my browser</label><small>Your browser or password manager handles password saving and autofill.</small></fieldset><button id="cm-password-signin" type="submit" disabled>Sign in with my CableMint account</button><button id="cm-send" type="button" class="cm-quiet-button">Or email me a sign-in link</button><p class="cm-muted">Already have a CableMint account? <a id="cm-account-signin" href="/field-tools/?auth=login">Sign in to your account</a>. Otherwise, use the email link above. Use the same email as your Dodo checkout.</p></form><div id="cm-signed" hidden><p class="cm-sub"><span id="cm-signed-email"></span> · <button id="cm-signout" class="cm-review-link" type="button">Sign out</button></p></div><form id="cm-form" class="cm-review-form" hidden><label for="cm-rating">Your rating</label><select id="cm-rating" required><option value="">Choose stars</option><option value="5">★★★★★ — 5 stars</option><option value="4">★★★★☆ — 4 stars</option><option value="3">★★★☆☆ — 3 stars</option><option value="2">★★☆☆☆ — 2 stars</option><option value="1">★☆☆☆☆ — 1 star</option></select><label class="cm-check"><input type="checkbox" id="cm-anon"> Post anonymously (show “Anonymous” instead of my name)</label><div id="cm-name-area"><label for="cm-name">Public display name</label><input id="cm-name" type="text" maxlength="60" placeholder="Your name"></div><label for="cm-feedback">Written review (optional)</label><textarea id="cm-feedback" maxlength="1500" placeholder="How did this tool work for you?"></textarea><button type="submit">Submit review</button></form><p id="cm-review-status" role="status" aria-live="polite"></p><div id="cm-review-list"></div>';
 document.querySelector('.catalog').appendChild(listPanel);
 document.getElementById('cm-account-signin').addEventListener('click',function(){
  const target='/store/?review='+encodeURIComponent(current||'documentation');
@@ -514,18 +517,56 @@ async function open(key){
  document.getElementById('cm-review-heading').textContent='Reviews — '+titles[key];
  await updateAuth();await load(key);listPanel.scrollIntoView({behavior:'smooth',block:'start'});
 }
-document.getElementById('cm-password-signin').addEventListener('click',async()=>{
+
+
+if (credentialPreferences) {
+  document.getElementById('review-preferences').hidden = false;
+  document.getElementById('review-save-choice').hidden = !credentialTools.canSaveWithManager();
+  const emailInput = document.getElementById('cm-email');
+  const rememberEmail = document.getElementById('review-remember-email');
+  void credentialPreferences.savedEmail().then(email => {
+    if (email && !emailInput.value) emailInput.value = email;
+    if (email && emailInput.value === email) rememberEmail.checked = true;
+  });
+  rememberEmail.addEventListener('change', () => {
+    if (!rememberEmail.checked) void credentialPreferences.rememberEmail('', false);
+  });
+}
+
+const passwordToggle = document.getElementById('cm-password-toggle');
+function passwordVisibility(visible) {
+ const field = document.getElementById('cm-password');
+ field.type = visible ? 'text' : 'password';
+ passwordToggle.textContent = visible ? 'Hide password' : 'Show password';
+ passwordToggle.setAttribute('aria-label', passwordToggle.textContent);
+ passwordToggle.setAttribute('aria-pressed', String(visible));
+}
+passwordToggle.addEventListener('click',()=>passwordVisibility(document.getElementById('cm-password').type==='password'));
+const passwordSignIn = document.getElementById('cm-password-signin');
+document.getElementById('cm-login').addEventListener('submit',async event=>{
+ event.preventDefault();
+ if(passwordSignIn.disabled)return;
  const email=document.getElementById('cm-email').value.trim(),password=document.getElementById('cm-password').value;
  if(!email||!password){status.textContent='Enter your CableMint email and password.';return;}
+ passwordSignIn.disabled=true;
  status.textContent='Signing in to CableMint…';
  try{
-  const {error}=await client.auth.signInWithPassword({email,password});
-  if(error)throw error;
-  document.getElementById('cm-password').value='';
+  await credentialPreferences?.prepareSignIn(document.getElementById('review-remember-me').checked);
+  const {data,error}=await client.auth.signInWithPassword({email,password});
+  if(error || !data?.session?.user)throw Error('Could not sign in. Check your email and password.');
+  if(data.session.user.email) await credentialPreferences?.rememberEmail(data.session.user.email,document.getElementById('review-remember-email').checked);
+  if(document.getElementById('review-save-password').checked) await credentialTools?.saveWithManager(email,password);
   status.textContent='Signed in. Your purchase will be checked when you submit a review.';
   await updateAuth();
- }catch(err){status.textContent='Sign in failed: '+err.message;}
+ }catch{status.textContent='Could not sign in. Check your email and password or try again.';}
+ finally{
+  credentialPreferences?.cancelSignIn();
+  document.getElementById('cm-password').value='';
+  passwordVisibility(false);
+  passwordSignIn.disabled=false;
+ }
 });
+passwordSignIn.disabled=!client;
 document.getElementById('cm-send').addEventListener('click',async()=>{
  const email=document.getElementById('cm-email').value.trim();
  if(!email){status.textContent='Enter your purchase email.';return;}
