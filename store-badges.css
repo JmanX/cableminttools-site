@@ -1,0 +1,9 @@
+/* Shared mobile store calls to action. Apple is intentionally not linked until launch. */
+.cm-store-badges{display:flex;align-items:center;flex-wrap:wrap;gap:8px;max-width:100%;min-width:0}
+.cm-store-badges a.cm-store-play{display:inline-flex;align-items:center;justify-content:center;padding:0;border:0;background:transparent;box-shadow:none;border-radius:8px;min-height:0;width:184px;max-width:100%;flex:0 1 184px;text-decoration:none;line-height:1}
+.cm-store-badges .cm-store-play img{display:block;width:184px;max-width:100%;height:auto}
+.cm-store-badges .cm-store-play:focus-visible{outline:3px solid #18b979;outline-offset:2px}
+.cm-store-badges .cm-store-coming{display:inline-flex;box-sizing:border-box;flex-direction:column;justify-content:center;align-items:flex-start;width:160px;max-width:100%;min-height:48px;padding:6px 13px;border:1px solid #c6d8cf;border-radius:8px;background:#f1f6f3;color:#16313d;text-align:left;line-height:1.15;font-family:Arial,Helvetica,sans-serif;cursor:default}
+.cm-store-badges .cm-store-coming span{font-size:11px;font-weight:700;letter-spacing:0;text-transform:none}
+.cm-store-badges .cm-store-coming strong{font-size:20px;line-height:1.1;font-weight:800}
+@media(max-width:380px){.cm-store-badges{gap:4px}}
