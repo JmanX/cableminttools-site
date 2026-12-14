@@ -426,6 +426,8 @@ function reviewReturnTarget(){
  if(!raw)return null;
  try{
   const url=new URL(raw,window.location.origin);
+  // Return only to the same-origin Pricing page after a subscription sign-in.
+  if(url.origin===window.location.origin&&url.pathname==='/pricing/'&&!url.search&&!url.hash&&!url.username&&!url.password)return '/pricing/';
   const allowed=['documentation','combo','estimate','changeOrder','cableDevice','cctvSurvey','networkRack','fiberOptic','accessControl'];
   if(url.origin===window.location.origin&&url.pathname==='/store/'&&allowed.includes(url.searchParams.get('review'))&&![...url.searchParams.keys()].some(k=>k!=='review'))return url.pathname+url.search;
  }catch(e){}
