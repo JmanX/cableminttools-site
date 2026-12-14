@@ -63,6 +63,34 @@ footer{padding:26px 0;text-align:center;color:var(--muted);font-size:13px}
 @media(max-width:670px){.cm-device-crosspromo .inside{display:block}.cm-device-crosspromo a{margin-top:13px;white-space:normal}}
 [hidden]{display:none!important}
 .authpreferences{grid-column:1/-1;display:flex;gap:8px 16px;flex-wrap:wrap;margin:0;border:1px solid #deebe3;border-radius:8px;padding:8px 12px}.authpreferences legend,.authpreferences label{font-weight:650}.authpreferences label{display:inline-flex;align-items:center;gap:6px}.authpreferences small{flex-basis:100%;color:#45645a}
+
+/* Sign-in presentation only; preserve the shared credential adapter and form controls. */
+#authForm{min-width:0;margin-top:0;padding-top:20px}
+#authForm .authgrid{grid-template-columns:repeat(2,minmax(0,1fr));gap:14px 16px;align-items:start}
+#authForm .field,#authForm .passwordwrap{min-width:0}
+#authForm .field>label{font-size:14px;line-height:1.4}
+#authForm .field>input,#authForm .passwordwrap input{min-height:48px;font-size:16px}
+#authForm .passwordwrap .passwordtoggle{min-height:36px;font:inherit;font-size:13px;font-weight:800}
+#authForm #registrationHelp{font-size:12px;line-height:1.5;color:var(--muted)}
+#authForm .authpreferences{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:4px 12px;min-inline-size:0;padding:10px 14px 12px;border:1px solid var(--line);border-radius:12px;background:#f6faf8}
+#authForm .authpreferences legend{padding:0 6px;font-size:13px;font-weight:800;color:var(--ink)}
+#authForm .authpreferences label{display:flex;align-items:center;gap:10px;min-width:0;min-height:44px;padding:6px 4px;font-size:14px;line-height:1.4;font-weight:650;cursor:pointer;border-radius:8px}
+#authForm .authpreferences label:hover{background:#e8f3ee}
+#authForm .authpreferences input[type="checkbox"]{appearance:auto;flex:0 0 18px;width:18px;height:18px;min-width:18px;margin:0;padding:0;accent-color:#08774f;cursor:pointer}
+#authForm .authpreferences small{grid-column:1/-1;margin:2px 4px 0;font-size:12px;line-height:1.5;color:#45645a}
+#authForm #signInBtn,#authForm #signUpBtn{width:100%;min-height:48px;padding:12px 16px;border:1px solid transparent;border-radius:10px;font:inherit;font-size:15px;font-weight:800;cursor:pointer;transition:background-color .15s,border-color .15s}
+#authForm #signInBtn[type="submit"],#authForm #signUpBtn[type="submit"]{background:#08774f;border-color:#08774f;color:#fff}
+#authForm #signInBtn[type="submit"]:hover:not(:disabled),#authForm #signUpBtn[type="submit"]:hover:not(:disabled){background:#076340;border-color:#076340}
+#authForm #signInBtn[type="button"],#authForm #signUpBtn[type="button"]{background:#fff;border-color:#c9d8d2;color:var(--ink)}
+#authForm #signInBtn[type="button"]:hover:not(:disabled),#authForm #signUpBtn[type="button"]:hover:not(:disabled){background:#eef6f2;border-color:#91b5a4}
+#authForm #signInBtn:disabled,#authForm #signUpBtn:disabled{opacity:.6;cursor:not-allowed}
+#authForm :is(button,input):focus-visible{outline:2px solid #08774f;outline-offset:3px}
+#authForm .authaux{margin-top:4px}
+#authForm .authaux button{min-height:44px;padding:8px 4px;text-underline-offset:3px}
+#authForm .authmsg{margin-top:4px;font-size:13px;line-height:1.5}
+@media(max-width:820px){#authForm .authpreferences{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:600px){#authForm{padding-top:16px}#authForm .authgrid{grid-template-columns:minmax(0,1fr);gap:12px}#authForm .authpreferences{grid-template-columns:minmax(0,1fr);gap:0;padding:6px 12px 12px}#authForm .authpreferences small{margin-top:6px}#authForm .authaux{text-align:left}}
+@media(prefers-reduced-motion:reduce){#authForm #signInBtn,#authForm #signUpBtn{transition:none}}
 </style>
 </head>
 <body>
