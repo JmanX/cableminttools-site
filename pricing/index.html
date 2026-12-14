@@ -7,7 +7,8 @@
 <meta name="description" content="Compare free CableMint Field Tools, Personal Pro from $4.99/month, and Company from $54.99/month for three field technician seats.">
 <script async src="https://www.googletagmanager.com/gtag/js?id=G-R5K0LXZLD9"></script>
 <script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments)}gtag('js',new Date());gtag('config','G-R5K0LXZLD9');</script>
-<script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+<script src="/vendor/supabase-2.120.0.js" integrity="sha384-52qrr4g2otI6DO3GY9aVkrMvpcIQmZsUFXzMF3SqV/x7cWDxfdXmNBaNj1lio1MV" crossorigin="anonymous"></script>
+<script src="/field-tools/credential-preferences.js"></script>
 <style>
 :root{--ink:#152733;--green:#18b979;--bg:#f4f7f6;--line:#dce6e1;--muted:#63717a}
 *{box-sizing:border-box}body{font-family:Arial,Helvetica,sans-serif;margin:0;background:var(--bg);color:var(--ink);line-height:1.55}
@@ -82,7 +83,8 @@
 <script>
 const SUPABASE_URL = "https://kgbrhdjbeosljpwghxte.supabase.co";
 const SUPABASE_KEY = "sb_publishable_N8a6FEiRxjl1kz_k798nTQ_CsPpLo0y";
-const sb = window.supabase.createClient(SUPABASE_URL, SUPABASE_KEY);
+const credentialPreferences = window.CableMintCredentialPreferences?.create(SUPABASE_URL);
+const sb = window.supabase.createClient(SUPABASE_URL, SUPABASE_KEY, {auth: credentialPreferences ? {storage: credentialPreferences.storage} : {persistSession: false}});
 
 async function openCheckout(plan){
   const monthly = document.getElementById("buyMonthly");
@@ -94,7 +96,7 @@ async function openCheckout(plan){
     const { data: { session } } = await sb.auth.getSession();
     if(!session){
       alert("Please sign in to your CableMint account first. You will be returned here to subscribe.");
-      window.location.href = "/field-tools/?upgrade=1";
+      window.location.href = "/field-tools/?auth=login&return=" + encodeURIComponent("/pricing/");
       return;
     }
 
