@@ -1,4 +1,4 @@
-const CACHE = 'cablemint-field-tools-v24-phase1-pin';
+const CACHE = 'cablemint-field-tools-v25-account-navigation';
 const staticFiles = new Set([
   './', './index.html', './password-controls.js', './credential-preferences.js', './manifest.webmanifest', '../logo.png',
   '/vendor/supabase-2.120.0.js',

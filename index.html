@@ -97,7 +97,8 @@ section{padding:78px 0}.sectionhead{display:flex;justify-content:space-between;g
 .cmnav-panel{position:absolute;top:calc(100% + 10px);right:0;width:min(340px,calc(100vw - 32px));display:grid;gap:2px;padding:10px;border-radius:13px;border:1px solid #d5e4dc;background:#fff;box-shadow:0 20px 42px rgba(14,40,47,.18)}
 .cmnav-panel a{padding:12px 14px;border-radius:8px;font-size:13px;font-weight:800;color:#284a47}
 .cmnav-panel a:hover{background:#eaf7ef;color:#117c52}
-.cmnav-panel-login{display:none}
+.cmnav-panel-login{display:none}.cmnav [hidden]{display:none!important}.cmnav-company-label-short{display:none}
+@media(max-width:650px){.cmnav-signup .cmnav-company-label-full{display:none}.cmnav-signup .cmnav-company-label-short{display:inline}}
 @media(max-width:1380px){
  .cmnav-links{display:none}
  .cmnav-inner{justify-content:space-between}
@@ -156,7 +157,7 @@ section{padding:78px 0}.sectionhead{display:flex;justify-content:space-between;g
 .dc-demo-preview .dc-preview-label span{color:#64767e}
 @media(max-width:850px){.dc-demo-link{width:min(75vw,252px)}}
 
-.cm-company-strip{background:#eaf8f1;border-bottom:1px solid #d3e8df;padding:22px 0}.cm-company-strip .wrap{display:flex;align-items:center;justify-content:space-between;gap:20px;flex-wrap:wrap}.cm-company-strip h2{color:#16313d;font-size:clamp(20px,2.4vw,28px);line-height:1.22;margin:5px 0}.cm-company-strip p{color:#47616e;margin:5px 0;font-size:14px}.cm-company-strip small{font-size:11px;letter-spacing:.09em;font-weight:900;color:#107952}.cm-company-strip .cm-company-btn{display:inline-block;background:#087c57;color:#fff;padding:13px 20px;border-radius:10px;font-weight:850;text-align:center}.cm-company-strip .cm-company-btn:focus-visible{outline:3px solid #16313d;outline-offset:3px}.cm-company-actions{display:flex;gap:10px;flex-wrap:wrap}.cm-company-strip .cm-company-play{background:#fff;border:1px solid #087c57;color:#087c57}@media(max-width:600px){.cm-company-actions,.cm-company-strip .cm-company-btn{width:100%}}
+.cm-company-strip{background:#eaf8f1;border-bottom:1px solid #d3e8df;padding:22px 0}.cm-company-strip .wrap{display:flex;align-items:center;justify-content:space-between;gap:20px;flex-wrap:wrap}.cm-company-strip h2{color:#16313d;font-size:clamp(20px,2.4vw,28px);line-height:1.22;margin:5px 0}.cm-company-strip p{color:#47616e;margin:5px 0;font-size:14px}.cm-company-strip small{font-size:11px;letter-spacing:.09em;font-weight:900;color:#107952}.cm-company-strip .cm-company-btn{display:inline-block;background:#087c57;color:#fff;padding:13px 20px;border-radius:10px;font-weight:850;text-align:center}.cm-company-strip .cm-company-btn:focus-visible{outline:3px solid #16313d;outline-offset:3px}.cm-company-actions{display:flex;gap:10px;flex-wrap:wrap}.cm-company-actions [hidden]{display:none!important}.cm-company-strip .cm-company-play{background:#fff;border:1px solid #087c57;color:#087c57}@media(max-width:600px){.cm-company-actions,.cm-company-strip .cm-company-btn{width:100%}}
 </style>
 <link rel="stylesheet" href="/store-badges.css">
 </head>
@@ -178,7 +179,7 @@ section{padding:78px 0}.sectionhead{display:flex;justify-content:space-between;g
     </div>
     <div class="cmnav-actions">
       <a class="cmnav-login" id="cmnav-login" href="/field-tools/?auth=login">Log In</a>
-      <a class="cmnav-signup" id="cmnav-signup" href="/field-tools/?auth=signup">Sign Up Free</a>
+      <a class="cmnav-signup" id="cmnav-signup" data-cm-account="company-action" href="/field-tools/?auth=signup">Sign Up Free</a>
       <details class="cmnav-menu">
         <summary>Menu <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg></summary>
         <div class="cmnav-panel">
@@ -189,6 +190,7 @@ section{padding:78px 0}.sectionhead{display:flex;justify-content:space-between;g
           <a href="#learn">Resources</a>
           <a href="#about">About</a>
           <a href="/store/">Shop Downloads</a>
+          <a class="cmnav-panel-company" data-cm-company-link hidden href="/company/workspace/">Company Dashboard</a>
           <a class="cmnav-panel-login" id="cmnav-panel-login" href="/field-tools/?auth=login">Log In</a>
         </div>
       </details>
@@ -196,7 +198,7 @@ section{padding:78px 0}.sectionhead{display:flex;justify-content:space-between;g
   </div>
 </nav>
 <header class="hero" id="top"><h1 class="hero-accessibility-title">Low-Voltage Field Calculators, Documentation Tools and Estimating Templates</h1><img src="hero-v6.png" alt="CableMint Tools — digital tools for low voltage and IT professionals"></header>
-<section class="cm-company-strip" aria-labelledby="company-intro"><div class="wrap"><div><small>FOR INSTALLATION BUSINESSES</small><h2 id="company-intro">One workspace for your field team.</h2><p>Assign projects, capture devices and keep installation records together. Company Plan: $54.99/month for three field seats.</p></div><div class="cm-company-actions"><a class="cm-company-btn" href="https://cableminttools.com/company-plan/">Explore Company Plan &rarr;</a><div class="cm-store-badges" aria-label="Mobile app availability"><a class="cm-store-play" href="https://play.google.com/store/apps/details?id=com.cableminttools.devicecapture" target="_blank" rel="noopener noreferrer" aria-label="Get CableMint Device Capture on Google Play"><img src="https://play.google.com/intl/en_us/badges/static/images/badges/en_badge_web_generic.png" width="184" height="71" alt="Get it on Google Play"></a><span class="cm-store-coming" aria-label="Coming soon to the App Store"><span>Coming soon to the</span><strong>App Store</strong></span></div></div></div></section>
+<section class="cm-company-strip" aria-labelledby="company-intro"><div class="wrap"><div><small>FOR INSTALLATION BUSINESSES</small><h2 id="company-intro">One workspace for your field team.</h2><p>Assign projects, capture devices and keep installation records together. Company Plan: $54.99/month for three field seats.</p></div><div class="cm-company-actions"><a class="cm-company-btn" href="https://cableminttools.com/company-plan/">Explore Company Plan &rarr;</a><a class="cm-company-btn cm-company-play" href="/company/workspace/" data-cm-company-link hidden>Company Dashboard &rarr;</a><div class="cm-store-badges" aria-label="Mobile app availability"><a class="cm-store-play" href="https://play.google.com/store/apps/details?id=com.cableminttools.devicecapture" target="_blank" rel="noopener noreferrer" aria-label="Get CableMint Device Capture on Google Play"><img src="https://play.google.com/intl/en_us/badges/static/images/badges/en_badge_web_generic.png" width="184" height="71" alt="Get it on Google Play"></a><span class="cm-store-coming" aria-label="Coming soon to the App Store"><span>Coming soon to the</span><strong>App Store</strong></span></div></div></div></section>
 <div class="bookquick" aria-label="Featured physical Field Logbook paperback">
   <div class="wrap bookquickinner">
     <a class="bookquickimage" href="#field-logbook" aria-label="See the CableMint Low Voltage Technician Field Logbook">
@@ -333,30 +335,9 @@ document.addEventListener("click", function (event) {
 });
 </script>
 
-<script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2.57.0/dist/umd/supabase.min.js"></script>
-<script>
-(async()=>{
- const login=document.getElementById('cmnav-login'),panel=document.getElementById('cmnav-panel-login'),signup=document.getElementById('cmnav-signup');
- if(!window.supabase?.createClient)return;
- const auth=window.supabase.createClient('https://kgbrhdjbeosljpwghxte.supabase.co','sb_publishable_N8a6FEiRxjl1kz_k798nTQ_CsPpLo0y');
- const show=async()=>{
-  try{
-   const {data:{session}}=await auth.auth.getSession();
-   const signed=!!session?.user;
-   for(const link of [login,panel]){if(!link)continue;link.textContent=signed?'My Account':'Log In';link.href=signed?'/field-tools/':'/field-tools/?auth=login';}
-   if(signup){signup.textContent=signed?'Field Tools':'Sign Up Free';signup.href=signed?'/field-tools/':'/field-tools/?auth=signup';}
-   document.querySelectorAll('a[href="/field-tools/?auth=login"]').forEach(link=>{link.textContent=signed?'My Account':'Log In';if(signed)link.href='/field-tools/';});
-   document.querySelectorAll('a[href="/field-tools/?auth=signup"]').forEach(link=>{link.textContent=signed?'Open Field Tools':'Create Free Account';if(signed)link.href='/field-tools/';});
-  }catch(e){/* Keep original navigation if session lookup is unavailable. */}
- };
- await show();
- auth.auth.onAuthStateChange(()=>setTimeout(show,0));
- window.addEventListener('pageshow',show);
- window.addEventListener('focus',show);
- document.addEventListener('visibilitychange',()=>{if(!document.hidden)show();});
- window.addEventListener('storage',event=>{if(event.key?.includes('auth-token'))show();});
-})();
-</script>
+<script src="/vendor/supabase-2.120.0.js" integrity="sha384-52qrr4g2otI6DO3GY9aVkrMvpcIQmZsUFXzMF3SqV/x7cWDxfdXmNBaNj1lio1MV" crossorigin="anonymous"></script>
+<script src="/field-tools/credential-preferences.js"></script>
+<script src="/site-account-nav.js"></script>
 <script>document.addEventListener("click",function(e){const a=e.target.closest("a[data-dc-click]");if(a&&typeof gtag==="function"){gtag("event","device_capture_promo_click",{cta_name:a.dataset.dcClick,link_url:a.href});}});</script>
 </body>
 </html>
