@@ -1,4 +1,4 @@
-const CACHE = 'cablemint-field-tools-v27-personal-workspace';
+const CACHE = 'cablemint-field-tools-v28-calculator-navigation';
 const staticFiles = new Set([
   './', './index.html', './password-controls.js', './credential-preferences.js', './manifest.webmanifest', '../logo.png',
   '/vendor/supabase-2.120.0.js', '/company-access.js',

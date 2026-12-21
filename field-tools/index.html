@@ -199,11 +199,118 @@ body[data-field-view="workspace"] .footer-calculators {display:none}
 }
 @media(max-width:370px){.workspace-project-list{grid-template-columns:minmax(0,1fr)}.workspace-stat span{font-size:9px}}
 
+
+/* Free calculators: same CableMint visual system as Personal Workspace, with
+   the existing tool panels and shared project input kept intact. */
+body[data-field-view="calculators"] {background:#eff4f1;--ink:#15382f;--ink2:#1d4b3b;--green:#147b55;--line:#d5e1da;--muted:#596d64}
+body[data-field-view="calculators"] header {background:#12362b;border-bottom:0;padding:13px 0}
+body[data-field-view="calculators"] .brand img {width:34px;height:34px;border-radius:8px}
+body[data-field-view="calculators"] .brand {font-size:16px}
+body[data-field-view="calculators"] .home {border-color:#45685a}
+body[data-field-view="calculators"] .wrap {width:min(1360px,94%)}
+body[data-field-view="calculators"] main {padding:22px 0 44px}
+body[data-field-view="calculators"] .accountbar {border-radius:12px;box-shadow:none;padding:13px 16px;margin-bottom:12px}
+body[data-field-view="calculators"] .accountactions button,body[data-field-view="calculators"] .accountactions a {font-size:13px}
+body[data-field-view="calculators"] .viewtoggle {margin:0 0 24px;max-width:520px;border:1px solid #d3dfd9;background:#e4ece7;gap:4px;border-radius:12px;padding:4px}
+body[data-field-view="calculators"] .viewbtn {padding:9px 12px;font-size:14px}
+body[data-field-view="calculators"] .viewbtn[data-view="calculators"].active {background:#1c5743;color:#fff}
+.calculator-intro {display:flex;align-items:flex-start;justify-content:space-between;gap:14px;margin:4px 0 21px}
+.calculator-intro h1 {margin:0 0 5px;color:#15382f;letter-spacing:-.034em;font-size:clamp(28px,4.25vw,42px);line-height:1.13;font-weight:850}
+.calculator-intro p {margin:0;color:#5c7067;font-size:15px;max-width:690px}
+.calculator-free {font-size:12px;font-weight:800;border:1px solid #c8d9d0;background:#e7f0eb;border-radius:999px;padding:6px 11px;white-space:nowrap;color:#255b44;flex-shrink:0}
+.calculator-layout {display:grid;grid-template-columns:minmax(225px,270px) minmax(0,1fr);gap:20px;align-items:start}
+.calculator-sidebar {min-width:0;background:#fff;border:1px solid #d5e1da;border-radius:14px;padding:16px}
+.calculator-sidebar h2 {font-size:19px;letter-spacing:-.015em;margin:0 0 12px}
+#calculatorsMode .quickbox {background:transparent;border:0;border-radius:0;margin:0 0 15px;padding:0 0 13px;border-bottom:1px solid #e0e9e3}
+#calculatorsMode .quickbox strong {font-size:13px;color:#42614e}
+#calculatorsMode .quicklinks {gap:6px;margin-top:8px}
+#calculatorsMode .quicklink {background:#edf7f1;border-color:#c8e1d2;border-radius:7px;font-size:12px;color:#215b45;padding:6px 9px;min-height:34px}
+#calculatorsMode .quicklink:hover {background:#dcefe3}
+#calculatorsMode .tabs {display:grid;grid-template-columns:minmax(0,1fr);gap:15px;margin:0}
+#calculatorsMode .mobilepicker {display:none}
+.calculator-group {display:grid;gap:5px;min-width:0}
+.calculator-group h3 {font-size:11px;text-transform:uppercase;letter-spacing:.065em;margin:0 0 3px;color:#6a7f74;font-weight:800}
+#calculatorsMode .tab {text-align:left;background:#fff;color:#294e3e;border:1px solid transparent;box-shadow:none;padding:10px 10px;border-radius:8px;font:inherit;font-size:14px;font-weight:750;min-height:40px;line-height:1.3;white-space:normal}
+#calculatorsMode .tab:hover {background:#eff6f1;border-color:#d6e5db}
+#calculatorsMode .tab.active {background:#215b45;color:#fff;border-color:#215b45}
+.calculator-content {min-width:0}
+#calculatorProjectSlot .projectbox {box-shadow:none;background:#fff;padding:13px 17px;margin-bottom:15px;border:1px solid #d5e1da;border-radius:12px}
+#calculatorProjectSlot .projectline {display:block}
+#calculatorProjectSlot #projectName {max-width:620px;padding:10px 12px;min-height:42px;font-size:14px;border-radius:8px}
+#calculatorProjectSlot .note {font-size:12px;padding-top:6px}
+#calculatorsMode .grid {grid-template-columns:minmax(0,1.17fr) minmax(0,.83fr);gap:14px;align-items:start}
+#calculatorsMode .card {box-shadow:none;border:1px solid #d5e1da;border-radius:14px;padding:21px;min-width:0}
+#calculatorsMode .card h2 {font-size:24px;line-height:1.22;letter-spacing:-.022em;margin:0 0 8px}
+#calculatorsMode .card .sub {font-size:14px;line-height:1.5;margin:0 0 21px}
+#calculatorsMode .fields {gap:13px;grid-template-columns:repeat(2,minmax(0,1fr))}
+#calculatorsMode .field {min-width:0}
+#calculatorsMode .field.full {grid-column:1/-1}
+#calculatorsMode .field label {font-size:13px;color:#314c3e}
+#calculatorsMode .field :is(input,select) {border-color:#cbdad0;border-radius:9px;min-height:43px;font-size:15px}
+#calculatorsMode .field :is(input,select):disabled {background:#eef3ef}
+#calculatorsMode .actions {gap:8px;margin-top:19px}
+#calculatorsMode .actions button {border-radius:9px;min-height:44px;font:inherit;font-size:13px;font-weight:820;padding:10px 14px}
+#calculatorsMode .actions .primary {background:#1c5743}
+#calculatorsMode .actions .primary:hover {background:#164735}
+#calculatorsMode .actions .secondary {background:#e8f0eb;color:#22533e}
+#calculatorsMode .pinbtn {background:#fff;color:#2b5c46;border-color:#c8dacf}
+#calculatorsMode .result {gap:11px;background:#f9fcfa}
+#calculatorsMode .result .metric {padding:15px;background:#fff;border:1px solid #dce8e0;border-radius:11px;min-width:0}
+#calculatorsMode .result .metric:first-child {background:#e8f5ed;border-color:#c1dfcc}
+#calculatorsMode .metric span {color:#526d5d;font-size:11px;line-height:1.35}
+#calculatorsMode .metric strong {display:block;font-size:clamp(20px,2.2vw,30px);margin-top:5px;line-height:1.14;overflow-wrap:anywhere;font-variant-numeric:tabular-nums}
+#calculatorsMode .result .note {line-height:1.55;color:#64786d;font-size:12px}
+#calculatorsMode .cm-result-offer {padding:12px;background:#f5faf6;border-radius:10px;margin-top:16px}
+#calculatorsMode .cm-result-offer a {background:#1c5743}
+.calculator-resources {margin-top:19px;background:#fff;border:1px solid #d5e1da;border-radius:13px;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:0;padding:0}
+.calculator-resource {padding:13px 16px;min-width:0}
+.calculator-resource + .calculator-resource {border-left:1px solid #dce7df}
+.calculator-resource strong {display:block;color:#234d39;font-size:14px}
+.calculator-resource p {margin:4px 0 7px;color:#61776a;font-size:12px;line-height:1.45}
+.calculator-resource-links {display:flex;gap:7px 13px;flex-wrap:wrap}
+.calculator-resource-links a {color:#1c6345;font-size:12px;text-decoration:underline;text-underline-offset:3px;font-weight:750}
+#calculatorsMode :is(button,a,input,select):focus-visible,body[data-field-view="calculators"] .viewbtn:focus-visible {outline:2px solid #08774f;outline-offset:3px}
+@media(max-width:1140px){
+  .calculator-layout {grid-template-columns:minmax(208px,235px) minmax(0,1fr);gap:14px}
+  #calculatorsMode .grid {grid-template-columns:minmax(0,1fr)}
+  #calculatorsMode .result {grid-template-columns:repeat(2,minmax(0,1fr))}
+  #calculatorsMode .result>.note {grid-column:1/-1}
+}
+@media(max-width:760px){
+  body[data-field-view="calculators"] main {padding:14px 0 36px}
+  body[data-field-view="calculators"] .wrap {width:94%}
+  body[data-field-view="calculators"] .viewtoggle {max-width:none;margin-bottom:18px}
+  .calculator-intro {gap:8px;flex-wrap:wrap;margin:0 0 14px}
+  .calculator-intro h1 {font-size:29px}
+  .calculator-intro p {font-size:13px}
+  .calculator-free {font-size:11px}
+  .calculator-layout {display:block}
+  .calculator-sidebar {padding:13px;margin-bottom:13px}
+  .calculator-sidebar h2 {display:none}
+  #calculatorsMode .tabs {display:none}
+  #calculatorsMode .mobilepicker {display:block;margin:0 0 12px}
+  #calculatorsMode .mobilepicker select {min-height:44px;font-size:16px}
+  #calculatorsMode .quickbox {border:0;margin:0;padding:0}
+  #calculatorsMode .quicklinks {flex-wrap:wrap;gap:6px}
+  #calculatorProjectSlot .projectbox {padding:11px 13px;margin-bottom:12px}
+  #calculatorProjectSlot #projectName {max-width:none;font-size:16px}
+  #calculatorsMode .card {padding:15px}
+  #calculatorsMode .card h2 {font-size:21px}
+  #calculatorsMode .fields {grid-template-columns:minmax(0,1fr)}
+  #calculatorsMode .field :is(input,select) {font-size:16px}
+  #calculatorsMode .field.full {grid-column:auto}
+  #calculatorsMode .actions button {flex:1 1 100px}
+  #calculatorsMode .result {grid-template-columns:minmax(0,1fr)}
+  #calculatorsMode .result .metric {padding:13px}
+  #calculatorsMode .metric strong {font-size:25px}
+  .calculator-resources {grid-template-columns:minmax(0,1fr);margin-top:14px}
+  .calculator-resource + .calculator-resource {border-left:0;border-top:1px solid #dce7df}
+}
+
 </style>
 </head>
 <body>
-<header><div class="wrap"><div class="top"><a class="brand" href="../"><img src="../logo.png" alt="CableMint Tools"><span>CableMint Field Tools</span></a><a class="home" href="../">Main Site</a></div><div class="hero"><h1>Field math without the spreadsheet hunt.</h1><p>Fast calculators for low-voltage, security, fiber, networking, and estimating work. Free to use and built for phones in the field.</p><div class="badges"><span class="badge">Free MVP</span><span class="badge">Mobile Friendly</span><span class="badge">Works Offline After First Load</span><span class="badge">Saved Locally</span></div><p class="download-linkline">Need editable job records, too? <a data-cm-store-link="field_documentation" href="/store/#documentation">Explore our Excel documentation kits &rarr;</a></p></div></div></header>
-<div class="cm-device-crosspromo"><div class="wrap inside"><div><strong>CableMint Device Capture is on Google Play</strong><p>Scan equipment labels and organize project records. <strong>Personal Pro or an assigned Company field seat is required for the Android app.</strong></p><p><a href="/device-capture/" style="background:transparent;color:#106e56;padding:0;min-height:0;text-decoration:underline">Learn about Device Capture</a> &nbsp;·&nbsp; <a href="https://cableminttools.com/company-plan/" style="background:transparent;color:#106e56;padding:0;min-height:0;text-decoration:underline">Company Plan</a></p></div><a href="https://play.google.com/store/apps/details?id=com.cableminttools.devicecapture" target="_blank" rel="noopener noreferrer">Get it on Google Play ↗</a></div></div>
+<header><div class="wrap"><div class="top"><a class="brand" href="../"><img src="../logo.png" alt="CableMint Tools"><span>CableMint Field Tools</span></a><a class="home" href="../">Main Site</a></div></div></header>
 <main><div class="wrap">
 <div class="accountbar" id="accountBar">
 <div class="accountleft"><div class="accounttitle">CableMint Account <span id="proChip"></span></div><div class="accountmeta" id="accountMeta">Not signed in · Free access</div></div>
@@ -245,26 +352,43 @@ body[data-field-view="workspace"] .footer-calculators {display:none}
   <button class="viewbtn active" id="calculatorsViewBtn" data-view="calculators" type="button">Calculators<small>Free field tools</small></button>
   <button class="viewbtn" id="workspaceViewBtn" data-view="workspace" type="button">Personal Workspace<small>Projects · Devices · Gaps · Reports</small></button>
 </div>
-<div id="calculatorProjectSlot"><div class="projectbox sharedproject" id="sharedProjectBox"><div class="projectline"><div class="field"><label for="projectName">Current Project / Site <span class="calculator-optional" style="font-weight:500;color:var(--muted)">(optional for calculators)</span></label><input id="projectName" type="text" maxlength="60" placeholder="Example: 123 Main St - MDF"></div></div><div class="note">Use a project name to keep saved calculations, device captures, and reports together.</div></div></div>
+
 
 <div class="modecontent active" id="calculatorsMode">
-<div class="quickbox calcquick"><strong>Quick Access</strong><div id="quickLinks" class="quicklinks"><span class="note">Your most-used and pinned tools will appear here.</span></div></div>
-<div class="mobilepicker"><label for="toolPicker">Choose a tool</label><select id="toolPicker">
-<option value="cctv">CCTV Storage</option><option value="power">Volts / Amps / Watts</option><option value="ohms">Ohm's Law</option><option value="battery">Battery Runtime</option><option value="bandwidth">Camera Bandwidth</option><option value="poeclass">PoE Class Check</option><option value="poe">PoE Budget</option><option value="fiber">Fiber Loss</option><option value="voltage">Voltage Drop</option><option value="labor">Labor + Markup</option>
-</select></div>
-<div class="tabs">
-<button class="tab active" data-tab="cctv">CCTV Storage</button>
-<button class="tab" data-tab="power">Volts / Amps / Watts</button>
-<button class="tab" data-tab="ohms">Ohm's Law</button>
-<button class="tab" data-tab="battery">Battery Runtime</button>
-<button class="tab" data-tab="bandwidth">Camera Bandwidth</button>
-<button class="tab" data-tab="poeclass">PoE Class Check</button>
-<button class="tab" data-tab="poe">PoE Budget</button>
-<button class="tab" data-tab="fiber">Fiber Loss</button>
-<button class="tab" data-tab="voltage">Voltage Drop</button>
-<button class="tab" data-tab="labor">Labor + Markup</button>
-</div>
-
+  <div class="calculator-intro">
+    <div><h1>Field Calculators</h1><p>Calculate CCTV storage, network power, fiber loss, electrical load and job estimates.</p></div>
+    <span class="calculator-free">Free · No account required</span>
+  </div>
+  <div class="calculator-layout">
+    <aside class="calculator-sidebar" aria-label="Calculator selection">
+      <h2>Calculators</h2>
+      <div class="mobilepicker"><label for="toolPicker">Choose a calculator</label><select id="toolPicker">
+        <optgroup label="Network &amp; security"><option value="cctv">CCTV Storage</option><option value="bandwidth">Camera Bandwidth</option><option value="poe">PoE Budget</option><option value="poeclass">PoE Class Check</option></optgroup>
+        <optgroup label="Electrical &amp; power"><option value="power">Volts / Amps / Watts</option><option value="ohms">Ohm's Law</option><option value="battery">Battery Runtime</option><option value="voltage">Voltage Drop</option></optgroup>
+        <optgroup label="Fiber &amp; estimating"><option value="fiber">Fiber Loss</option><option value="labor">Labor + Markup</option></optgroup>
+      </select></div>
+      <div class="quickbox calcquick"><strong>Quick Access</strong><div id="quickLinks" class="quicklinks"><span class="note">Your most-used and pinned tools will appear here.</span></div></div>
+      <nav class="tabs" aria-label="Free calculators">
+        <div class="calculator-group"><h3>Network &amp; security</h3>
+          <button class="tab active" type="button" data-tab="cctv" aria-pressed="true">CCTV Storage</button>
+          <button class="tab" type="button" data-tab="bandwidth" aria-pressed="false">Camera Bandwidth</button>
+          <button class="tab" type="button" data-tab="poe" aria-pressed="false">PoE Budget</button>
+          <button class="tab" type="button" data-tab="poeclass" aria-pressed="false">PoE Class Check</button>
+        </div>
+        <div class="calculator-group"><h3>Electrical &amp; power</h3>
+          <button class="tab" type="button" data-tab="power" aria-pressed="false">Volts / Amps / Watts</button>
+          <button class="tab" type="button" data-tab="ohms" aria-pressed="false">Ohm's Law</button>
+          <button class="tab" type="button" data-tab="battery" aria-pressed="false">Battery Runtime</button>
+          <button class="tab" type="button" data-tab="voltage" aria-pressed="false">Voltage Drop</button>
+        </div>
+        <div class="calculator-group"><h3>Fiber &amp; estimating</h3>
+          <button class="tab" type="button" data-tab="fiber" aria-pressed="false">Fiber Loss</button>
+          <button class="tab" type="button" data-tab="labor" aria-pressed="false">Labor + Markup</button>
+        </div>
+      </nav>
+    </aside>
+    <div class="calculator-content">
+<div id="calculatorProjectSlot"><div class="projectbox sharedproject" id="sharedProjectBox"><div class="projectline"><div class="field"><label for="projectName">Current Project / Site <span class="calculator-optional" style="font-weight:500;color:var(--muted)">(optional for calculators)</span></label><input id="projectName" type="text" maxlength="60" placeholder="Example: 123 Main St - MDF"></div></div><div class="note">Use a project name to keep saved calculations, device captures, and reports together.</div></div></div>
 <section id="cctv" class="panel active"><div class="grid">
 <div class="card"><h2>CCTV Storage Calculator</h2><p class="sub">Estimate recording storage from camera count, bitrate, retention, and recording schedule.</p><div class="fields">
 <div class="field"><label>Cameras</label><input id="cameras" type="number" min="1" value="16"></div>
@@ -372,6 +496,20 @@ body[data-field-view="workspace"] .footer-calculators {display:none}
 </div></section>
 
 
+    </div><!-- /calculator-content -->
+  </div><!-- /calculator-layout -->
+  <aside class="calculator-resources" aria-label="Related CableMint tools">
+    <div class="calculator-resource">
+      <strong>Device Capture app</strong>
+      <p>Scan labels and sync records with Personal Pro or an assigned Company field seat.</p>
+      <div class="calculator-resource-links"><a href="/device-capture/">App details</a><a href="https://play.google.com/store/apps/details?id=com.cableminttools.devicecapture" target="_blank" rel="noopener noreferrer">Google Play ↗</a><a href="/company-plan/">Company plan</a></div>
+    </div>
+    <div class="calculator-resource">
+      <strong>Project documentation</strong>
+      <p>Editable templates for cable tracking, CCTV, racks, fiber, access control and closeout.</p>
+      <div class="calculator-resource-links"><a href="/store/#documentation" data-cm-store-link="field_documentation">Documentation kits</a><a href="/store/" data-cm-store-link="field-tools">Browse templates</a></div>
+    </div>
+  </aside>
 </div><!-- /calculatorsMode -->
 
 <div class="modecontent" id="workspaceMode">
@@ -509,7 +647,6 @@ body[data-field-view="workspace"] .footer-calculators {display:none}
   </div><!-- /workspace-layout -->
 </div><!-- /workspaceMode -->
 
-<div class="footcta"><div><strong>Need full project documentation?</strong><p>Use CableMint templates for cable tracking, CCTV, racks, fiber, access control, and closeout.</p></div><a href="/store/" data-cm-store-link="field-tools">Shop CableMint Tools →</a></div>
 </div></main>
 <footer><div class="wrap">CableMint Field Tools<span class="footer-calculators"> · Calculations are planning aids, not engineering approval.</span></div></footer>
 <script>
@@ -911,6 +1048,7 @@ function openTool(id,track=true){
   document.querySelectorAll('.tab,.panel').forEach(x=>x.classList.remove('active'));
   const tab=document.querySelector('.tab[data-tab="'+id+'"]');
   if(tab)tab.classList.add('active');
+  document.querySelectorAll('.tab[data-tab]').forEach(button=>button.setAttribute('aria-pressed',String(button===tab)));
   if($(id))$(id).classList.add('active');
   if($('toolPicker'))$('toolPicker').value=id;
   localStorage.setItem('cm_last_tool',id);
