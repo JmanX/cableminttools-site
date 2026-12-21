@@ -1,0 +1,1463 @@
+{
+  "index.html": {
+    "CableMint Tools | Low Voltage & IT Field Tools": {
+      "es": "CableMint Tools | Herramientas de campo de baja tensión y TI",
+      "pt-BR": "CableMint Tools | Ferramentas de campo para baixa tensão e TI",
+      "fr": "CableMint Tools | Outils de terrain pour les courants faibles et l’informatique"
+    },
+    "CableMint": {
+      "es": "CableMint",
+      "pt-BR": "CableMint",
+      "fr": "CableMint"
+    },
+    "Tools": {
+      "es": "Tools",
+      "pt-BR": "Tools",
+      "fr": "Tools"
+    },
+    "Field Logbook": {
+      "es": "Bitácora de campo",
+      "pt-BR": "Diário de campo",
+      "fr": "Carnet de chantier"
+    },
+    "Field Tools": {
+      "es": "Herramientas de campo",
+      "pt-BR": "Ferramentas de campo",
+      "fr": "Outils de terrain"
+    },
+    "Device Capture": {
+      "es": "Device Capture",
+      "pt-BR": "Device Capture",
+      "fr": "Device Capture"
+    },
+    "Company Plan": {
+      "es": "Plan Company",
+      "pt-BR": "Plano Company",
+      "fr": "Offre Company"
+    },
+    "Free Calculators": {
+      "es": "Calculadoras gratis",
+      "pt-BR": "Calculadoras grátis",
+      "fr": "Calculatrices gratuites"
+    },
+    "Resources": {
+      "es": "Recursos",
+      "pt-BR": "Recursos",
+      "fr": "Ressources"
+    },
+    "About": {
+      "es": "Acerca de",
+      "pt-BR": "Sobre",
+      "fr": "À propos"
+    },
+    "Shop Downloads": {
+      "es": "Tienda de descargas",
+      "pt-BR": "Loja de arquivos",
+      "fr": "Boutique numérique"
+    },
+    "Log In": {
+      "es": "Iniciar sesión",
+      "pt-BR": "Entrar",
+      "fr": "Connexion"
+    },
+    "Personal Workspace": {
+      "es": "Espacio Personal",
+      "pt-BR": "Espaço pessoal",
+      "fr": "Espace personnel"
+    },
+    "Sign Up Free": {
+      "es": "Crear cuenta gratis",
+      "pt-BR": "Criar conta grátis",
+      "fr": "Créer un compte gratuit"
+    },
+    "Menu": {
+      "es": "Menú",
+      "pt-BR": "Menu",
+      "fr": "Menu"
+    },
+    "Company Dashboard": {
+      "es": "Panel de Company",
+      "pt-BR": "Painel Company",
+      "fr": "Tableau de bord Company"
+    },
+    "Low-Voltage Field Calculators, Documentation Tools and Estimating Templates": {
+      "es": "Calculadoras de baja tensión, herramientas de documentación y plantillas de presupuestos",
+      "pt-BR": "Calculadoras de baixa tensão, ferramentas de documentação e modelos de orçamento",
+      "fr": "Calculatrices courants faibles, outils de documentation et modèles de devis"
+    },
+    "FOR INSTALLATION BUSINESSES": {
+      "es": "PARA EMPRESAS DE INSTALACIÓN",
+      "pt-BR": "PARA EMPRESAS DE INSTALAÇÃO",
+      "fr": "POUR LES ENTREPRISES D’INSTALLATION"
+    },
+    "One workspace for your field team.": {
+      "es": "Un espacio de trabajo para tu equipo de campo.",
+      "pt-BR": "Um espaço de trabalho para sua equipe de campo.",
+      "fr": "Un espace de travail pour votre équipe de terrain."
+    },
+    "Assign projects, capture devices and keep installation records together. Company Plan: $54.99/month for three field seats.": {
+      "es": "Asigna proyectos, registra equipos y reúne la documentación de instalación. Plan Company: US$54.99 al mes para tres plazas de técnico.",
+      "pt-BR": "Atribua projetos, registre equipamentos e reúna os registros de instalação. Plano Company: US$54.99 por mês para três vagas de técnico.",
+      "fr": "Attribuez les projets, enregistrez les équipements et centralisez les dossiers d’installation. Offre Company : 54,99 USD/mois pour trois accès techniciens."
+    },
+    "Explore Company Plan →": {
+      "es": "Conoce el plan Company →",
+      "pt-BR": "Conheça o plano Company →",
+      "fr": "Découvrir l’offre Company →"
+    },
+    "Company Dashboard →": {
+      "es": "Panel de Company →",
+      "pt-BR": "Painel Company →",
+      "fr": "Tableau de bord Company →"
+    },
+    "Coming soon to the": {
+      "es": "Próximamente en",
+      "pt-BR": "Em breve na",
+      "fr": "Bientôt sur l’"
+    },
+    "App Store": {
+      "es": "App Store",
+      "pt-BR": "App Store",
+      "fr": "App Store"
+    },
+    "NEW · PHYSICAL PAPERBACK": {
+      "es": "NUEVO · LIBRO IMPRESO",
+      "pt-BR": "NOVO · LIVRO IMPRESSO",
+      "fr": "NOUVEAU · LIVRE PAPIER"
+    },
+    "Low Voltage Technician Field Logbook": {
+      "es": "Bitácora para técnicos de baja tensión",
+      "pt-BR": "Diário de campo para técnicos de baixa tensão",
+      "fr": "Carnet de chantier pour techniciens courants faibles"
+    },
+    "Keep CCTV, cabling, access control, networking and fiber field notes together. Sold on Amazon.": {
+      "es": "Reúne tus notas de CCTV, cableado, control de acceso, redes y fibra óptica. Disponible en Amazon.",
+      "pt-BR": "Reúna suas anotações de CFTV, cabeamento, controle de acesso, redes e fibra óptica. À venda na Amazon.",
+      "fr": "Rassemblez vos notes de vidéosurveillance, câblage, contrôle d’accès, réseaux et fibre optique. En vente sur Amazon."
+    },
+    "Explore the Book": {
+      "es": "Ver el libro",
+      "pt-BR": "Conheça o livro",
+      "fr": "Découvrir le livre"
+    },
+    "→": {
+      "es": "→",
+      "pt-BR": "→",
+      "fr": "→"
+    },
+    "NOW ON GOOGLE PLAY · COMING SOON TO THE APP STORE": {
+      "es": "EN GOOGLE PLAY · PRÓXIMAMENTE EN APP STORE",
+      "pt-BR": "NO GOOGLE PLAY · EM BREVE NA APP STORE",
+      "fr": "SUR GOOGLE PLAY · BIENTÔT SUR L’APP STORE"
+    },
+    "Meet": {
+      "es": "Conoce",
+      "pt-BR": "Conheça",
+      "fr": "Découvrez"
+    },
+    "CableMint Device Capture.": {
+      "es": "CableMint Device Capture.",
+      "pt-BR": "CableMint Device Capture.",
+      "fr": "CableMint Device Capture."
+    },
+    "Less typing. Cleaner records.": {
+      "es": "Menos escritura. Registros más claros.",
+      "pt-BR": "Menos digitação. Registros mais claros.",
+      "fr": "Moins de saisie. Des dossiers plus clairs."
+    },
+    "Scan equipment labels, review MAC addresses and serial numbers, organize devices by project and location, and sync field records with your CableMint web workspace.": {
+      "es": "Escanea etiquetas de equipos, revisa direcciones MAC y números de serie, organiza dispositivos por proyecto y ubicación, y sincroniza los registros con tu espacio web de CableMint.",
+      "pt-BR": "Escaneie etiquetas de equipamentos, confira endereços MAC e números de série, organize dispositivos por projeto e local e sincronize registros com seu espaço web CableMint.",
+      "fr": "Scannez les étiquettes des équipements, vérifiez les adresses MAC et les numéros de série, classez les appareils par projet et emplacement, puis synchronisez vos relevés avec votre espace web CableMint."
+    },
+    "✓ Scan & verify labels": {
+      "es": "✓ Escanea y verifica etiquetas",
+      "pt-BR": "✓ Escaneie e verifique etiquetas",
+      "fr": "✓ Scannez et vérifiez les étiquettes"
+    },
+    "✓ Organize by project": {
+      "es": "✓ Organiza por proyecto",
+      "pt-BR": "✓ Organize por projeto",
+      "fr": "✓ Classez par projet"
+    },
+    "✓ Offline capture queue": {
+      "es": "✓ Cola de registros sin conexión",
+      "pt-BR": "✓ Fila de registros offline",
+      "fr": "✓ File d’enregistrement hors ligne"
+    },
+    "✓ Web workspace sync": {
+      "es": "✓ Sincronización con el espacio web",
+      "pt-BR": "✓ Sincronização com o espaço web",
+      "fr": "✓ Synchronisation avec l’espace web"
+    },
+    "Personal Pro or an assigned Company field seat is required.": {
+      "es": "Se requiere Personal Pro o una plaza de técnico Company asignada.",
+      "pt-BR": "É necessário Personal Pro ou uma vaga de técnico Company atribuída.",
+      "fr": "Personal Pro ou un accès technicien Company attribué est nécessaire."
+    },
+    "A free account alone does not unlock Android Device Capture.": {
+      "es": "Una cuenta gratuita no habilita Device Capture para Android.",
+      "pt-BR": "Uma conta gratuita não libera o Device Capture para Android.",
+      "fr": "Un compte gratuit seul ne donne pas accès à Device Capture sur Android."
+    },
+    "Explore Device Capture": {
+      "es": "Conoce Device Capture",
+      "pt-BR": "Conheça o Device Capture",
+      "fr": "Découvrir Device Capture"
+    },
+    "Android app available on Google Play.": {
+      "es": "App Android disponible en Google Play.",
+      "pt-BR": "App Android disponível no Google Play.",
+      "fr": "Application Android disponible sur Google Play."
+    },
+    "Compare Personal Pro and Company plans": {
+      "es": "Compara los planes Personal Pro y Company",
+      "pt-BR": "Compare os planos Personal Pro e Company",
+      "fr": "Comparer les offres Personal Pro et Company"
+    },
+    ". App availability may vary by device or country.": {
+      "es": ". La disponibilidad de la app varía según el dispositivo o el país.",
+      "pt-BR": ". A disponibilidade do app pode variar conforme o dispositivo ou país.",
+      "fr": ". La disponibilité de l’application peut varier selon l’appareil ou le pays."
+    },
+    "▶": {
+      "es": "▶",
+      "pt-BR": "▶",
+      "fr": "▶"
+    },
+    "Watch 27-second app demo": {
+      "es": "Ver demo de la app (27 segundos)",
+      "pt-BR": "Veja a demonstração do app (27 segundos)",
+      "fr": "Voir la démo de l’application (27 secondes)"
+    },
+    "Galaxy S24 Ultra · local demonstration with synthetic data": {
+      "es": "Galaxy S24 Ultra · demostración local con datos ficticios",
+      "pt-BR": "Galaxy S24 Ultra · demonstração local com dados fictícios",
+      "fr": "Galaxy S24 Ultra · démonstration locale avec des données fictives"
+    },
+    "Save Time": {
+      "es": "Ahorra tiempo",
+      "pt-BR": "Economize tempo",
+      "fr": "Gagnez du temps"
+    },
+    "Structured templates for recurring field tasks": {
+      "es": "Plantillas estructuradas para tareas frecuentes",
+      "pt-BR": "Planilhas estruturadas para tarefas recorrentes",
+      "fr": "Modèles structurés pour les tâches récurrentes"
+    },
+    "Work Smarter": {
+      "es": "Trabaja mejor",
+      "pt-BR": "Trabalhe melhor",
+      "fr": "Travaillez plus efficacement"
+    },
+    "Keep project information organized": {
+      "es": "Mantén organizada la información del proyecto",
+      "pt-BR": "Mantenha as informações de projeto organizadas",
+      "fr": "Organisez les informations de vos projets"
+    },
+    "Built for Technicians": {
+      "es": "Para técnicos",
+      "pt-BR": "Feito para técnicos",
+      "fr": "Conçu pour les techniciens"
+    },
+    "Designed around practical field workflows": {
+      "es": "Diseñado para el trabajo práctico en campo",
+      "pt-BR": "Projetado para o trabalho real em campo",
+      "fr": "Adapté aux pratiques du terrain"
+    },
+    "Digital + Print": {
+      "es": "Digital e impreso",
+      "pt-BR": "Digital e impresso",
+      "fr": "Numérique et papier"
+    },
+    "Digital tools here; the physical Field Logbook is sold separately on Amazon": {
+      "es": "Herramientas digitales aquí; la bitácora impresa se vende por separado en Amazon",
+      "pt-BR": "Ferramentas digitais aqui; o diário impresso é vendido separadamente na Amazon",
+      "fr": "Outils numériques ici ; carnet papier vendu séparément sur Amazon"
+    },
+    "Get started with CableMint Field Tools": {
+      "es": "Empieza a usar CableMint Field Tools",
+      "pt-BR": "Comece a usar o CableMint Field Tools",
+      "fr": "Commencez avec CableMint Field Tools"
+    },
+    "Create a free account to start using CableMint's field tools. Sign in anytime to access your account and explore Personal Pro or the Company Plan.": {
+      "es": "Crea una cuenta gratuita para usar las herramientas de campo de CableMint. Inicia sesión cuando quieras para acceder a tu cuenta y conocer Personal Pro o el plan Company.",
+      "pt-BR": "Crie uma conta gratuita para usar as ferramentas de campo da CableMint. Entre quando quiser para acessar sua conta e conhecer Personal Pro ou o plano Company.",
+      "fr": "Créez un compte gratuit pour utiliser les outils de terrain CableMint. Connectez-vous à tout moment pour accéder à votre compte et découvrir Personal Pro ou Company."
+    },
+    "Create Free Account": {
+      "es": "Crear cuenta gratis",
+      "pt-BR": "Criar conta grátis",
+      "fr": "Créer un compte gratuit"
+    },
+    "FREE TECHNICIAN RESOURCES": {
+      "es": "RECURSOS GRATIS PARA TÉCNICOS",
+      "pt-BR": "RECURSOS GRATUITOS PARA TÉCNICOS",
+      "fr": "RESSOURCES GRATUITES POUR LES TECHNICIENS"
+    },
+    "Calculate before you install.": {
+      "es": "Calcula antes de instalar.",
+      "pt-BR": "Calcule antes de instalar.",
+      "fr": "Calculez avant d’installer."
+    },
+    "Free planning calculators for real CCTV and networking installations. Get an estimate, review the assumptions, then open the full Field Tools app for more.": {
+      "es": "Calculadoras gratis para instalaciones reales de CCTV y redes. Obtén una estimación, revisa los supuestos y abre Field Tools para ver más herramientas.",
+      "pt-BR": "Calculadoras gratuitas para instalações reais de CFTV e redes. Obtenha uma estimativa, revise as premissas e abra o Field Tools para mais ferramentas.",
+      "fr": "Calculatrices gratuites pour les installations de vidéosurveillance et de réseaux. Estimez vos besoins, vérifiez les hypothèses et ouvrez Field Tools pour d’autres outils."
+    },
+    "Free online calculator": {
+      "es": "Calculadora gratis en línea",
+      "pt-BR": "Calculadora online gratuita",
+      "fr": "Calculatrice en ligne gratuite"
+    },
+    "PoE Budget Calculator": {
+      "es": "Calculadora de potencia PoE",
+      "pt-BR": "Calculadora de potência PoE",
+      "fr": "Calculatrice de budget PoE"
+    },
+    "Enter devices, watts per device, planning headroom, and switch power budget to size a PoE installation.": {
+      "es": "Ingresa la cantidad de equipos, vatios por equipo, margen de seguridad y presupuesto de potencia del switch para dimensionar una instalación PoE.",
+      "pt-BR": "Informe os dispositivos, watts por dispositivo, margem de segurança e orçamento de potência do switch para dimensionar uma instalação PoE.",
+      "fr": "Indiquez le nombre d’appareils, la puissance en watts par appareil, la marge de sécurité et le budget de puissance du switch pour dimensionner une installation PoE."
+    },
+    "Calculate PoE Budget →": {
+      "es": "Calcular potencia PoE →",
+      "pt-BR": "Calcular potência PoE →",
+      "fr": "Calculer le budget PoE →"
+    },
+    "CCTV Storage Calculator": {
+      "es": "Calculadora de almacenamiento CCTV",
+      "pt-BR": "Calculadora de armazenamento CFTV",
+      "fr": "Calculatrice de stockage vidéo"
+    },
+    "Estimate storage needs using camera count, average bitrate, recording hours, retention and extra allowance.": {
+      "es": "Estima el almacenamiento usando la cantidad de cámaras, tasa de bits promedio, horas de grabación, retención y margen adicional.",
+      "pt-BR": "Estime o armazenamento usando a quantidade de câmeras, taxa de bits média, horas de gravação, retenção e margem adicional.",
+      "fr": "Estimez le stockage selon le nombre de caméras, le débit binaire moyen, les heures d’enregistrement, la durée de conservation et une marge supplémentaire."
+    },
+    "Calculate CCTV Storage →": {
+      "es": "Calcular almacenamiento CCTV →",
+      "pt-BR": "Calcular armazenamento CFTV →",
+      "fr": "Calculer le stockage vidéo →"
+    },
+    "Full tool collection": {
+      "es": "Todas las herramientas",
+      "pt-BR": "Todas as ferramentas",
+      "fr": "Ensemble des outils"
+    },
+    "All CableMint Field Tools": {
+      "es": "Todas las herramientas de CableMint",
+      "pt-BR": "Todas as ferramentas CableMint",
+      "fr": "Tous les outils de terrain CableMint"
+    },
+    "Open the field app for camera bandwidth, voltage drop, fiber loss, labor markup, project tracking, and other tools.": {
+      "es": "Abre la app web para calcular ancho de banda de cámaras, caída de tensión, pérdidas en fibra, recargo de mano de obra, seguimiento de proyectos y más.",
+      "pt-BR": "Abra o app web para calcular largura de banda de câmeras, queda de tensão, perdas na fibra, acréscimo de mão de obra, acompanhar projetos e muito mais.",
+      "fr": "Ouvrez l’application web pour calculer la bande passante des caméras, la chute de tension, les pertes optiques, la majoration de main-d’œuvre, suivre vos projets et plus encore."
+    },
+    "Open All Field Tools →": {
+      "es": "Abrir todas las herramientas →",
+      "pt-BR": "Abrir todas as ferramentas →",
+      "fr": "Ouvrir tous les outils →"
+    },
+    "FIELD-READY RESOURCES": {
+      "es": "RECURSOS PARA EL TRABAJO EN CAMPO",
+      "pt-BR": "RECURSOS PARA O TRABALHO EM CAMPO",
+      "fr": "RESSOURCES POUR LE TERRAIN"
+    },
+    "Tools for real projects.": {
+      "es": "Herramientas para proyectos reales.",
+      "pt-BR": "Ferramentas para projetos reais.",
+      "fr": "Des outils pour vos projets réels."
+    },
+    "Start with the workflow you need today. Every resource in this section is a digital tool or download. Our separate printed Field Logbook is available on Amazon below.": {
+      "es": "Empieza con el flujo que necesitas hoy. Todos los recursos de esta sección son herramientas o descargas digitales. La bitácora impresa se vende por separado en Amazon.",
+      "pt-BR": "Comece pelo fluxo de trabalho que você precisa hoje. Todos os recursos desta seção são ferramentas ou arquivos digitais. O diário impresso é vendido separadamente na Amazon.",
+      "fr": "Commencez par le processus dont vous avez besoin aujourd’hui. Toutes les ressources de cette section sont numériques ou téléchargeables. Notre carnet papier est vendu séparément sur Amazon."
+    },
+    "Bundle · Excel + Google Sheets": {
+      "es": "Paquete · Excel + Google Sheets",
+      "pt-BR": "Pacote · Excel + Google Sheets",
+      "fr": "Lot · Excel + Google Sheets"
+    },
+    "Estimating + Change Order Bundle": {
+      "es": "Paquete de presupuestos y órdenes de cambio",
+      "pt-BR": "Pacote de orçamentos e aditivos",
+      "fr": "Lot devis et travaux modificatifs"
+    },
+    "Price the original job, then manage added scope, approvals, schedule impact, billing, and profit with two complete CableMint contractor workbooks.": {
+      "es": "Cotiza el trabajo original y gestiona alcance adicional, aprobaciones, impacto en plazos, facturación y ganancias con dos libros de trabajo completos de CableMint.",
+      "pt-BR": "Precifique o trabalho original e gerencie o escopo adicional, aprovações, impacto no cronograma, faturamento e lucro com duas planilhas completas CableMint.",
+      "fr": "Chiffrez les travaux initiaux, puis gérez les travaux supplémentaires, validations, délais, facturation et bénéfices avec deux classeurs CableMint complets."
+    },
+    "View Estimating + Change Order Bundle →": {
+      "es": "Ver paquete de presupuestos y órdenes de cambio →",
+      "pt-BR": "Ver pacote de orçamentos e aditivos →",
+      "fr": "Voir le lot devis et travaux modificatifs →"
+    },
+    "Estimator · Google Sheets + Excel": {
+      "es": "Cotizador · Google Sheets + Excel",
+      "pt-BR": "Orçamento · Google Sheets + Excel",
+      "fr": "Devis · Google Sheets + Excel"
+    },
+    "Low Voltage Estimate + Profit Calculator": {
+      "es": "Calculadora de presupuestos y ganancias de baja tensión",
+      "pt-BR": "Calculadora de orçamento e lucro de baixa tensão",
+      "fr": "Calculatrice de devis et de bénéfice courants faibles"
+    },
+    "Build the original quote with labor, materials, overhead, contingency, profit, tax, and customer totals before the job starts.": {
+      "es": "Prepara la cotización original con mano de obra, materiales, gastos generales, contingencias, ganancias, impuestos y total para el cliente antes de empezar.",
+      "pt-BR": "Monte o orçamento original com mão de obra, materiais, despesas indiretas, contingência, lucro, impostos e total para o cliente antes de iniciar.",
+      "fr": "Préparez le devis initial avec la main-d’œuvre, le matériel, les frais généraux, les imprévus, le bénéfice, les taxes et le total client avant le début des travaux."
+    },
+    "View Estimate + Profit Calculator →": {
+      "es": "Ver calculadora de presupuestos y ganancias →",
+      "pt-BR": "Ver calculadora de orçamento e lucro →",
+      "fr": "Voir la calculatrice de devis et de bénéfice →"
+    },
+    "Change Orders · Excel + Google Sheets": {
+      "es": "Órdenes de cambio · Excel + Google Sheets",
+      "pt-BR": "Aditivos · Excel + Google Sheets",
+      "fr": "Travaux modificatifs · Excel + Google Sheets"
+    },
+    "Change Order Tracker + Cost Calculator": {
+      "es": "Seguimiento de órdenes de cambio y calculadora de costos",
+      "pt-BR": "Controle de aditivos e calculadora de custos",
+      "fr": "Suivi des travaux modificatifs et calculatrice de coûts"
+    },
+    "Price added scope, track approvals and schedule impact, protect margin, and follow approved change orders through billing and payment.": {
+      "es": "Cotiza el alcance adicional, registra aprobaciones e impacto en plazos, protege el margen y da seguimiento a la facturación y el pago de cambios aprobados.",
+      "pt-BR": "Precifique o escopo adicional, acompanhe aprovações e impacto no cronograma, proteja a margem e acompanhe o faturamento e pagamento dos aditivos aprovados.",
+      "fr": "Chiffrez les travaux supplémentaires, suivez les validations et les délais, protégez votre marge et suivez la facturation et le paiement des modifications approuvées."
+    },
+    "View Change Order Tracker →": {
+      "es": "Ver seguimiento de órdenes de cambio →",
+      "pt-BR": "Ver controle de aditivos →",
+      "fr": "Voir le suivi des travaux modificatifs →"
+    },
+    "Digital Download · 7 Excel Workbooks": {
+      "es": "Descarga digital · 7 libros de Excel",
+      "pt-BR": "Download digital · 7 planilhas Excel",
+      "fr": "Téléchargement numérique · 7 classeurs Excel"
+    },
+    "Complete Field Documentation System": {
+      "es": "Sistema completo de documentación de campo",
+      "pt-BR": "Sistema completo de documentação de campo",
+      "fr": "Système complet de documentation de terrain"
+    },
+    "Document cables, devices, CCTV, racks, fiber, access control, and project closeout with a seven-workbook ZIP bundle, including the master 10-tab documentation system.": {
+      "es": "Documenta cables, equipos, CCTV, racks, fibra, control de acceso y cierre de proyectos con un paquete ZIP de siete libros, incluido el sistema principal de 10 pestañas.",
+      "pt-BR": "Documente cabos, equipamentos, CFTV, racks, fibra, controle de acesso e encerramento de projetos com um pacote ZIP de sete planilhas, incluindo o sistema principal de 10 abas.",
+      "fr": "Documentez câbles, appareils, vidéosurveillance, baies, fibre, contrôle d’accès et réception des projets avec un lot ZIP de sept classeurs, dont le système principal à dix onglets."
+    },
+    "View Complete Bundle →": {
+      "es": "Ver paquete completo →",
+      "pt-BR": "Ver pacote completo →",
+      "fr": "Voir le lot complet →"
+    },
+    "Free Web App": {
+      "es": "App web gratuita",
+      "pt-BR": "App web gratuito",
+      "fr": "Application web gratuite"
+    },
+    "CableMint Field Tools": {
+      "es": "CableMint Field Tools",
+      "pt-BR": "CableMint Field Tools",
+      "fr": "CableMint Field Tools"
+    },
+    "Run CCTV storage, PoE budget, fiber loss, voltage drop, and labor markup calculations from your phone.": {
+      "es": "Calcula almacenamiento CCTV, potencia PoE, pérdidas en fibra, caída de tensión y recargo de mano de obra desde tu teléfono.",
+      "pt-BR": "Calcule armazenamento CFTV, potência PoE, perdas na fibra, queda de tensão e acréscimo de mão de obra pelo celular.",
+      "fr": "Calculez le stockage vidéo, le budget PoE, les pertes optiques, la chute de tension et la majoration de main-d’œuvre depuis votre téléphone."
+    },
+    "Open Free Field Tools →": {
+      "es": "Abrir herramientas gratis →",
+      "pt-BR": "Abrir ferramentas grátis →",
+      "fr": "Ouvrir les outils gratuits →"
+    },
+    "Digital Download": {
+      "es": "Descarga digital",
+      "pt-BR": "Download digital",
+      "fr": "Téléchargement numérique"
+    },
+    "Low Voltage Cable + Device Tracker Bundle": {
+      "es": "Paquete de seguimiento de cables y equipos de baja tensión",
+      "pt-BR": "Pacote de controle de cabos e equipamentos de baixa tensão",
+      "fr": "Lot de suivi des câbles et équipements courants faibles"
+    },
+    "Organize cable runs, labels, endpoints, device details, and project records in one field-friendly system.": {
+      "es": "Organiza tendidos de cable, etiquetas, extremos, datos de equipos y registros de proyectos en un sistema práctico para el campo.",
+      "pt-BR": "Organize lançamentos de cabos, etiquetas, extremidades, dados dos equipamentos e registros dos projetos em um sistema prático para campo.",
+      "fr": "Organisez les cheminements de câbles, étiquettes, extrémités, détails des appareils et dossiers de projet dans un système adapté au terrain."
+    },
+    "View Cable Tracker →": {
+      "es": "Ver seguimiento de cables →",
+      "pt-BR": "Ver controle de cabos →",
+      "fr": "Voir le suivi des câbles →"
+    },
+    "CCTV Site Survey Kit": {
+      "es": "Kit de inspección de sitio CCTV",
+      "pt-BR": "Kit de vistoria técnica de CFTV",
+      "fr": "Kit de relevé de site vidéosurveillance"
+    },
+    "Capture camera locations, site conditions, mounting details, network notes, and planning information before installation.": {
+      "es": "Registra ubicaciones de cámaras, condiciones del sitio, montaje, notas de red y datos de planificación antes de instalar.",
+      "pt-BR": "Registre locais de câmeras, condições do local, detalhes de montagem, notas de rede e dados de planejamento antes da instalação.",
+      "fr": "Relevez les emplacements des caméras, conditions du site, détails de montage, notes réseau et informations de planification avant l’installation."
+    },
+    "View CCTV Kit →": {
+      "es": "Ver kit CCTV →",
+      "pt-BR": "Ver kit CFTV →",
+      "fr": "Voir le kit vidéosurveillance →"
+    },
+    "Network Rack Documentation Kit": {
+      "es": "Kit de documentación de racks de red",
+      "pt-BR": "Kit de documentação de racks de rede",
+      "fr": "Kit de documentation des baies réseau"
+    },
+    "Keep rack, patch-panel, port, device, and network documentation organized for installs, service, and handoff.": {
+      "es": "Organiza la documentación de racks, paneles de parcheo, puertos, equipos y redes para instalación, servicio y entrega.",
+      "pt-BR": "Organize a documentação de racks, patch panels, portas, equipamentos e redes para instalação, manutenção e entrega.",
+      "fr": "Organisez la documentation des baies, panneaux de brassage, ports, appareils et réseaux pour l’installation, la maintenance et la remise au client."
+    },
+    "View Rack Kit →": {
+      "es": "Ver kit de racks →",
+      "pt-BR": "Ver kit de racks →",
+      "fr": "Voir le kit de baies →"
+    },
+    "Fiber Optic Documentation Kit": {
+      "es": "Kit de documentación de fibra óptica",
+      "pt-BR": "Kit de documentação de fibra óptica",
+      "fr": "Kit de documentation fibre optique"
+    },
+    "Track fiber runs, strands, endpoints, labeling, and supporting records in a cleaner, repeatable workflow.": {
+      "es": "Registra tendidos de fibra, hilos, extremos, etiquetado y documentos de respaldo en un flujo claro y repetible.",
+      "pt-BR": "Acompanhe lançamentos de fibra, filamentos, extremidades, etiquetagem e registros de apoio em um fluxo claro e repetível.",
+      "fr": "Suivez les liaisons fibre, brins, extrémités, étiquetage et justificatifs dans un processus clair et reproductible."
+    },
+    "View Fiber Kit →": {
+      "es": "Ver kit de fibra →",
+      "pt-BR": "Ver kit de fibra →",
+      "fr": "Voir le kit fibre →"
+    },
+    "Access Control Door Checklist + Tracker": {
+      "es": "Lista de verificación y seguimiento de puertas de control de acceso",
+      "pt-BR": "Checklist e controle de portas de controle de acesso",
+      "fr": "Liste de contrôle et suivi des portes de contrôle d’accès"
+    },
+    "Document doors, hardware, access-control details, installation status, and project coordination information.": {
+      "es": "Documenta puertas, herrajes, datos de control de acceso, estado de instalación y coordinación del proyecto.",
+      "pt-BR": "Documente portas, ferragens, detalhes do controle de acesso, status da instalação e coordenação do projeto.",
+      "fr": "Documentez les portes, la quincaillerie, le contrôle d’accès, l’état d’installation et la coordination du projet."
+    },
+    "View Access Control Kit →": {
+      "es": "Ver kit de control de acceso →",
+      "pt-BR": "Ver kit de controle de acesso →",
+      "fr": "Voir le kit contrôle d’accès →"
+    },
+    "From the original estimate to the final change order.": {
+      "es": "Desde el presupuesto original hasta la última orden de cambio.",
+      "pt-BR": "Do orçamento original até o último aditivo.",
+      "fr": "Du devis initial aux derniers travaux modificatifs."
+    },
+    "These two CableMint tools are designed to cover different parts of the same contractor workflow.": {
+      "es": "Estas dos herramientas CableMint cubren etapas distintas del mismo flujo de trabajo del contratista.",
+      "pt-BR": "Essas duas ferramentas CableMint cobrem etapas diferentes do mesmo fluxo de trabalho da contratada.",
+      "fr": "Ces deux outils CableMint couvrent différentes étapes du processus de l’installateur."
+    },
+    "Step 1 · Before the job": {
+      "es": "Paso 1 · Antes del trabajo",
+      "pt-BR": "Etapa 1 · Antes do trabalho",
+      "fr": "Étape 1 · Avant le chantier"
+    },
+    "Estimate + Profit Calculator": {
+      "es": "Calculadora de presupuestos y ganancias",
+      "pt-BR": "Calculadora de orçamento e lucro",
+      "fr": "Calculatrice de devis et de bénéfice"
+    },
+    "Price the original scope and see cost, markup, profit, tax, and the customer total before you send the quote.": {
+      "es": "Cotiza el alcance original y revisa costos, recargos, ganancias, impuestos y total para el cliente antes de enviar la cotización.",
+      "pt-BR": "Precifique o escopo original e veja custo, acréscimo, lucro, impostos e total do cliente antes de enviar o orçamento.",
+      "fr": "Chiffrez le périmètre initial et visualisez coûts, majoration, bénéfice, taxes et total client avant d’envoyer le devis."
+    },
+    "Step 2 · When scope changes": {
+      "es": "Paso 2 · Cuando cambia el alcance",
+      "pt-BR": "Etapa 2 · Quando o escopo muda",
+      "fr": "Étape 2 · Si le périmètre change"
+    },
+    "Price added work, document approval and schedule impact, then track billing and payment without losing the margin.": {
+      "es": "Cotiza el trabajo adicional, documenta aprobaciones e impacto en plazos y sigue la facturación y el pago sin perder margen.",
+      "pt-BR": "Precifique o trabalho adicional, documente aprovação e impacto no cronograma e acompanhe faturamento e pagamento sem perder margem.",
+      "fr": "Chiffrez les travaux supplémentaires, documentez validation et délais, puis suivez la facturation et le paiement sans perdre de marge."
+    },
+    "Get Both in the Estimating + Change Order Bundle →": {
+      "es": "Obtén ambas herramientas en el paquete →",
+      "pt-BR": "Obtenha ambas no pacote de orçamentos e aditivos →",
+      "fr": "Obtenir les deux outils dans le lot →"
+    },
+    "Prefer taking notes on paper while you're on site? Keep installation records for cabling, CCTV, access control, networking, fiber, and projects together in one field-focused book.": {
+      "es": "¿Prefieres tomar notas en papel en la obra? Reúne registros de instalación de cableado, CCTV, control de acceso, redes, fibra y proyectos en una bitácora de campo.",
+      "pt-BR": "Prefere anotar no papel durante a obra? Reúna registros de instalação de cabeamento, CFTV, controle de acesso, redes, fibra e projetos em um diário de campo.",
+      "fr": "Vous préférez prendre des notes sur papier sur le chantier ? Rassemblez vos relevés de câblage, vidéosurveillance, contrôle d’accès, réseaux, fibre et projets dans un carnet de terrain."
+    },
+    "One Site. One Book.": {
+      "es": "Un sitio. Un libro.",
+      "pt-BR": "Um local. Um livro.",
+      "fr": "Un chantier. Un carnet."
+    },
+    "Technician-focused": {
+      "es": "Pensado para técnicos",
+      "pt-BR": "Feito para técnicos",
+      "fr": "Conçu pour les techniciens"
+    },
+    "Printed paperback": {
+      "es": "Libro impreso",
+      "pt-BR": "Livro impresso",
+      "fr": "Livre papier"
+    },
+    "View the Field Logbook on Amazon →": {
+      "es": "Ver la bitácora en Amazon →",
+      "pt-BR": "Ver diário de campo na Amazon →",
+      "fr": "Voir le carnet sur Amazon →"
+    },
+    "Physical book purchased on Amazon. Digital downloads and CableMint Field Tools use separate checkouts. Price and availability are shown on Amazon.": {
+      "es": "Libro físico vendido en Amazon. Las descargas digitales y CableMint Field Tools se compran por separado. Precio y disponibilidad en Amazon.",
+      "pt-BR": "Livro físico comprado na Amazon. Downloads digitais e CableMint Field Tools usam pagamentos separados. Preço e disponibilidade na Amazon.",
+      "fr": "Livre papier acheté sur Amazon. Les téléchargements et CableMint Field Tools utilisent des paiements distincts. Prix et disponibilité sur Amazon."
+    },
+    "Affiliate disclosure:": {
+      "es": "Aviso de afiliación:",
+      "pt-BR": "Aviso de afiliado:",
+      "fr": "Information d’affiliation :"
+    },
+    "As an Amazon Associate I earn from qualifying purchases.": {
+      "es": "Como afiliado de Amazon, recibo comisiones por compras que reúnen los requisitos.",
+      "pt-BR": "Como associado da Amazon, recebo comissões por compras qualificadas.",
+      "fr": "En tant que Partenaire Amazon, je perçois une commission sur les achats admissibles."
+    },
+    "LEARN WITH CABLEMINT": {
+      "es": "APRENDE CON CABLEMINT",
+      "pt-BR": "APRENDA COM A CABLEMINT",
+      "fr": "APPRENEZ AVEC CABLEMINT"
+    },
+    "Practical field content.": {
+      "es": "Contenido práctico de campo.",
+      "pt-BR": "Conteúdo prático de campo.",
+      "fr": "Des contenus pratiques pour le terrain."
+    },
+    "Short lessons, walkthroughs, workflow ideas, and field-focused content built around the same problems the tools are designed to solve.": {
+      "es": "Lecciones breves, guías, ideas de trabajo y contenido de campo sobre los mismos problemas que resuelven nuestras herramientas.",
+      "pt-BR": "Aulas curtas, tutoriais, ideias de fluxo de trabalho e conteúdo de campo sobre os mesmos problemas que nossas ferramentas resolvem.",
+      "fr": "Leçons courtes, démonstrations, idées de processus et contenus de terrain sur les problèmes que nos outils aident à résoudre."
+    },
+    "YouTube": {
+      "es": "YouTube",
+      "pt-BR": "YouTube",
+      "fr": "YouTube"
+    },
+    "Walkthroughs, field tips, workflow ideas, and practical explanations.": {
+      "es": "Guías, consejos de campo, ideas de trabajo y explicaciones prácticas.",
+      "pt-BR": "Tutoriais, dicas de campo, ideias de fluxo de trabalho e explicações práticas.",
+      "fr": "Démonstrations, conseils de terrain, méthodes et explications pratiques."
+    },
+    "Visit CableMint Tools →": {
+      "es": "Visitar CableMint Tools →",
+      "pt-BR": "Visitar CableMint Tools →",
+      "fr": "Visiter CableMint Tools →"
+    },
+    "TikTok": {
+      "es": "TikTok",
+      "pt-BR": "TikTok",
+      "fr": "TikTok"
+    },
+    "Quick field tips and short-form low-voltage and IT content.": {
+      "es": "Consejos rápidos y contenido breve de baja tensión y TI.",
+      "pt-BR": "Dicas rápidas e conteúdo curto de baixa tensão e TI.",
+      "fr": "Conseils rapides et contenus courts sur les courants faibles et l’informatique."
+    },
+    "Follow @cableminttools →": {
+      "es": "Seguir @cableminttools →",
+      "pt-BR": "Seguir @cableminttools →",
+      "fr": "Suivre @cableminttools →"
+    },
+    "Instagram": {
+      "es": "Instagram",
+      "pt-BR": "Instagram",
+      "fr": "Instagram"
+    },
+    "Reels, field tips, project-documentation ideas, and CableMint updates.": {
+      "es": "Reels, consejos de campo, ideas para documentar proyectos y novedades de CableMint.",
+      "pt-BR": "Reels, dicas de campo, ideias de documentação de projetos e novidades da CableMint.",
+      "fr": "Reels, conseils de terrain, idées de documentation et actualités CableMint."
+    },
+    "WHY CABLEMINT": {
+      "es": "POR QUÉ CABLEMINT",
+      "pt-BR": "POR QUE CABLEMINT",
+      "fr": "POURQUOI CABLEMINT"
+    },
+    "Better estimates. Cleaner documentation. Less hunting for information.": {
+      "es": "Mejores presupuestos. Documentación más clara. Menos tiempo buscando información.",
+      "pt-BR": "Melhores orçamentos. Documentação mais clara. Menos tempo procurando informações.",
+      "fr": "De meilleurs devis. Une documentation plus claire. Moins de temps à chercher les informations."
+    },
+    "Estimate": {
+      "es": "Presupuesta",
+      "pt-BR": "Orçar",
+      "fr": "Chiffrer"
+    },
+    "Build clearer job pricing around labor, materials, overhead, and profit.": {
+      "es": "Prepara precios de trabajo más claros con mano de obra, materiales, gastos generales y ganancias.",
+      "pt-BR": "Monte preços mais claros de serviços com mão de obra, materiais, despesas indiretas e lucro.",
+      "fr": "Chiffrez vos travaux avec la main-d’œuvre, le matériel, les frais généraux et le bénéfice."
+    },
+    "Plan": {
+      "es": "Planifica",
+      "pt-BR": "Planejar",
+      "fr": "Planifier"
+    },
+    "Capture important details before installation starts.": {
+      "es": "Registra los detalles importantes antes de instalar.",
+      "pt-BR": "Registre detalhes importantes antes da instalação.",
+      "fr": "Relevez les détails importants avant l’installation."
+    },
+    "Document": {
+      "es": "Documenta",
+      "pt-BR": "Documentar",
+      "fr": "Documenter"
+    },
+    "Keep field information organized and easy to reference.": {
+      "es": "Mantén la información de campo organizada y fácil de consultar.",
+      "pt-BR": "Mantenha as informações de campo organizadas e fáceis de consultar.",
+      "fr": "Gardez les informations de terrain organisées et faciles à consulter."
+    },
+    "Complete": {
+      "es": "Completa",
+      "pt-BR": "Concluir",
+      "fr": "Finaliser"
+    },
+    "Finish projects with cleaner records and fewer loose ends.": {
+      "es": "Cierra proyectos con registros más claros y menos pendientes.",
+      "pt-BR": "Conclua projetos com registros mais claros e menos pendências.",
+      "fr": "Terminez vos projets avec des dossiers plus clairs et moins de points en suspens."
+    },
+    "ABOUT CABLEMINT TOOLS": {
+      "es": "ACERCA DE CABLEMINT TOOLS",
+      "pt-BR": "SOBRE A CABLEMINT TOOLS",
+      "fr": "À PROPOS DE CABLEMINT TOOLS"
+    },
+    "Digital tools for connected work.": {
+      "es": "Herramientas digitales para un trabajo conectado.",
+      "pt-BR": "Ferramentas digitais para um trabalho conectado.",
+      "fr": "Des outils numériques pour un travail connecté."
+    },
+    "CableMint Tools creates practical digital tools, web software, and downloadable spreadsheet resources for low-voltage, networking, security, and IT professionals. Our digital tools and downloads remain separate from the physical Field Logbook, which is sold through Amazon. The goal is simple: make estimating, planning, documentation, and project tracking easier to use on real jobs.": {
+      "es": "CableMint Tools crea herramientas digitales, software web y hojas de cálculo descargables para profesionales de baja tensión, redes, seguridad y TI. Las herramientas y descargas digitales son independientes de la bitácora física vendida en Amazon. El objetivo es facilitar los presupuestos, la planificación, la documentación y el seguimiento de proyectos en trabajos reales.",
+      "pt-BR": "A CableMint Tools cria ferramentas digitais, software web e planilhas para profissionais de baixa tensão, redes, segurança e TI. As ferramentas e downloads digitais são separados do diário físico vendido pela Amazon. O objetivo é facilitar orçamentos, planejamento, documentação e acompanhamento de projetos em trabalhos reais.",
+      "fr": "CableMint Tools crée des outils numériques, des logiciels web et des feuilles de calcul téléchargeables pour les professionnels des courants faibles, des réseaux, de la sécurité et de l’informatique. Ces ressources sont distinctes du carnet papier vendu sur Amazon. Notre objectif : faciliter le chiffrage, la planification, la documentation et le suivi des projets réels."
+    },
+    "Shop Digital Downloads": {
+      "es": "Comprar descargas digitales",
+      "pt-BR": "Comprar arquivos digitais",
+      "fr": "Acheter des fichiers numériques"
+    },
+    "LEGAL & SUPPORT": {
+      "es": "LEGAL Y SOPORTE",
+      "pt-BR": "INFORMAÇÕES LEGAIS E SUPORTE",
+      "fr": "MENTIONS LÉGALES ET ASSISTANCE"
+    },
+    "Policies and customer information.": {
+      "es": "Políticas e información para clientes.",
+      "pt-BR": "Políticas e informações para clientes.",
+      "fr": "Politiques et informations clients."
+    },
+    "Review CableMint Tools' terms, privacy practices, and refund policy before purchasing or subscribing.": {
+      "es": "Revisa los términos, privacidad y política de reembolsos de CableMint Tools antes de comprar o suscribirte.",
+      "pt-BR": "Confira os termos, práticas de privacidade e política de reembolso da CableMint Tools antes de comprar ou assinar.",
+      "fr": "Consultez les conditions, la politique de confidentialité et de remboursement de CableMint Tools avant tout achat ou abonnement."
+    },
+    "Terms of Service": {
+      "es": "Términos de servicio",
+      "pt-BR": "Termos de serviço",
+      "fr": "Conditions d’utilisation"
+    },
+    "Privacy Policy": {
+      "es": "Política de privacidad",
+      "pt-BR": "Política de privacidade",
+      "fr": "Politique de confidentialité"
+    },
+    "Refund Policy": {
+      "es": "Política de reembolsos",
+      "pt-BR": "Política de reembolso",
+      "fr": "Politique de remboursement"
+    },
+    "Customer Support": {
+      "es": "Atención al cliente",
+      "pt-BR": "Suporte ao cliente",
+      "fr": "Assistance clients"
+    },
+    "CableMint Tools": {
+      "es": "CableMint Tools",
+      "pt-BR": "CableMint Tools",
+      "fr": "CableMint Tools"
+    },
+    "Digital Tools for Connected Work": {
+      "es": "Herramientas digitales para un trabajo conectado",
+      "pt-BR": "Ferramentas digitais para um trabalho conectado",
+      "fr": "Outils numériques pour un travail connecté"
+    },
+    "Home": {
+      "es": "Inicio",
+      "pt-BR": "Início",
+      "fr": "Accueil"
+    },
+    "Pricing": {
+      "es": "Precios",
+      "pt-BR": "Preços",
+      "fr": "Tarifs"
+    },
+    "Terms": {
+      "es": "Términos",
+      "pt-BR": "Termos",
+      "fr": "Conditions"
+    },
+    "Privacy": {
+      "es": "Privacidad",
+      "pt-BR": "Privacidade",
+      "fr": "Confidentialité"
+    },
+    "Refunds": {
+      "es": "Reembolsos",
+      "pt-BR": "Reembolsos",
+      "fr": "Remboursements"
+    }
+  },
+  "company-plan/index.html": {
+    "Company Plan | CableMint Tools": {
+      "es": "Plan Company | CableMint Tools",
+      "pt-BR": "Plano Company | CableMint Tools",
+      "fr": "Offre Company | CableMint Tools"
+    },
+    "Skip to content": {
+      "es": "Ir al contenido",
+      "pt-BR": "Ir para o conteúdo",
+      "fr": "Aller au contenu"
+    },
+    "CableMint Tools": {
+      "es": "CableMint Tools",
+      "pt-BR": "CableMint Tools",
+      "fr": "CableMint Tools"
+    },
+    "Home": {
+      "es": "Inicio",
+      "pt-BR": "Início",
+      "fr": "Accueil"
+    },
+    "Device Capture": {
+      "es": "Device Capture",
+      "pt-BR": "Device Capture",
+      "fr": "Device Capture"
+    },
+    "Company Plan": {
+      "es": "Plan Company",
+      "pt-BR": "Plano Company",
+      "fr": "Offre Company"
+    },
+    "Pricing": {
+      "es": "Precios",
+      "pt-BR": "Preços",
+      "fr": "Tarifs"
+    },
+    "Field Tools": {
+      "es": "Herramientas de campo",
+      "pt-BR": "Ferramentas de campo",
+      "fr": "Outils de terrain"
+    },
+    "Shop": {
+      "es": "Tienda",
+      "pt-BR": "Loja",
+      "fr": "Boutique"
+    },
+    "Company Dashboard": {
+      "es": "Panel de Company",
+      "pt-BR": "Painel Company",
+      "fr": "Tableau de bord Company"
+    },
+    "Log In": {
+      "es": "Iniciar sesión",
+      "pt-BR": "Entrar",
+      "fr": "Connexion"
+    },
+    "CableMint Company Plan · For installation businesses": {
+      "es": "Plan CableMint Company · Para empresas de instalación",
+      "pt-BR": "Plano CableMint Company · Para empresas de instalação",
+      "fr": "Offre CableMint Company · Pour les entreprises d’installation"
+    },
+    "One workspace for": {
+      "es": "Un espacio de trabajo para",
+      "pt-BR": "Um espaço de trabalho para",
+      "fr": "Un espace de travail pour"
+    },
+    "your field team.": {
+      "es": "tu equipo de campo.",
+      "pt-BR": "sua equipe de campo.",
+      "fr": "votre équipe de terrain."
+    },
+    "Keep low-voltage installation records in one place. Assign projects to technicians, capture device information in the field, and review records, punch lists and private evidence photos from the office.": {
+      "es": "Reúne los registros de instalaciones de baja tensión. Asigna proyectos a técnicos, registra equipos en campo y revisa la documentación, la lista de pendientes y las fotos privadas de evidencia desde la oficina.",
+      "pt-BR": "Reúna os registros de instalações de baixa tensão. Atribua projetos aos técnicos, registre equipamentos em campo e revise os registros, listas de pendências e fotos privadas de evidência no escritório.",
+      "fr": "Centralisez les dossiers d’installations courants faibles. Attribuez les projets aux techniciens, relevez les équipements sur le terrain et consultez les dossiers, listes de réserves et photos justificatives privées depuis le bureau."
+    },
+    "CCTV & security": {
+      "es": "CCTV y seguridad",
+      "pt-BR": "CFTV e segurança",
+      "fr": "Vidéosurveillance et sécurité"
+    },
+    "Access control": {
+      "es": "Control de acceso",
+      "pt-BR": "Controle de acesso",
+      "fr": "Contrôle d’accès"
+    },
+    "Structured cabling": {
+      "es": "Cableado estructurado",
+      "pt-BR": "Cabeamento estruturado",
+      "fr": "Câblage structuré"
+    },
+    "Networking & IT": {
+      "es": "Redes y TI",
+      "pt-BR": "Redes e TI",
+      "fr": "Réseaux et informatique"
+    },
+    "Coming soon to the": {
+      "es": "Próximamente en",
+      "pt-BR": "Em breve na",
+      "fr": "Bientôt sur l’"
+    },
+    "App Store": {
+      "es": "App Store",
+      "pt-BR": "App Store",
+      "fr": "App Store"
+    },
+    "For Android phones and tablets. Device Capture requires Personal Pro or an assigned Company field seat.": {
+      "es": "Para teléfonos y tabletas Android. Device Capture requiere Personal Pro o una plaza de técnico Company asignada.",
+      "pt-BR": "Para celulares e tablets Android. Device Capture exige Personal Pro ou uma vaga de técnico Company atribuída.",
+      "fr": "Pour les téléphones et tablettes Android. Device Capture nécessite Personal Pro ou un accès technicien Company attribué."
+    },
+    "Watch the Company overview ↓": {
+      "es": "Ver descripción de Company ↓",
+      "pt-BR": "Veja a apresentação do Company ↓",
+      "fr": "Voir la présentation de Company ↓"
+    },
+    "Open Company Dashboard →": {
+      "es": "Abrir panel de Company →",
+      "pt-BR": "Abrir painel Company →",
+      "fr": "Ouvrir le tableau de bord Company →"
+    },
+    "Manage Company billing →": {
+      "es": "Gestionar facturación de Company →",
+      "pt-BR": "Gerenciar cobrança do Company →",
+      "fr": "Gérer la facturation Company →"
+    },
+    "$54.99": {
+      "es": "US$54.99",
+      "pt-BR": "US$54.99",
+      "fr": "54,99 USD"
+    },
+    "/ month": {
+      "es": "/ mes",
+      "pt-BR": "/ mês",
+      "fr": "/ mois"
+    },
+    "3 field technician seats included": {
+      "es": "Incluye 3 plazas de técnico de campo",
+      "pt-BR": "Inclui 3 vagas de técnico de campo",
+      "fr": "3 accès techniciens de terrain inclus"
+    },
+    "Additional seats:": {
+      "es": "Plazas adicionales:",
+      "pt-BR": "Vagas adicionais :",
+      "fr": "Accès supplémentaires :"
+    },
+    "$7.99/month each.": {
+      "es": "US$7.99 al mes cada una.",
+      "pt-BR": "US$7.99 por mês cada.",
+      "fr": "7,99 USD/mois chacun."
+    },
+    "Up to 50 field seats total.": {
+      "es": "Hasta 50 plazas en total.",
+      "pt-BR": "Até 50 vagas de campo no total.",
+      "fr": "Jusqu’à 50 accès techniciens au total."
+    },
+    "Owners and admins can manage without using a field seat. Anyone capturing records needs an assigned field seat. USD, before applicable tax.": {
+      "es": "Los propietarios y administradores pueden gestionar sin ocupar una plaza de técnico. Para registrar equipos o pendientes, se necesita una plaza asignada. Precios en USD, antes de impuestos aplicables.",
+      "pt-BR": "Proprietários e administradores podem gerenciar sem ocupar uma vaga de técnico. Quem registra dados em campo precisa de uma vaga atribuída. Preços em USD, antes dos impostos aplicáveis.",
+      "fr": "Les propriétaires et administrateurs peuvent gérer sans utiliser d’accès technicien. Toute personne enregistrant des données sur le terrain doit disposer d’un accès attribué. Prix en USD, hors taxes applicables."
+    },
+    "Request a Company Demo →": {
+      "es": "Solicitar una demo de Company →",
+      "pt-BR": "Solicitar uma demonstração do Company →",
+      "fr": "Demander une démo de Company →"
+    },
+    "See the Owner dashboard, Technician assignments, offline capture and private photos in a no-charge walkthrough with sample data. No account or payment is required to request a demo.": {
+      "es": "Conoce el panel del propietario, la asignación de técnicos, los registros sin conexión y las fotos privadas en una demostración gratuita con datos de ejemplo. No se requiere cuenta ni pago para solicitarla.",
+      "pt-BR": "Conheça o painel do proprietário, as atribuições dos técnicos, o registro offline e as fotos privadas em uma demonstração gratuita com dados de exemplo. Não é necessário ter conta nem pagar para solicitá-la.",
+      "fr": "Découvrez le tableau de bord propriétaire, l’attribution des techniciens, les relevés hors ligne et les photos privées lors d’une démonstration gratuite avec des données fictives. Aucun compte ni paiement n’est nécessaire pour la demander."
+    },
+    "Email app not opening? Write to": {
+      "es": "¿No se abre tu app de correo? Escribe a",
+      "pt-BR": "Seu app de e-mail não abre? Escreva para",
+      "fr": "Votre messagerie ne s’ouvre pas ? Écrivez à"
+    },
+    "support@cableminttools.com": {
+      "es": "support@cableminttools.com",
+      "pt-BR": "support@cableminttools.com",
+      "fr": "support@cableminttools.com"
+    },
+    "with your company name, field-team size and devices.": {
+      "es": "con el nombre de tu empresa, el tamaño del equipo de campo y los dispositivos que usan.",
+      "pt-BR": "com o nome da sua empresa, tamanho da equipe de campo e dispositivos.",
+      "fr": "en précisant le nom de votre entreprise, la taille de votre équipe et les appareils utilisés."
+    },
+    "Company enrollment is assisted. We will help you choose the right setup and review secure checkout when you are ready.": {
+      "es": "La inscripción a Company es asistida. Te ayudamos a elegir la configuración adecuada y revisar el pago seguro cuando estés listo.",
+      "pt-BR": "A adesão ao Company é assistida. Ajudamos você a escolher a configuração certa e revisar o pagamento seguro quando estiver pronto.",
+      "fr": "L’inscription à Company est accompagnée. Nous vous aidons à choisir la configuration adaptée et à vérifier le paiement sécurisé quand vous êtes prêt."
+    },
+    "Compare all plans": {
+      "es": "Comparar todos los planes",
+      "pt-BR": "Comparar todos os planos",
+      "fr": "Comparer toutes les offres"
+    },
+    "Company walkthrough": {
+      "es": "Demostración de Company",
+      "pt-BR": "Demonstração do Company",
+      "fr": "Démonstration de Company"
+    },
+    "See how Company works": {
+      "es": "Mira cómo funciona Company",
+      "pt-BR": "Veja como funciona o Company",
+      "fr": "Découvrez le fonctionnement de Company"
+    },
+    "Follow a sample job from the Owner's office to a Technician in the field, then see how device records and private evidence come back together.": {
+      "es": "Sigue un trabajo de ejemplo desde la oficina del propietario hasta el técnico en campo y observa cómo se reúnen los registros de equipos y la evidencia privada.",
+      "pt-BR": "Acompanhe um trabalho de exemplo do escritório do proprietário até o técnico em campo e veja como os registros de equipamentos e evidências privadas se reúnem.",
+      "fr": "Suivez un chantier fictif du bureau du propriétaire jusqu’au technicien sur le terrain, puis retrouvez les relevés des équipements et les justificatifs privés au même endroit."
+    },
+    "52 seconds": {
+      "es": "52 segundos",
+      "pt-BR": "52 segundos",
+      "fr": "52 secondes"
+    },
+    "· Illustrated workflow with sample data. No sound.": {
+      "es": "· Flujo ilustrado con datos de ejemplo. Sin sonido.",
+      "pt-BR": "· Fluxo ilustrado com dados de exemplo. Sem som.",
+      "fr": "· Processus illustré avec des données fictives. Sans son."
+    },
+    "Your browser cannot play this video.": {
+      "es": "Tu navegador no puede reproducir este video.",
+      "pt-BR": "Seu navegador não consegue reproduzir este vídeo.",
+      "fr": "Votre navigateur ne peut pas lire cette vidéo."
+    },
+    "Open the Company workflow video": {
+      "es": "Abrir el video del flujo de Company",
+      "pt-BR": "Abrir o vídeo do fluxo Company",
+      "fr": "Ouvrir la vidéo de Company"
+    },
+    ".": {
+      "es": ".",
+      "pt-BR": ".",
+      "fr": "."
+    },
+    "Read the video summary": {
+      "es": "Leer el resumen del video",
+      "pt-BR": "Ler o resumo do vídeo",
+      "fr": "Lire le résumé de la vidéo"
+    },
+    "The Owner manages projects and field seats without consuming a capture seat.": {
+      "es": "El propietario gestiona proyectos y plazas de técnicos sin ocupar una plaza de captura.",
+      "pt-BR": "O proprietário gerencia projetos e vagas de técnicos sem ocupar uma vaga de registro.",
+      "fr": "Le propriétaire gère les projets et les accès techniciens sans utiliser d’accès de saisie."
+    },
+    "The Owner invites a verified Technician, assigns a field seat and grants access to an assigned project.": {
+      "es": "El propietario invita a un técnico verificado, asigna una plaza y concede acceso a un proyecto asignado.",
+      "pt-BR": "O proprietário convida um técnico verificado, atribui uma vaga e concede acesso a um projeto atribuído.",
+      "fr": "Le propriétaire invite un technicien vérifié, lui attribue un accès technicien et l’autorise à accéder à un projet attribué."
+    },
+    "The Technician scans a supported equipment label, reviews MAC and serial information, and saves the record.": {
+      "es": "El técnico escanea una etiqueta de equipo compatible, revisa la dirección MAC y el número de serie y guarda el registro.",
+      "pt-BR": "O técnico escaneia uma etiqueta de equipamento compatível, confere o endereço MAC e o número de série e salva o registro.",
+      "fr": "Le technicien scanne une étiquette d’équipement compatible, vérifie l’adresse MAC et le numéro de série, puis enregistre le relevé."
+    },
+    "The Technician can record a device and a Gap with photo evidence while offline, then synchronize when connected.": {
+      "es": "El técnico puede registrar un equipo y un pendiente (Gap) con evidencia fotográfica sin conexión y sincronizar cuando se conecte.",
+      "pt-BR": "O técnico pode registrar um equipamento e uma pendência (Gap) com evidência fotográfica offline e sincronizar ao se conectar.",
+      "fr": "Le technicien peut relever un équipement et une réserve (Gap) avec une photo justificative hors ligne, puis synchroniser dès qu’il retrouve une connexion."
+    },
+    "Company keeps project records and private evidence together; the Owner controls assignments and field seats.": {
+      "es": "Company reúne los registros de proyectos y la evidencia privada; el propietario controla las asignaciones de proyectos y las plazas.",
+      "pt-BR": "Company reúne registros de projetos e evidências privadas; o proprietário controla as atribuições de projetos e as vagas.",
+      "fr": "Company centralise les dossiers de projet et les justificatifs privés ; le propriétaire contrôle les affectations et les accès techniciens."
+    },
+    "This is an illustrated workflow, not a recording of the app interface. Android is available now; iOS is coming soon. Company enrollment is assisted.": {
+      "es": "Este es un flujo ilustrado, no una grabación de la interfaz de la app. Android ya está disponible; iOS llegará pronto. La inscripción a Company es asistida.",
+      "pt-BR": "Este é um fluxo ilustrado, não uma gravação da interface do app. Android já está disponível; iOS chega em breve. A adesão ao Company é assistida.",
+      "fr": "Il s’agit d’un processus illustré et non d’un enregistrement de l’interface. Android est disponible ; iOS arrive bientôt. L’inscription à Company est accompagnée."
+    },
+    "Built for the jobsite": {
+      "es": "Hecho para el sitio de trabajo",
+      "pt-BR": "Feito para o local de trabalho",
+      "fr": "Conçu pour le chantier"
+    },
+    "From installation to closeout": {
+      "es": "Desde la instalación hasta la entrega",
+      "pt-BR": "Da instalação à entrega",
+      "fr": "De l’installation à la réception"
+    },
+    "Assign work by project": {
+      "es": "Asigna trabajo por proyecto",
+      "pt-BR": "Atribua trabalhos por projeto",
+      "fr": "Attribuez les travaux par projet"
+    },
+    "Give field technicians access to their assigned jobs and organize equipment records by project and location.": {
+      "es": "Da acceso a los técnicos de campo a sus trabajos asignados y organiza registros de equipos por proyecto y ubicación.",
+      "pt-BR": "Dê aos técnicos de campo acesso aos trabalhos atribuídos e organize os registros de equipamentos por projeto e local.",
+      "fr": "Donnez aux techniciens de terrain accès aux chantiers attribués et organisez les relevés par projet et emplacement."
+    },
+    "Capture from Android": {
+      "es": "Registra desde Android",
+      "pt-BR": "Registre pelo Android",
+      "fr": "Relevez depuis Android"
+    },
+    "Scan supported equipment labels, verify MAC addresses or serial numbers, and capture records offline for later synchronization.": {
+      "es": "Escanea etiquetas de equipos compatibles, verifica direcciones MAC o números de serie y guarda registros sin conexión para sincronizarlos después.",
+      "pt-BR": "Escaneie etiquetas de equipamentos compatíveis, verifique endereços MAC ou números de série e registre dados offline para sincronização posterior.",
+      "fr": "Scannez les étiquettes compatibles, vérifiez les adresses MAC ou numéros de série et enregistrez les relevés hors ligne pour les synchroniser ensuite."
+    },
+    "Keep evidence together": {
+      "es": "Reúne la evidencia",
+      "pt-BR": "Reúna as evidências",
+      "fr": "Centralisez les justificatifs"
+    },
+    "Organize captured devices, punch lists and private installation photos in the Company workspace.": {
+      "es": "Organiza equipos registrados, listas de pendientes y fotos privadas de instalación en el espacio de Company.",
+      "pt-BR": "Organize dispositivos registrados, listas de pendências e fotos privadas de instalação no espaço Company.",
+      "fr": "Organisez les équipements relevés, listes de réserves et photos privées d’installation dans l’espace Company."
+    },
+    "See Device Capture features and the actual Personal app demonstration →": {
+      "es": "Ver funciones de Device Capture y la demostración real de la app Personal →",
+      "pt-BR": "Veja os recursos do Device Capture e a demonstração real do app Personal →",
+      "fr": "Voir les fonctions de Device Capture et la démonstration réelle de l’application Personal →"
+    },
+    "Getting started": {
+      "es": "Para empezar",
+      "pt-BR": "Primeiros passos",
+      "fr": "Premiers pas"
+    },
+    "Set up your team's workspace": {
+      "es": "Configura el espacio de tu equipo",
+      "pt-BR": "Configure o espaço da sua equipe",
+      "fr": "Configurez l’espace de votre équipe"
+    },
+    "Step 1": {
+      "es": "Paso 1",
+      "pt-BR": "Etapa 1",
+      "fr": "Étape 1"
+    },
+    "Request a demo": {
+      "es": "Solicita una demo",
+      "pt-BR": "Solicite uma demonstração",
+      "fr": "Demandez une démo"
+    },
+    "Tell us about your company, field-team size and device platforms. See how Company works with sample data, then decide if it fits your team.": {
+      "es": "Cuéntanos sobre tu empresa, tamaño del equipo y plataformas de dispositivos. Mira cómo funciona Company con datos de ejemplo y decide si se ajusta a tu equipo.",
+      "pt-BR": "Conte sobre sua empresa, tamanho da equipe e plataformas dos dispositivos. Veja como o Company funciona com dados de exemplo e decida se atende à sua equipe.",
+      "fr": "Parlez-nous de votre entreprise, de la taille de votre équipe et de vos plateformes. Découvrez Company avec des données fictives, puis décidez si l’offre convient à votre équipe."
+    },
+    "Step 2": {
+      "es": "Paso 2",
+      "pt-BR": "Etapa 2",
+      "fr": "Étape 2"
+    },
+    "Review your plan": {
+      "es": "Revisa tu plan",
+      "pt-BR": "Revise seu plano",
+      "fr": "Examinez votre offre"
+    },
+    "Receive a secure checkout for the right number of seats. Company access is activated after payment is verified.": {
+      "es": "Recibe un enlace de pago seguro para el número correcto de plazas. El acceso a Company se activa tras verificar el pago.",
+      "pt-BR": "Receba um link de pagamento seguro para a quantidade certa de vagas. O acesso ao Company é ativado após a confirmação do pagamento.",
+      "fr": "Recevez un lien de paiement sécurisé pour le nombre d’accès adapté. L’accès à Company est activé après vérification du paiement."
+    },
+    "Step 3": {
+      "es": "Paso 3",
+      "pt-BR": "Etapa 3",
+      "fr": "Étape 3"
+    },
+    "Invite your technicians": {
+      "es": "Invita a tus técnicos",
+      "pt-BR": "Convide seus técnicos",
+      "fr": "Invitez vos techniciens"
+    },
+    "Assign jobs and field seats. Technicians sign into CableMint Device Capture with their assigned accounts.": {
+      "es": "Asigna trabajos y plazas de campo. Los técnicos inician sesión en CableMint Device Capture con sus cuentas asignadas.",
+      "pt-BR": "Atribua trabalhos e vagas de campo. Os técnicos entram no CableMint Device Capture com suas contas atribuídas.",
+      "fr": "Attribuez les chantiers et les accès techniciens. Les techniciens se connectent à CableMint Device Capture avec leurs comptes attribués."
+    },
+    "Frequently asked questions": {
+      "es": "Preguntas frecuentes",
+      "pt-BR": "Perguntas frequentes",
+      "fr": "Questions fréquentes"
+    },
+    "Do technicians need a separate Personal Pro subscription?": {
+      "es": "¿Los técnicos necesitan una suscripción Personal Pro por separado?",
+      "pt-BR": "Os técnicos precisam de uma assinatura Personal Pro separada?",
+      "fr": "Les techniciens ont-ils besoin d’un abonnement Personal Pro distinct ?"
+    },
+    "No. An assigned Company field seat provides Company capture access for assigned projects. Personal access is separate.": {
+      "es": "No. Una plaza de técnico Company asignada permite registrar datos de Company en los proyectos asignados. El acceso Personal es independiente.",
+      "pt-BR": "Não. Uma vaga de técnico Company atribuída permite registros Company nos projetos atribuídos. O acesso Personal é separado.",
+      "fr": "Non. Un accès technicien Company attribué permet la saisie Company pour les projets attribués. L’accès Personal reste distinct."
+    },
+    "Do owners and administrators use field seats?": {
+      "es": "¿Los propietarios y administradores ocupan plazas de técnico?",
+      "pt-BR": "Proprietários e administradores ocupam vagas de técnico?",
+      "fr": "Les propriétaires et administrateurs utilisent-ils des accès techniciens ?"
+    },
+    "Management access does not consume a seat. An owner or administrator capturing records in the field must have a field seat and the required project assignment.": {
+      "es": "El acceso de gestión no ocupa una plaza. Un propietario o administrador que registre datos en campo necesita una plaza y la asignación al proyecto correspondiente.",
+      "pt-BR": "O acesso de gerenciamento não ocupa uma vaga. Um proprietário ou administrador que registra dados em campo precisa de uma vaga e da atribuição ao projeto correspondente.",
+      "fr": "L’accès de gestion ne consomme pas d’accès technicien. Un propriétaire ou administrateur effectuant des relevés doit disposer d’un accès technicien et être affecté au projet concerné."
+    },
+    "Can I add more technicians?": {
+      "es": "¿Puedo agregar más técnicos?",
+      "pt-BR": "Posso adicionar mais técnicos?",
+      "fr": "Puis-je ajouter des techniciens ?"
+    },
+    "Additional field seats are $7.99 each per month, up to 50 total. Contact support to arrange an upgrade.": {
+      "es": "Las plazas adicionales cuestan US$7.99 al mes cada una, hasta 50 en total. Contacta a soporte para ampliar tu plan.",
+      "pt-BR": "Vagas adicionais custam US$7.99 por mês cada, até 50 no total. Fale com o suporte para ampliar seu plano.",
+      "fr": "Les accès supplémentaires coûtent 7,99 USD par mois chacun, jusqu’à 50 au total. Contactez l’assistance pour modifier votre offre."
+    },
+    "Is the Android app available?": {
+      "es": "¿La app de Android está disponible?",
+      "pt-BR": "O app Android está disponível?",
+      "fr": "L’application Android est-elle disponible ?"
+    },
+    "Yes.": {
+      "es": "Sí.",
+      "pt-BR": "Sim.",
+      "fr": "Oui."
+    },
+    "Get CableMint Device Capture on Google Play": {
+      "es": "Descarga CableMint Device Capture en Google Play",
+      "pt-BR": "Baixe CableMint Device Capture no Google Play",
+      "fr": "Téléchargez CableMint Device Capture sur Google Play"
+    },
+    ". Device and country availability may vary.": {
+      "es": ". La disponibilidad varía según el dispositivo y el país.",
+      "pt-BR": ". A disponibilidade pode variar conforme o dispositivo e o país.",
+      "fr": ". La disponibilité peut varier selon l’appareil et le pays."
+    },
+    "Ready to organize your field team?": {
+      "es": "¿Listo para organizar a tu equipo de campo?",
+      "pt-BR": "Pronto para organizar sua equipe de campo?",
+      "fr": "Prêt à organiser votre équipe de terrain ?"
+    },
+    "Request a no-charge Company walkthrough or ask about assisted enrollment.": {
+      "es": "Solicita una demostración gratuita de Company o consulta sobre la inscripción asistida.",
+      "pt-BR": "Solicite uma demonstração gratuita do Company ou pergunte sobre a adesão assistida.",
+      "fr": "Demandez une démonstration gratuite de Company ou renseignez-vous sur l’inscription accompagnée."
+    },
+    "Request a Company Demo": {
+      "es": "Solicitar una demo de Company",
+      "pt-BR": "Solicitar demonstração do Company",
+      "fr": "Demander une démo de Company"
+    },
+    "Compare plans": {
+      "es": "Comparar planes",
+      "pt-BR": "Comparar planos",
+      "fr": "Comparer les offres"
+    },
+    "Prefer to email directly?": {
+      "es": "¿Prefieres escribir directamente?",
+      "pt-BR": "Prefere enviar um e-mail diretamente?",
+      "fr": "Vous préférez écrire directement ?"
+    },
+    "Digital tools for connected work": {
+      "es": "Herramientas digitales para un trabajo conectado",
+      "pt-BR": "Ferramentas digitais para um trabalho conectado",
+      "fr": "Des outils numériques pour un travail connecté"
+    },
+    "Support": {
+      "es": "Soporte",
+      "pt-BR": "Suporte",
+      "fr": "Assistance"
+    },
+    "Privacy": {
+      "es": "Privacidad",
+      "pt-BR": "Privacidade",
+      "fr": "Confidentialité"
+    },
+    "Terms": {
+      "es": "Términos",
+      "pt-BR": "Termos",
+      "fr": "Conditions"
+    },
+    "Refunds": {
+      "es": "Reembolsos",
+      "pt-BR": "Reembolsos",
+      "fr": "Remboursements"
+    }
+  },
+  "attributes": {
+    "Main navigation": {
+      "es": "Navegación principal",
+      "pt-BR": "Navegação principal",
+      "fr": "Navigation principale"
+    },
+    "CableMint Tools home": {
+      "es": "Inicio de CableMint Tools",
+      "pt-BR": "Início da CableMint Tools",
+      "fr": "Accueil CableMint Tools"
+    },
+    "CableMint Tools — digital tools for low voltage and IT professionals": {
+      "es": "CableMint Tools — herramientas digitales para profesionales de baja tensión y TI",
+      "pt-BR": "CableMint Tools — ferramentas digitais para profissionais de baixa tensão e TI",
+      "fr": "CableMint Tools — outils numériques pour les professionnels des courants faibles et de l’informatique"
+    },
+    "Mobile app availability": {
+      "es": "Disponibilidad de la app móvil",
+      "pt-BR": "Disponibilidade do app móvel",
+      "fr": "Disponibilité de l’application mobile"
+    },
+    "Get CableMint Device Capture on Google Play": {
+      "es": "Descargar CableMint Device Capture en Google Play",
+      "pt-BR": "Baixar CableMint Device Capture no Google Play",
+      "fr": "Télécharger CableMint Device Capture sur Google Play"
+    },
+    "Get it on Google Play": {
+      "es": "Disponible en Google Play",
+      "pt-BR": "Disponível no Google Play",
+      "fr": "Disponible sur Google Play"
+    },
+    "Coming soon to the App Store": {
+      "es": "Próximamente en App Store",
+      "pt-BR": "Em breve na App Store",
+      "fr": "Bientôt sur l’App Store"
+    },
+    "Featured physical Field Logbook paperback": {
+      "es": "Bitácora de campo impresa destacada",
+      "pt-BR": "Diário de campo impresso em destaque",
+      "fr": "Carnet de chantier papier à découvrir"
+    },
+    "See the CableMint Low Voltage Technician Field Logbook": {
+      "es": "Ver la bitácora CableMint para técnicos de baja tensión",
+      "pt-BR": "Veja o diário de campo CableMint para técnicos de baixa tensão",
+      "fr": "Voir le carnet CableMint pour techniciens courants faibles"
+    },
+    "CableMint Low Voltage Technician Field Logbook paperback cover": {
+      "es": "Portada de la bitácora CableMint de baja tensión",
+      "pt-BR": "Capa do diário de campo CableMint de baixa tensão",
+      "fr": "Couverture du carnet CableMint courants faibles"
+    },
+    "Watch the 27-second real Device Capture app demonstration": {
+      "es": "Ver demostración real de Device Capture de 27 segundos",
+      "pt-BR": "Veja a demonstração real de 27 segundos do Device Capture",
+      "fr": "Voir la démonstration réelle de Device Capture de 27 secondes"
+    },
+    "Real CableMint Device Capture Android app, project and device type selection": {
+      "es": "App real CableMint Device Capture para Android, selección de proyecto y tipo de equipo",
+      "pt-BR": "App real CableMint Device Capture para Android, seleção de projeto e tipo de equipamento",
+      "fr": "Application Android réelle CableMint Device Capture, sélection du projet et du type d’équipement"
+    },
+    "CableMint account": {
+      "es": "Cuenta CableMint",
+      "pt-BR": "Conta CableMint",
+      "fr": "Compte CableMint"
+    },
+    "CableMint Low Voltage Technician Field Logbook paperback with black-and-green cover, structured cabling, CCTV, access control, network and fiber": {
+      "es": "Bitácora de baja tensión CableMint, cubierta negra y verde, cableado, CCTV, control de acceso, redes y fibra",
+      "pt-BR": "Diário de campo CableMint de baixa tensão, capa preta e verde, cabeamento, CFTV, controle de acesso, redes e fibra",
+      "fr": "Carnet CableMint courants faibles, couverture noire et verte, câblage, vidéosurveillance, contrôle d’accès, réseau et fibre"
+    },
+    "View CableMint Field Logbook on Amazon (external affiliate link)": {
+      "es": "Ver bitácora CableMint en Amazon (enlace de afiliado externo)",
+      "pt-BR": "Ver diário de campo CableMint na Amazon (link externo de afiliado)",
+      "fr": "Voir le carnet CableMint sur Amazon (lien affilié externe)"
+    },
+    "Company pricing": {
+      "es": "Precios de Company",
+      "pt-BR": "Preços do Company",
+      "fr": "Tarifs Company"
+    },
+    "CableMint Company illustrated workflow video": {
+      "es": "Video ilustrado del flujo de CableMint Company",
+      "pt-BR": "Vídeo ilustrado do fluxo CableMint Company",
+      "fr": "Vidéo illustrée du processus CableMint Company"
+    },
+    "CableMint Tools: Android Device Capture for individual technicians and installation teams, Company Plan, free CCTV and PoE calculators, contractor documentation templates, and field logbooks.": {
+      "es": "CableMint Tools: Device Capture para Android, plan Company para equipos, calculadoras gratuitas de CCTV y PoE, plantillas de documentación y bitácoras de campo.",
+      "pt-BR": "CableMint Tools: Device Capture para Android, plano Company para equipes, calculadoras gratuitas de CFTV e PoE, modelos de documentação e diários de campo.",
+      "fr": "CableMint Tools : Device Capture pour Android, offre Company, calculatrices gratuites de vidéosurveillance et PoE, modèles de documentation et carnets de chantier."
+    },
+    "Estimate, plan, document, and complete low-voltage and IT projects with practical digital tools built around real field workflows.": {
+      "es": "Presupuesta, planifica, documenta y completa proyectos de baja tensión y TI con herramientas digitales prácticas.",
+      "pt-BR": "Orce, planeje, documente e conclua projetos de baixa tensão e TI com ferramentas digitais práticas.",
+      "fr": "Chiffrez, planifiez, documentez et terminez vos projets courants faibles et informatiques avec des outils numériques adaptés au terrain."
+    },
+    "CableMint Company helps low-voltage, security and IT installation teams assign projects, capture devices and organize field records. Three field seats for $54.99/month.": {
+      "es": "CableMint Company ayuda a equipos de instalación de baja tensión, seguridad y TI a asignar proyectos, registrar equipos y organizar registros. Tres plazas de técnico por US$54.99 al mes.",
+      "pt-BR": "CableMint Company ajuda equipes de instalação de baixa tensão, segurança e TI a atribuir projetos, registrar equipamentos e organizar registros. Três vagas de técnico por US$54.99 ao mês.",
+      "fr": "CableMint Company aide les équipes d’installation courants faibles, sécurité et informatique à attribuer les projets, relever les équipements et organiser les dossiers. Trois accès techniciens pour 54,99 USD/mois."
+    },
+    "One workspace for your field team. Three field technician seats for $54.99/month.": {
+      "es": "Un espacio para tu equipo de campo. Tres plazas de técnico por US$54.99 al mes.",
+      "pt-BR": "Um espaço para sua equipe de campo. Três vagas de técnico por US$54.99 ao mês.",
+      "fr": "Un espace pour votre équipe de terrain. Trois accès techniciens pour 54,99 USD/mois."
+    },
+    "Popular starting point": {
+      "es": "Opción popular",
+      "pt-BR": "Opção popular",
+      "fr": "Choix populaire"
+    },
+    "Best value": {
+      "es": "Mejor valor",
+      "pt-BR": "Melhor custo-benefício",
+      "fr": "Meilleur rapport qualité-prix"
+    },
+    "New estimating tool": {
+      "es": "Nueva herramienta de presupuestos",
+      "pt-BR": "Nova ferramenta de orçamento",
+      "fr": "Nouvel outil de devis"
+    },
+    "New change-order tool": {
+      "es": "Nueva herramienta de órdenes de cambio",
+      "pt-BR": "Nova ferramenta de aditivos",
+      "fr": "Nouvel outil de travaux modificatifs"
+    },
+    "My Account": {
+      "es": "Mi cuenta",
+      "pt-BR": "Minha conta",
+      "fr": "Mon compte"
+    },
+    "Company": {
+      "es": "Company",
+      "pt-BR": "Company",
+      "fr": "Company"
+    },
+    "Dashboard": {
+      "es": "Panel",
+      "pt-BR": "Painel",
+      "fr": "Tableau de bord"
+    },
+    "Personal": {
+      "es": "Personal",
+      "pt-BR": "Pessoal",
+      "fr": "Personnel"
+    },
+    "Open Field Tools": {
+      "es": "Abrir herramientas de campo",
+      "pt-BR": "Abrir ferramentas de campo",
+      "fr": "Ouvrir les outils de terrain"
+    }
+  }
+}
