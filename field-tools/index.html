@@ -93,6 +93,112 @@ footer{padding:26px 0;text-align:center;color:var(--muted);font-size:13px}
 @media(max-width:600px){#authForm{padding-top:16px}#authForm .authgrid{grid-template-columns:minmax(0,1fr);gap:12px}#authForm .authpreferences{grid-template-columns:minmax(0,1fr);gap:0;padding:6px 12px 12px}#authForm .authpreferences small{margin-top:6px}#authForm .authaux{text-align:left}}
 @media(prefers-reduced-motion:reduce){#authForm #signInBtn,#authForm #signUpBtn{transition:none}}
 #companyDashboardLink[hidden]{display:none!important}
+
+/* Personal workspace: a dedicated dashboard using the Company's dark mint header and project-first layout.
+   Existing forms, calculator panes, account controls and their handlers remain shared. */
+body[data-field-view="workspace"] {background:#eff4f1; --ink:#15382f;--ink2:#1d4b3b;--green:#147b55;--line:#d5e1da;--muted:#596d64}
+body[data-field-view="workspace"] header {background:#12362b;border-bottom:0;padding:13px 0}
+body[data-field-view="workspace"] .brand img {width:34px;height:34px;border-radius:8px}
+body[data-field-view="workspace"] .brand {font-size:16px}
+body[data-field-view="workspace"] .home {border-color:#45685a}
+body[data-field-view="workspace"] .hero,body[data-field-view="workspace"] .cm-device-crosspromo,body[data-field-view="workspace"] .footcta {display:none}
+body[data-field-view="workspace"] .wrap {width:min(1360px,94%)}
+body[data-field-view="workspace"] main {padding:22px 0 48px}
+body[data-field-view="workspace"] .accountbar {border-radius:12px;box-shadow:none;background:#fff;padding:13px 16px;margin-bottom:12px}
+body[data-field-view="workspace"] .accountactions button,body[data-field-view="workspace"] .accountactions a {font-size:13px}
+body[data-field-view="workspace"] .viewtoggle {margin:0 0 24px;max-width:520px;border:1px solid #d3dfd9;background:#e4ece7;gap:4px;border-radius:12px;padding:4px}
+body[data-field-view="workspace"] .viewbtn {padding:9px 12px;font-size:14px}
+body[data-field-view="workspace"] .viewbtn[data-view="workspace"].active {background:#1c5743}
+body[data-field-view="workspace"] .footer-calculators {display:none}
+.workspace-intro {display:flex;align-items:flex-start;justify-content:space-between;gap:14px;margin:4px 0 22px}
+.workspace-intro h1 {margin:0 0 5px;color:#15382f;letter-spacing:-.034em;font-size:clamp(28px,4.25vw,42px);line-height:1.13;font-weight:850}
+.workspace-intro p {margin:0;color:#5c7067;font-size:15px;max-width:680px}
+.workspace-plan {font-size:12px;font-weight:800;border:1px solid #c8d9d0;background:#e7f0eb;border-radius:999px;padding:6px 11px;white-space:nowrap;color:#255b44;flex-shrink:0}
+.workspace-stats {display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px;margin-bottom:22px}
+.workspace-stat {background:#fff;border:1px solid #d5e1da;border-radius:13px;padding:15px 17px;min-width:0}
+.workspace-stat span {font-size:12px;text-transform:uppercase;letter-spacing:.06em;color:#597068;font-weight:750}
+.workspace-stat strong {display:block;color:#163e31;font-size:28px;font-weight:850;line-height:1.14;margin-top:4px;font-variant-numeric:tabular-nums}
+.workspace-layout {display:grid;grid-template-columns:minmax(235px,290px) minmax(0,1fr);align-items:start;gap:20px}
+.workspace-sidebar {background:#fff;border:1px solid #d5e1da;border-radius:14px;padding:16px;min-width:0}
+.workspace-sidebar-head {display:flex;align-items:center;justify-content:space-between;gap:10px;margin-bottom:14px}
+.workspace-sidebar-head h2 {font-size:19px;margin:0;letter-spacing:-.015em}
+.workspace-new-project {border:1px solid #b8d5c4;background:#e8f6ee;color:#1b6041;border-radius:8px;min-height:36px;padding:6px 10px;font:inherit;font-size:12px;font-weight:800;cursor:pointer;white-space:nowrap}
+.workspace-new-project:disabled {opacity:.55;cursor:not-allowed}
+.workspace-project-list {display:grid;gap:7px;max-height:315px;overflow:auto;margin:0 0 15px;min-width:0}
+.workspace-project-choice {border:1px solid #dde7e0;background:#f7faf8;color:#244d3c;padding:11px 12px;border-radius:9px;min-width:0;text-align:left;font:inherit;font-weight:740;font-size:14px;cursor:pointer;overflow-wrap:anywhere;display:block}
+.workspace-project-choice:hover {border-color:#7db49a;background:#eef7f1}
+.workspace-project-choice[aria-current="true"] {background:#215b45;color:#fff;border-color:#215b45}
+.workspace-project-choice small {display:block;color:inherit;opacity:.83;font-size:11px;font-weight:600;margin-top:4px}
+.workspace-project-list .note {padding:8px 2px}
+#workspaceProjectSlot .projectbox {padding:13px 0 0;border:0;border-top:1px solid #dfe9e2;border-radius:0;box-shadow:none;margin:0;background:transparent}
+#workspaceProjectSlot .projectline {display:block}
+#workspaceProjectSlot #projectName {font-size:14px;padding:10px 11px;border-radius:8px}
+#workspaceProjectSlot .calculator-optional {display:none}
+#workspaceProjectSlot .note {font-size:12px;line-height:1.5;margin-top:6px}
+.workspace-main {min-width:0}
+.workspace-current {display:flex;align-items:center;justify-content:space-between;gap:10px;padding:15px 18px;background:#fff;border:1px solid #d5e1da;border-radius:13px;margin-bottom:12px;min-width:0}
+.workspace-current small {display:block;letter-spacing:.04em;text-transform:uppercase;font-size:11px;color:#62776b;font-weight:800;margin-bottom:3px}
+.workspace-current strong {display:block;color:#173e30;font-size:19px;line-height:1.28;overflow-wrap:anywhere}
+.workspace-current span {display:block;color:#66786e;font-size:12px;margin-top:3px}
+.workspaceactions {display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:5px;background:#e2ece5;border:1px solid #d4e2d9;border-radius:12px;padding:5px;margin:0 0 14px}
+.workspaceactions button {padding:11px 8px;min-height:44px;min-width:0;font:inherit;font-size:13px;font-weight:800;border-radius:8px;border:1px solid transparent;background:transparent;color:#416452;white-space:normal;line-height:1.25;text-align:center}
+.workspaceactions button:hover {background:#f4faf6;color:#173e30}
+.workspaceactions button[aria-pressed="true"] {background:#fff;border-color:#c7d9cb;color:#175a3e;box-shadow:0 2px 5px #173b2310}
+#workspaceMode .workspacepanel {margin:0;border-radius:14px;border-color:#d5e1da;box-shadow:none;padding:21px;min-width:0}
+#workspaceMode .workspacepanel h2 {font-size:23px;letter-spacing:-.025em}
+#workspaceMode .workspacepanel .sub {font-size:14px;margin-bottom:16px}
+#workspaceMode .capturebadge {font-size:10px;border-radius:6px}
+#workspaceMode .projectcard {background:#fff;border-color:#dae5dd;border-radius:11px}
+#workspaceMode .projectcard summary {flex-wrap:wrap;gap:12px}
+#workspaceMode .projectcard summary>div:first-child {min-width:0;overflow-wrap:anywhere}
+#workspaceMode .projecttools button {min-height:38px;border-radius:7px}
+#workspaceMode .projecttools .reportbtn,#workspaceMode .deviceviewactions button {background:#1c5743;border-color:#1c5743}
+#workspaceMode .createprojectform {margin:15px 0 16px;background:#f5faf6;border-color:#dce9df;border-radius:11px}
+#workspaceMode .devicerow {grid-template-columns:minmax(0,1.15fr) minmax(0,1fr) minmax(0,1.05fr) auto}
+#workspaceMode .devicerow>div {min-width:0;overflow-wrap:anywhere}
+#workspaceMode .mac {font-size:12px}
+#workspaceMode .devicecontrols {flex-wrap:wrap;justify-content:flex-end}
+#workspaceMode .deviceedit {background:#f5faf6;border-color:#d8e6dc}
+#workspaceMode .gaprow {background:#f8fbf9;border-color:#dae8df}
+#workspaceMode .gapdesc {overflow-wrap:anywhere}
+#workspaceMode :is(button,a,input,select):focus-visible,body[data-field-view="workspace"] .viewbtn:focus-visible {outline:2px solid #08774f;outline-offset:3px}
+@media(max-width:1040px) {
+  .workspace-layout {grid-template-columns:minmax(210px,245px) minmax(0,1fr);gap:14px}
+  #workspaceMode .devicerow {grid-template-columns:minmax(0,1fr) auto}
+  #workspaceMode .devicerow .deviceextra {grid-column:1/-1}
+  #workspaceMode .capturegrid,#workspaceMode .deviceeditgrid {grid-template-columns:repeat(2,minmax(0,1fr))}
+}
+@media(max-width:760px) {
+  body[data-field-view="workspace"] main {padding:14px 0 36px}
+  body[data-field-view="workspace"] .wrap {width:94%}
+  body[data-field-view="workspace"] .viewtoggle {max-width:none;margin-bottom:18px}
+  .workspace-intro {gap:8px;flex-wrap:wrap;margin-bottom:16px}
+  .workspace-intro h1 {font-size:29px}
+  .workspace-intro p {font-size:13px}
+  .workspace-plan {font-size:11px}
+  .workspace-stats {gap:7px;margin-bottom:14px}
+  .workspace-stat {padding:11px 9px}
+  .workspace-stat span {font-size:10px;letter-spacing:.03em}
+  .workspace-stat strong {font-size:23px}
+  .workspace-layout {display:block}
+  .workspace-sidebar {padding:13px;margin-bottom:14px}
+  .workspace-sidebar-head {margin-bottom:9px}
+  .workspace-project-list {max-height:167px;grid-template-columns:repeat(2,minmax(0,1fr));gap:6px;align-items:start;margin-bottom:12px}
+  .workspace-project-choice {font-size:13px;padding:9px}
+  .workspace-current {padding:12px 14px}
+  .workspaceactions {grid-template-columns:repeat(2,minmax(0,1fr));gap:4px;margin-bottom:10px}
+  .workspaceactions button {font-size:13px}
+  #workspaceMode .workspacepanel {padding:15px}
+  #workspaceMode .workspacepanel h2 {font-size:21px}
+  #workspaceMode .capturegrid,#workspaceMode .deviceeditgrid {grid-template-columns:minmax(0,1fr)}
+  #workspaceMode .devicerow {grid-template-columns:minmax(0,1fr) auto}
+  #workspaceMode .devicerow .deviceextra {grid-column:1/-1}
+  #workspaceMode .projectcard summary {padding:12px}
+  #workspaceMode .projecttools {width:100%}
+  #workspaceMode .projecttools button {flex:1 1 110px;white-space:normal}
+}
+@media(max-width:370px){.workspace-project-list{grid-template-columns:minmax(0,1fr)}.workspace-stat span{font-size:9px}}
+
 </style>
 </head>
 <body>
@@ -137,9 +243,9 @@ footer{padding:26px 0;text-align:center;color:var(--muted);font-size:13px}
 </div>
 <div class="viewtoggle" role="tablist" aria-label="Field Tools sections">
   <button class="viewbtn active" id="calculatorsViewBtn" data-view="calculators" type="button">Calculators<small>Free field tools</small></button>
-  <button class="viewbtn" id="workspaceViewBtn" data-view="workspace" type="button">Pro Workspace<small>Projects · Devices · Gaps · Reports</small></button>
+  <button class="viewbtn" id="workspaceViewBtn" data-view="workspace" type="button">Personal Workspace<small>Projects · Devices · Gaps · Reports</small></button>
 </div>
-<div class="projectbox sharedproject"><div class="projectline"><div class="field"><label>Current Project / Site <span style="font-weight:500;color:var(--muted)">(optional for calculators)</span></label><input id="projectName" type="text" maxlength="60" placeholder="Example: 123 Main St - MDF"></div></div><div class="note">Use a project name to keep saved calculations, device captures, and reports together.</div></div>
+<div id="calculatorProjectSlot"><div class="projectbox sharedproject" id="sharedProjectBox"><div class="projectline"><div class="field"><label for="projectName">Current Project / Site <span class="calculator-optional" style="font-weight:500;color:var(--muted)">(optional for calculators)</span></label><input id="projectName" type="text" maxlength="60" placeholder="Example: 123 Main St - MDF"></div></div><div class="note">Use a project name to keep saved calculations, device captures, and reports together.</div></div></div>
 
 <div class="modecontent active" id="calculatorsMode">
 <div class="quickbox calcquick"><strong>Quick Access</strong><div id="quickLinks" class="quicklinks"><span class="note">Your most-used and pinned tools will appear here.</span></div></div>
@@ -269,24 +375,29 @@ footer{padding:26px 0;text-align:center;color:var(--muted);font-size:13px}
 </div><!-- /calculatorsMode -->
 
 <div class="modecontent" id="workspaceMode">
-  <div class="workspacehero">
-    <div>
-      <span class="capturebadge">CABLEMINT PRO WORKSPACE</span>
-      <h2>Project work, organized.</h2>
-      <p>Capture devices, review saved work, edit records, and generate project reports without mixing it into the calculator view.</p>
-    </div>
-    <div class="workspaceproject">
-      <small>Current Project</small>
-      <strong id="workspaceProjectName">No project selected</strong>
-      <span id="workspaceProjectHint">Choose a project above or use one from Projects below.</span>
-    </div>
+  <div class="workspace-intro">
+    <div><h1>Personal Workspace</h1><p>Manage your projects, device inventory, field issues and reports.</p></div>
+    <span class="workspace-plan" id="workspacePlan">Personal access</span>
   </div>
-  <nav class="workspaceactions" aria-label="Pro Workspace pages">
-    <button type="button" data-workspace-section="devices" onclick="openWorkspaceSection('devices')" aria-pressed="true">View Devices</button>
-    <button type="button" data-workspace-section="capture" onclick="openWorkspaceSection('capture')" aria-pressed="false">Capture Device</button>
-    <button type="button" data-workspace-section="gaps" onclick="openWorkspaceSection('gaps')" aria-pressed="false">View Gaps</button>
-    <button type="button" data-workspace-section="projects" onclick="openWorkspaceSection('projects')" aria-pressed="false">Projects & Reports</button>
-  </nav>
+  <div class="workspace-stats" aria-label="Personal project totals" aria-live="polite">
+    <div class="workspace-stat"><span>Projects</span><strong id="workspaceCountProjects">—</strong></div>
+    <div class="workspace-stat"><span>Devices</span><strong id="workspaceCountDevices">—</strong></div>
+    <div class="workspace-stat"><span>Gaps</span><strong id="workspaceCountGaps">—</strong></div>
+  </div>
+  <div class="workspace-layout">
+    <aside class="workspace-sidebar" aria-label="Project navigation">
+      <div class="workspace-sidebar-head"><h2>Projects</h2><button class="workspace-new-project" id="workspaceNewProject" type="button" disabled>+ New</button></div>
+      <div class="workspace-project-list" id="workspaceProjectList"><span class="note">Loading your projects…</span></div>
+      <div id="workspaceProjectSlot"></div>
+    </aside>
+    <div class="workspace-main">
+      <div class="workspace-current"><div><small>Selected project</small><strong id="workspaceProjectName">No project selected</strong><span id="workspaceProjectHint">Choose a project or enter a site name.</span></div></div>
+      <nav class="workspaceactions" aria-label="Personal Workspace pages">
+        <button type="button" data-workspace-section="projects" onclick="openWorkspaceSection('projects')" aria-pressed="true">Projects &amp; Reports</button>
+        <button type="button" data-workspace-section="devices" onclick="openWorkspaceSection('devices')" aria-pressed="false">Device Inventory</button>
+        <button type="button" data-workspace-section="capture" onclick="openWorkspaceSection('capture')" aria-pressed="false">Capture Device</button>
+        <button type="button" data-workspace-section="gaps" onclick="openWorkspaceSection('gaps')" aria-pressed="false">Gaps / Punch List</button>
+      </nav>
 
 <div class="card capturecard workspacepanel" id="deviceCaptureCard" data-workspace-panel="capture">
   <div class="capturetop">
@@ -394,11 +505,13 @@ footer{padding:26px 0;text-align:center;color:var(--muted);font-size:13px}
   <div id="savedList"><span class="note">No saved projects yet.</span></div>
 </div>
 
+    </div><!-- /workspace-main -->
+  </div><!-- /workspace-layout -->
 </div><!-- /workspaceMode -->
 
 <div class="footcta"><div><strong>Need full project documentation?</strong><p>Use CableMint templates for cable tracking, CCTV, racks, fiber, access control, and closeout.</p></div><a href="/store/" data-cm-store-link="field-tools">Shop CableMint Tools →</a></div>
 </div></main>
-<footer><div class="wrap">CableMint Field Tools · Free MVP · Calculations are planning aids, not engineering approval.</div></footer>
+<footer><div class="wrap">CableMint Field Tools<span class="footer-calculators"> · Calculations are planning aids, not engineering approval.</span></div></footer>
 <script>
 const $=id=>document.getElementById(id);
 const SUPABASE_URL='https://kgbrhdjbeosljpwghxte.supabase.co';
@@ -685,12 +798,57 @@ else if (requestedAuthView === 'login' || requestedAuthView === 'signup') {
 function refreshWorkspaceProjectLabel(){
   const raw=$('projectName')?$('projectName').value.trim():'';
   if($('workspaceProjectName'))$('workspaceProjectName').textContent=raw||'No project selected';
-  if($('workspaceProjectHint'))$('workspaceProjectHint').textContent=raw?'Devices, Gaps, calculations, and reports use this project.':'Choose a project above or use one from Projects below.';
+  if($('workspaceProjectHint'))$('workspaceProjectHint').textContent=raw?'Devices, Gaps, saved calculations and reports are tied to this project.':'Choose a project or enter a site name.';
+  document.querySelectorAll('.workspace-project-choice').forEach(button=>{
+    if(button.dataset.projectName===raw)button.setAttribute('aria-current','true');
+    else button.removeAttribute('aria-current');
+  });
 }
 const workspaceSections=['devices','capture','gaps','projects'];
-let currentWorkspaceSection='devices';
+let currentWorkspaceSection='projects';
+let workspaceProjectRefresh=0;
+let workspaceOverviewIdentity=null;
+function showWorkspaceOverview(projects, counts=null, message=''){
+  const pro=!!(currentUser&&currentIsPro);
+  $('workspacePlan').textContent=pro?'Personal Pro':currentUser?'Free access · local saves':'Free access · sign in for Pro';
+  $('workspaceNewProject').disabled=!pro;
+  $('workspaceCountProjects').textContent=projects?String(projects.length):'—';
+  $('workspaceCountDevices').textContent=pro&&counts?String(counts.devices):'—';
+  $('workspaceCountGaps').textContent=pro&&counts?String(counts.gaps):'—';
+  const list=$('workspaceProjectList');
+  list.replaceChildren();
+  if(!projects||!projects.length){
+    const note=document.createElement('span');
+    note.className='note';
+    note.textContent=message||(pro?'No projects yet. Create your first project.':'Saved local projects appear here.');
+    list.append(note);
+  }else{
+    for(const project of projects){
+      const button=document.createElement('button');
+      button.type='button';
+      button.className='workspace-project-choice';
+      button.dataset.projectName=project.name;
+      button.textContent=project.name;
+      const detail=document.createElement('small');
+      detail.textContent=pro?(project.devices+' devices · '+project.gaps+' gaps'):'Saved on this device';
+      button.append(detail);
+      button.addEventListener('click',()=>{
+        $('projectName').value=project.name;
+        localStorage.setItem('cm_project_name',project.name);
+        refreshWorkspaceProjectLabel();
+        openWorkspaceSection(pro?'devices':'projects');
+      });
+      list.append(button);
+    }
+  }
+  refreshWorkspaceProjectLabel();
+}
+$('workspaceNewProject').addEventListener('click',()=>{
+  openWorkspaceSection('projects');
+  if(!$('newProjectName').disabled)$('newProjectName').focus({preventScroll:true});
+});
 function setWorkspaceSection(section,updateUrl=true){
-  currentWorkspaceSection=workspaceSections.includes(section)?section:'devices';
+  currentWorkspaceSection=workspaceSections.includes(section)?section:'projects';
   document.querySelectorAll('[data-workspace-panel]').forEach(panel=>{
     panel.classList.toggle('active',panel.dataset.workspacePanel===currentWorkspaceSection);
   });
@@ -710,6 +868,13 @@ function setFieldView(view,updateUrl=true){
   $('workspaceMode').classList.toggle('active',selected==='workspace');
   $('calculatorsViewBtn').classList.toggle('active',selected==='calculators');
   $('workspaceViewBtn').classList.toggle('active',selected==='workspace');
+  document.body.dataset.fieldView=selected;
+  $('calculatorsViewBtn').setAttribute('aria-pressed',String(selected==='calculators'));
+  $('workspaceViewBtn').setAttribute('aria-pressed',String(selected==='workspace'));
+  // Move the existing project input rather than duplicate it: calculators and
+  // the Personal workspace retain the same active project and saved results.
+  const projectSlot=$(selected==='workspace'?'workspaceProjectSlot':'calculatorProjectSlot');
+  if($('sharedProjectBox').parentElement!==projectSlot)projectSlot.append($('sharedProjectBox'));
   localStorage.setItem('cm_field_view',selected);
   if(updateUrl){
     const url=new URL(window.location.href);
@@ -732,7 +897,7 @@ function restoreWorkspaceLocation(){
   const hash=window.location.hash.slice(1);
   const match=/^workspace-(devices|capture|gaps|projects)$/.exec(hash);
   if(match||hash==='workspace'){
-    setWorkspaceSection(match?match[1]:'devices',false);
+    setWorkspaceSection(match?match[1]:'projects',false);
     setFieldView('workspace',false);
   }else if(hash==='calculators'){
     setFieldView('calculators',false);
@@ -1741,30 +1906,52 @@ async function createCloudProject(event){
 }
 $('createProjectForm').addEventListener('submit',createCloudProject);
 async function renderSaved(){
+  const overviewRequest=++workspaceProjectRefresh;
+  const overviewUser=currentUser?.id||null;
+  const overviewPro=!!(currentUser&&currentIsPro);
+  const overviewValid=()=>overviewRequest===workspaceProjectRefresh&&overviewUser===(currentUser?.id||null)&&overviewPro===!!(currentUser&&currentIsPro);
+  const identity=JSON.stringify([overviewUser,overviewPro]);
+  if(workspaceOverviewIdentity!==identity){
+    workspaceOverviewIdentity=identity;
+    showWorkspaceOverview(null,null,overviewPro?'Loading your projects…':'Loading saved projects…');
+  }
   $('newProjectName').disabled=!currentUser||!currentIsPro;
   $('createProjectBtn').disabled=!currentUser||!currentIsPro;
   if(!currentIsPro||!currentUser)$('createProjectMsg').textContent='Sign in with a CableMint Pro account to create projects directly in the cloud.';
   const summary=$('projectsSummary');
   if(currentIsPro&&currentUser){
     $('projectsSub').textContent='Pro: unlimited saved projects with cloud sync across your signed-in devices.';
-    const {data:projects,error:pErr}=await sb.from('field_projects').select('id,name,updated_at').eq('user_id',currentUser.id).order('updated_at',{ascending:false});
-    if(pErr){$('savedList').innerHTML='<span class="note">Could not load cloud projects.</span>';summary.textContent='';return}
-    if(!projects||!projects.length){$('savedList').innerHTML='<span class="note">No projects yet. Enter a name in Create New Project above to get started.</span>';summary.textContent='0 projects';return}
+    const {data:projects,error:pErr}=await sb.from('field_projects').select('id,name,updated_at').eq('user_id',overviewUser).order('updated_at',{ascending:false});
+    if(!overviewValid())return;
+    if(pErr){showWorkspaceOverview(null,null,'Could not load cloud projects.');$('savedList').innerHTML='<span class="note">Could not load cloud projects.</span>';summary.textContent='';return}
+    if(!projects||!projects.length){showWorkspaceOverview([],{devices:0,gaps:0});$('savedList').innerHTML='<span class="note">No projects yet. Enter a name in Create New Project above to get started.</span>';summary.textContent='0 projects';return}
     const ids=projects.map(p=>p.id);
-    const [{data:calcs,error:cErr},deviceCountPairs,gapCountPairs]=await Promise.all([
+    let projectData;
+    try{
+      projectData=await Promise.all([
       sb.from('field_project_calculations').select('id,project_id,tool_name,result_text,created_at').in('project_id',ids).order('created_at',{ascending:false}).limit(500),
       Promise.all(projects.map(async p=>{
-        const {count,error}=await sb.from('field_devices').select('id',{count:'exact',head:true}).eq('project_id',p.id).eq('user_id',currentUser.id);
+        const {count,error}=await sb.from('field_devices').select('id',{count:'exact',head:true}).eq('project_id',p.id).eq('user_id',overviewUser);
         if(error)throw error;
         return [p.id,count||0];
       })),
       Promise.all(projects.map(async p=>{
-        const {count,error}=await sb.from('field_gaps').select('id',{count:'exact',head:true}).eq('project_id',p.id).eq('user_id',currentUser.id);
+        const {count,error}=await sb.from('field_gaps').select('id',{count:'exact',head:true}).eq('project_id',p.id).eq('user_id',overviewUser);
         if(error)throw error;
         return [p.id,count||0];
       }))
     ]);
-    if(cErr){$('savedList').innerHTML='<span class="note">Could not load cloud calculations.</span>';summary.textContent='';return}
+    }catch(error){
+      if(!overviewValid())return;
+      console.error('Could not load project overview:',error);
+      showWorkspaceOverview(null,null,'Could not load project totals.');
+      $('savedList').innerHTML='<span class="note">Could not load project records. Please refresh.</span>';
+      summary.textContent='';
+      return;
+    }
+    if(!overviewValid())return;
+    const [{data:calcs,error:cErr},deviceCountPairs,gapCountPairs]=projectData;
+    if(cErr){showWorkspaceOverview(null,null,'Could not load project records.');$('savedList').innerHTML='<span class="note">Could not load cloud calculations.</span>';summary.textContent='';return}
     const byProject={};
     (calcs||[]).forEach(x=>{(byProject[x.project_id]||(byProject[x.project_id]=[])).push(x)});
     const deviceCounts=Object.fromEntries(deviceCountPairs);
@@ -1772,6 +1959,7 @@ async function renderSaved(){
     const totalCalculations=(calcs||[]).length;
     const totalDevices=Object.values(deviceCounts).reduce((sum,n)=>sum+n,0);
     const totalGaps=Object.values(gapCounts).reduce((sum,n)=>sum+n,0);
+    showWorkspaceOverview(projects.map(p=>({name:p.name,devices:deviceCounts[p.id]||0,gaps:gapCounts[p.id]||0})),{devices:totalDevices,gaps:totalGaps});
     summary.textContent=projects.length+' project'+(projects.length===1?'':'s')+' · '+totalDevices+' device'+(totalDevices===1?'':'s')+' · '+totalGaps+' gap'+(totalGaps===1?'':'s')+' · '+totalCalculations+' saved calculation'+(totalCalculations===1?'':'s');
     $('savedList').innerHTML='<div class="projectcards">'+projects.map(p=>{
       const rows=byProject[p.id]||[];
@@ -1787,8 +1975,10 @@ async function renderSaved(){
 
   $('projectsSub').textContent='Free: 1 project saved on this device. Upgrade to Pro for unlimited cloud-synced projects.';
   const all=JSON.parse(localStorage.getItem('cm_saved')||'[]');
-  if(!all.length){$('savedList').innerHTML='<span class="note">No saved project yet.</span>';summary.textContent='0 projects';return}
+  if(!overviewValid())return;
+  if(!all.length){showWorkspaceOverview([]);$('savedList').innerHTML='<span class="note">No saved project yet.</span>';summary.textContent='0 projects';return}
   const projectName=localProjectKey(all[0].project);
+  showWorkspaceOverview([{name:projectName}]);
   summary.textContent='1 project · '+all.length+' saved result'+(all.length===1?'':'s');
   $('savedList').innerHTML='<div class="projectcards"><details class="projectcard" open ontoggle="syncProjectCalcButton(this)"><summary><div><div class="projectname">'+escapeHtml(projectName)+'</div><div class="projectmeta">'+all.length+' saved result'+(all.length===1?'':'s')+' · Saved locally</div></div><div class="projecttools"><button class="calcbtn" type="button" data-count="'+all.length+'" onclick="toggleProjectCalculations(this,event)">Hide Calculations ('+all.length+')</button><button type="button" onclick="event.preventDefault();event.stopPropagation();useLocalProject(\''+escapeJs(projectName)+'\')">Use Project</button></div></summary><div class="projectbody">'+all.map((x,i)=>'<div class="savedrow"><div><strong>'+escapeHtml(x.name)+'</strong><br><small>'+escapeHtml(x.vals)+' · '+escapeHtml(x.at)+'</small></div><button class="del" onclick="delSaved('+i+')">Delete</button></div>').join('')+'</div></details></div>';
 }
@@ -1985,7 +2175,7 @@ $('projectName').addEventListener('input',e=>{localStorage.setItem('cm_project_n
 refreshWorkspaceProjectLabel();
 renderQuickLinks();
 const workspaceHash=/^#workspace-(devices|capture|gaps|projects)$/.exec(window.location.hash);
-setWorkspaceSection(workspaceHash?workspaceHash[1]:'devices',false);
+setWorkspaceSection(workspaceHash?workspaceHash[1]:'projects',false);
 const hashToken=window.location.hash.replace(/^#/,'');
 const hashTool=Object.prototype.hasOwnProperty.call(toolNames,hashToken)?hashToken:'';
 const queryTool=new URLSearchParams(window.location.search).get('tool');
