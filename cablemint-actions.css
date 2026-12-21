@@ -127,3 +127,18 @@
 }
 .cm-theme-field .workspaceactions button[aria-pressed=true] {background:var(--cm-action);border-color:var(--cm-action);color:#fff}
 .cm-theme-field .workspaceactions button[aria-pressed=true]:hover {background:var(--cm-action-hover);border-color:var(--cm-action-hover);color:#fff}
+
+/* Keep two account workspaces readable at narrow tablet sizes and wrap store
+   filters on phones instead of hiding categories in a horizontal strip. */
+@media(max-width:850px){
+  .cm-theme-home .cmnav[data-workspaces=both] .cmnav-inner {grid-template-columns:minmax(0,1fr)}
+  .cm-theme-home .cmnav[data-workspaces=both] .cmnav-actions {grid-column:1;grid-row:2;justify-self:stretch;justify-content:flex-end}
+}
+@media(min-width:1101px) and (max-width:1799px){
+  .cm-theme-home {scroll-padding-top:120px}
+  .cm-theme-home #field-logbook {scroll-margin-top:0}
+}
+@media(max-width:580px){
+  .cm-theme-store .filters {flex-wrap:wrap;overflow:visible}
+  .cm-theme-store .filter {white-space:normal;max-width:100%}
+}
