@@ -1,5 +1,5 @@
 /* Public navigation shares Field Tools' protected browser session storage.
-   These links never grant access; Company authorization remains on the server. */
+   These links never grant access; Personal and Company authorization remain on the server. */
 (() => {
   const sdk = window.supabase;
   const preferences = window.CableMintCredentialPreferences;
@@ -9,12 +9,26 @@
   const loginLinks = Array.from(document.querySelectorAll('a[href="/field-tools/?auth=login"]'));
   const signupLinks = Array.from(document.querySelectorAll('a[href="/field-tools/?auth=signup"]'));
   const companyLinks = Array.from(document.querySelectorAll('[data-cm-company-link]'));
+  const personalLinks = Array.from(document.querySelectorAll('[data-cm-personal-link]'));
+  const mainNav = document.querySelector('.cmnav');
   const original = new Map([...loginLinks, ...signupLinks].map(link => [link, { href: link.getAttribute('href'), text: link.textContent }]));
   let auth;
   try {
     auth = sdk.createClient(URL, KEY, {auth: {storage: preferences.create(URL).storage, autoRefreshToken: false, detectSessionInUrl: false}});
   } catch { return; }
-  function setSignedIn(signed, companyAccess = false) {
+  const PERSONAL_WORKSPACE = '/field-tools/#workspace';
+  function setWorkspaceAction(link, label, shortLabel, path) {
+    const full = document.createElement('span');
+    full.className = 'cmnav-company-label-full';
+    full.textContent = label;
+    const compact = document.createElement('span');
+    compact.className = 'cmnav-company-label-short';
+    compact.textContent = shortLabel;
+    link.append(full, compact);
+    link.setAttribute('aria-label', label);
+    link.setAttribute('href', path);
+  }
+  function setSignedIn(signed, companyAccess = false, personalAccess = false) {
     for (const link of loginLinks) {
       link.textContent = signed ? 'My Account' : original.get(link).text;
       link.setAttribute('href', signed ? '/field-tools/' : original.get(link).href);
@@ -23,15 +37,14 @@
       const companyAction = link.dataset.cmAccount === 'company-action';
       link.replaceChildren();
       if (signed && companyAccess && companyAction) {
-        const full = document.createElement('span');
-        full.className = 'cmnav-company-label-full';
-        full.textContent = 'Company Dashboard';
-        const compact = document.createElement('span');
-        compact.className = 'cmnav-company-label-short';
-        compact.textContent = 'Dashboard';
-        link.append(full, compact);
-        link.setAttribute('aria-label','Company Dashboard');
-        link.setAttribute('href','/company/workspace/');
+        setWorkspaceAction(link, 'Company Dashboard', personalAccess ? 'Company' : 'Dashboard', '/company/workspace/');
+      } else if (signed && personalAccess) {
+        if (companyAction) setWorkspaceAction(link, 'Personal Workspace', 'Personal', PERSONAL_WORKSPACE);
+        else {
+          link.textContent = 'Personal Workspace';
+          link.removeAttribute('aria-label');
+          link.setAttribute('href', PERSONAL_WORKSPACE);
+        }
       } else {
         link.textContent = signed ? (companyAction ? 'Field Tools' : 'Open Field Tools') : original.get(link).text;
         link.removeAttribute('aria-label');
@@ -39,6 +52,29 @@
       }
     }
     companyLinks.forEach(link => { link.hidden = !(signed && companyAccess); });
+    personalLinks.forEach(link => {
+      const companion=link.hasAttribute('data-cm-personal-companion');
+      link.hidden=!(signed && personalAccess && (!companion || companyAccess));
+    });
+    if(mainNav) mainNav.dataset.workspaces=signed&&companyAccess&&personalAccess?'both':signed&&companyAccess?'company':signed&&personalAccess?'personal':'none';
+  }
+  // Match Field Tools' authenticated, RLS-protected subscription lookup. This
+  // is a display hint only, never a substitute for the workspace's own checks.
+  async function hasPersonalPro(session) {
+    if (!personalLinks.length || !session?.user?.email) return false;
+    const abort=new AbortController();
+    const deadline=setTimeout(()=>abort.abort(),6000);
+    try {
+      const email=session.user.email.replace(/[\\%_]/g, char=>'\\'+char);
+      const {data,error}=await auth.from('dodo_subscriptions')
+        .select('status')
+        .ilike('customer_email',email)
+        .in('status',['active','trialing'])
+        .limit(1)
+        .abortSignal(abort.signal);
+      return !error && Array.isArray(data) && data.some(row=>['active','trialing'].includes(row.status));
+    } catch { return false; }
+    finally { clearTimeout(deadline); }
   }
   let request = 0;
   const update = async () => {
@@ -52,8 +88,12 @@
         window.CableMintCompanyAccess?.reset();
         return;
       }
-      const allowed = await window.CableMintCompanyAccess?.hasCompany(session);
-      if (seq === request) setSignedIn(true, allowed === true);
+      const [companyResult, personalResult] = await Promise.allSettled([
+        window.CableMintCompanyAccess?.hasCompany(session),
+        hasPersonalPro(session)
+      ]);
+      if (seq === request) setSignedIn(true, companyResult.status==='fulfilled' && companyResult.value===true,
+        personalResult.status==='fulfilled' && personalResult.value===true);
     } catch {
       if (seq === request) setSignedIn(false);
     }
