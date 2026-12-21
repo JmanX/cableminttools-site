@@ -36,3 +36,7 @@ header.cm-localized-hero-wrap{background:linear-gradient(120deg,#e0f4ea,#fff 85%
 html[data-cm-locale] .price-card{min-width:0;overflow-wrap:anywhere}
 html[data-cm-locale] .cm-public-nav .cm-links{min-width:0}
 html[data-cm-locale] .cm-store-badges{max-width:100%;min-width:0}
+/* Localized footer links must wrap instead of increasing the page width. */
+html.cm-theme-company-plan[data-cm-locale] footer .foot > div{min-width:0;max-width:100%}
+html.cm-theme-company-plan[data-cm-locale] footer .foot > div:last-child{display:flex;flex-wrap:wrap;gap:8px 13px}
+html.cm-theme-company-plan[data-cm-locale] footer .foot a{margin:0;white-space:normal;overflow-wrap:anywhere}

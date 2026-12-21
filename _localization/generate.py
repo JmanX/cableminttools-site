@@ -31,7 +31,7 @@ def switch_html(page, code):
   p=html.Element('p',{'class':'cm-language-note'});p.text=note;bar+=html.tostring(p,encoding='unicode')
  return bar
 def head_extra(page):
- return '\n'.join(['<link rel="stylesheet" href="/site-language.css?v=2">']+[f'<link rel="alternate" hreflang="{code}" href="{ORIGIN}{route(page,code)}">' for code in LOCALES]+[f'<link rel="alternate" hreflang="x-default" href="{ORIGIN}{route(page,"en")}">'])
+ return '\n'.join(['<link rel="stylesheet" href="/site-language.css?v=3">']+[f'<link rel="alternate" hreflang="{code}" href="{ORIGIN}{route(page,code)}">' for code in LOCALES]+[f'<link rel="alternate" hreflang="x-default" href="{ORIGIN}{route(page,"en")}">'])
 def adapt_link(value,page,code):
  if not value or value.startswith(('#','mailto:','tel:','javascript:','data:')):return value
  absolute=u.urljoin(ORIGIN+route(page,'en'),value)
@@ -47,7 +47,7 @@ for page in PATHS:
  src=(ROOT/page).read_text()
  # Strip only artifacts inserted by this generator, so it is safe to rerun.
  src=re.sub(r'<nav class="cm-languages"[^>]*>.*?</nav>\s*','',src,count=1,flags=re.S)
- src=re.sub(r'<link rel="stylesheet" href="/site-language\.css\?v=[12]">\s*','',src)
+ src=re.sub(r'<link rel="stylesheet" href="/site-language\.css\?v=[123]">\s*','',src)
  src=re.sub(r'<link rel="alternate" hreflang="(?:en|es|pt-BR|fr|x-default)" href="https://cableminttools\.com/[^"]*">\s*','',src)
  doc=html.fromstring(src)
  strings=list(dict.fromkeys(' '.join(t.split()) for t in doc.xpath('//text()[not(ancestor::script or ancestor::style or ancestor::svg)]') if t.strip()))
