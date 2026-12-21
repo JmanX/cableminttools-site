@@ -309,6 +309,7 @@ body[data-field-view="calculators"] .viewbtn[data-view="calculators"].active {ba
 
 </style>
 <link rel="stylesheet" href="/cablemint-actions.css?v=20261221-mint-1">
+<link rel="stylesheet" href="/site-language.css?v=4">
 </head>
 <body>
 <header><div class="wrap"><div class="top"><a class="brand" href="../"><img src="../logo.png" alt="CableMint Tools"><span>CableMint Field Tools</span></a><a class="home" href="../">Main Site</a></div></div></header>
@@ -650,6 +651,7 @@ body[data-field-view="calculators"] .viewbtn[data-view="calculators"].active {ba
 
 </div></main>
 <footer><div class="wrap">CableMint Field Tools<span class="footer-calculators"> · Calculations are planning aids, not engineering approval.</span></div></footer>
+<script src="/field-tools/calculator-language.js?v=1"></script>
 <script>
 const $=id=>document.getElementById(id);
 const SUPABASE_URL='https://kgbrhdjbeosljpwghxte.supabase.co';
@@ -1058,21 +1060,22 @@ function openTool(id,track=true){
 document.querySelectorAll('.tab').forEach(b=>b.addEventListener('click',()=>openTool(b.dataset.tab)));
 $('toolPicker').addEventListener('change',e=>openTool(e.target.value));
 function n(id){return parseFloat($(id).value)||0}
-function setMetrics(id,vals){const metrics=$(id).querySelectorAll('.metric strong');vals.forEach((v,i)=>{if(metrics[i])metrics[i].innerHTML=v})}
+function calcT(s){return window.CableMintCalculatorLanguage?.translate(s)||s}
+ function setMetrics(id,vals){const metrics=$(id).querySelectorAll('.metric strong');vals.forEach((v,i)=>{if(metrics[i]){metrics[i].innerHTML=v;window.CableMintCalculatorLanguage?.localizeMetric(metrics[i]);}})}
 function calcCCTV(){const raw=n('cameras')*n('bitrate')*1e6/8*3600*n('hours')/1e12;const total=raw*n('days')*parseFloat($('overhead').value);setMetrics('cctvResult',[total.toFixed(2)+' TB',raw.toFixed(2)+' TB/day']);trackCalc('cctv')}
 function calcPower(){
   const solve=$('powerSolve').value, V=n('powerVolts'), A=n('powerAmps'), W=n('powerWatts');
   let value=0, label='', formula='';
   if(solve==='watts'){
-    if(V<=0||A<0)return alert('Enter volts and amps greater than or equal to 0.');
+    if(V<=0||A<0)return alert(calcT("Enter volts and amps greater than or equal to 0."));
     value=V*A; label=value.toFixed(2)+' W'; formula='W = V × A = '+V+' × '+A;
     $('powerWatts').value=value.toFixed(2);
   }else if(solve==='amps'){
-    if(V<=0||W<0)return alert('Enter watts and a voltage greater than 0.');
+    if(V<=0||W<0)return alert(calcT("Enter watts and a voltage greater than 0."));
     value=W/V; label=value.toFixed(3)+' A'; formula='A = W ÷ V = '+W+' ÷ '+V;
     $('powerAmps').value=value.toFixed(3);
   }else{
-    if(A<=0||W<0)return alert('Enter watts and amps greater than 0.');
+    if(A<=0||W<0)return alert(calcT("Enter watts and amps greater than 0."));
     value=W/A; label=value.toFixed(2)+' V'; formula='V = W ÷ A = '+W+' ÷ '+A;
     $('powerVolts').value=value.toFixed(2);
   }
@@ -1083,31 +1086,31 @@ function calcOhms(){
   const solve=$('ohmSolve').value,V=n('ohmV'),A=n('ohmA'),R=n('ohmR'),W=n('ohmW');
   let val=0,label='',formula='';
   if(solve==='ohms'){
-    if(V<=0||A<=0)return alert('Enter volts and amps greater than 0.');
+    if(V<=0||A<=0)return alert(calcT("Enter volts and amps greater than 0."));
     val=V/A; label=val.toFixed(2)+' Ω'; formula='R = V ÷ I = '+V+' ÷ '+A;
     $('ohmR').value=val.toFixed(2); $('ohmW').value=(V*A).toFixed(2);
   } else if(solve==='volts'){
     if(A>0&&R>0){val=A*R;formula='V = I × R = '+A+' × '+R;}
     else if(W>0&&A>0){val=W/A;formula='V = P ÷ I = '+W+' ÷ '+A;}
-    else return alert('Enter amps + resistance, or watts + amps.');
+    else return alert(calcT("Enter amps + resistance, or watts + amps."));
     label=val.toFixed(2)+' V'; $('ohmV').value=val.toFixed(2);
   } else if(solve==='amps'){
     if(V>0&&R>0){val=V/R;formula='I = V ÷ R = '+V+' ÷ '+R;}
     else if(W>0&&V>0){val=W/V;formula='I = P ÷ V = '+W+' ÷ '+V;}
-    else return alert('Enter volts + resistance, or watts + volts.');
+    else return alert(calcT("Enter volts + resistance, or watts + volts."));
     label=val.toFixed(3)+' A'; $('ohmA').value=val.toFixed(3);
   } else {
     if(V>0&&A>0){val=V*A;formula='P = V × I = '+V+' × '+A;}
     else if(A>0&&R>0){val=A*A*R;formula='P = I² × R';}
     else if(V>0&&R>0){val=V*V/R;formula='P = V² ÷ R';}
-    else return alert('Enter any valid pair of volts, amps, or resistance.');
+    else return alert(calcT("Enter any valid pair of volts, amps, or resistance."));
     label=val.toFixed(2)+' W'; $('ohmW').value=val.toFixed(2);
   }
   setMetrics('ohmsResult',[label,formula]); trackCalc('ohms_law');
 }
 function calcBattery(){
   const V=n('batV'),Ah=n('batAh'),load=n('batLoadW'),usable=parseFloat($('batUse').value),eff=parseFloat($('batEff').value);
-  if(V<=0||Ah<=0||load<=0)return alert('Enter battery voltage, amp-hours, and load greater than 0.');
+  if(V<=0||Ah<=0||load<=0)return alert(calcT("Enter battery voltage, amp-hours, and load greater than 0."));
   const nominalWh=V*Ah, usableWh=nominalWh*usable*eff, hours=usableWh/load, amps=load/V;
   const runtime=hours>=24?(hours/24).toFixed(2)+' days':hours.toFixed(2)+' hours';
   setMetrics('batteryResult',[runtime,usableWh.toFixed(1)+' Wh',amps.toFixed(2)+' A']);
@@ -1115,7 +1118,7 @@ function calcBattery(){
 }
 function calcBandwidth(){
   const cams=n('bwCams'),rate=n('bwRate'),allow=parseFloat($('bwHead').value),uplink=parseFloat($('bwUplink').value);
-  if(cams<=0||rate<=0)return alert('Enter camera count and bitrate greater than 0.');
+  if(cams<=0||rate<=0)return alert(calcT("Enter camera count and bitrate greater than 0."));
   const raw=cams*rate, planned=raw*allow, util=uplink?planned/uplink*100:0;
   let status=util<=60?'<span class="status ok">GOOD — comfortable headroom</span>':util<=80?'<span class="status warn">CAUTION — moderate utilization</span>':'<span class="status bad">HIGH — consider faster uplink or redesign</span>';
   setMetrics('bandwidthResult',[raw.toFixed(1)+' Mbps',planned.toFixed(1)+' Mbps',util.toFixed(1)+'%',status]);
@@ -1123,7 +1126,7 @@ function calcBandwidth(){
 }
 function calcPoEClass(){
   const draw=n('pcDraw'),limit=parseFloat($('pcStandard').value),count=n('pcCount');
-  if(draw<0||count<=0)return alert('Enter a valid device draw and device count.');
+  if(draw<0||count<=0)return alert(calcT("Enter a valid device draw and device count."));
   const head=limit-draw,total=draw*count;
   const result=draw<=limit?'<span class="status ok">PASS — within selected standard</span>':'<span class="status bad">FAIL — exceeds selected standard</span>';
   setMetrics('poeClassResult',[result,head.toFixed(1)+' W',total.toFixed(1)+' W']);
@@ -1152,7 +1155,7 @@ function showCalculatedOffer(tool){
  if(!box){
   box=document.createElement('div');box.className='cm-result-offer';
   const title=document.createElement('strong'),description=document.createElement('p'),link=document.createElement('a');
-  title.textContent=offer.title;description.textContent=offer.description;link.href=offer.url;link.textContent=offer.label+' →';
+  title.textContent=calcT(offer.title);description.textContent=calcT(offer.description);link.href=offer.url;link.textContent=calcT(offer.label)+' →';
   link.addEventListener('click',()=>{if(typeof gtag==='function')gtag('event','select_item',{item_list_name:'field_tool_result',item_id:tool,link_url:link.href});});
   box.append(title,description,link);card.appendChild(box);
  }
@@ -1172,22 +1175,22 @@ async function saveCurrent(name,id){
     const strong=m.querySelector('strong');
     return strong ? strong.textContent.trim() : '';
   });
-  if(metricValues.some(v=>!v || v==='—'))return alert('Calculate first.');
-  const vals=metrics.map(m=>m.innerText.trim().replace(/\n/g,': ')).join(' · ');
+  if(metricValues.some(v=>!v || v==='—'))return alert(calcT("Calculate first."));
+  const vals=metrics.map(m=>window.CableMintCalculatorLanguage?.canonicalMetric(m)??m.innerText.trim().replace(/\n/g,': ')).join(' · ');
   const project=localProjectKey($('projectName').value);
 
   if(currentIsPro&&currentUser){
     let {data:proj,error:findErr}=await sb.from('field_projects').select('id,name').eq('user_id',currentUser.id).eq('name',project).maybeSingle();
-    if(findErr)return alert('Could not check cloud project. Try again.');
+    if(findErr)return alert(calcT("Could not check cloud project. Try again."));
     if(!proj){
       const {data:newProj,error:createErr}=await sb.from('field_projects').insert({user_id:currentUser.id,name:project}).select('id,name').single();
-      if(createErr)return alert('Could not create cloud project. Try again.');
+      if(createErr)return alert(calcT("Could not create cloud project. Try again."));
       proj=newProj;
     }
     const {error:saveErr}=await sb.from('field_project_calculations').insert({
       project_id:proj.id,user_id:currentUser.id,tool_name:name,result_text:vals
     });
-    if(saveErr)return alert('Could not save to cloud. Try again.');
+    if(saveErr)return alert(calcT("Could not save to cloud. Try again."));
     await sb.from('field_projects').update({updated_at:new Date().toISOString()}).eq('id',proj.id);
     await renderSaved();
     if(typeof gtag==='function')gtag('event','calculator_save',{tool_name:name,has_project:'yes',storage:'cloud'});
@@ -2302,7 +2305,7 @@ function renderQuickLinks(){
   const usage=JSON.parse(localStorage.getItem('cm_usage')||'{}');
   const ranked=Object.keys(toolNames).sort((a,b)=>(usage[b]||0)-(usage[a]||0));
   const ids=[...new Set([...pins,...ranked.filter(x=>(usage[x]||0)>0)])].slice(0,5);
-  $('quickLinks').innerHTML=ids.length?ids.map(id=>'<button class="quicklink" type="button" data-tool="'+id+'">'+toolNames[id]+(pins.includes(id)?' ★':'')+'</button>').join(''):'<span class="note">Use or pin a calculator and it will appear here.</span>';
+  $('quickLinks').innerHTML=ids.length?ids.map(id=>'<button class="quicklink" type="button" data-tool="'+id+'">'+calcT(toolNames[id])+(pins.includes(id)?' ★':'')+'</button>').join(''):'<span class="note">'+calcT('Use or pin a calculator and it will appear here.')+'</span>';
   $('quickLinks').querySelectorAll('[data-tool]').forEach(b=>b.addEventListener('click',()=>openTool(b.dataset.tool)));
 }
 let deferredInstallPrompt=null;

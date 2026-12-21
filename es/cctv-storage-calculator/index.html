@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="es" class="cm-theme-calculator" data-cm-locale="es" translate="no"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Calculadora gratuita de almacenamiento CCTV para cámaras IP | CableMint</title>
+<meta name="description" content="Estima almacenamiento CCTV según cantidad de cámaras, tasa de bits promedio, horas de grabación, días de retención y margen."><link rel="canonical" href="https://cableminttools.com/es/cctv-storage-calculator/">
+<meta property="og:type" content="website"><meta property="og:title" content="Calculadora gratuita de almacenamiento CCTV para cámaras IP | CableMint"><meta property="og:description" content="Estima almacenamiento CCTV según cantidad de cámaras, tasa de bits promedio, horas de grabación, días de retención y margen."><meta property="og:url" content="https://cableminttools.com/es/cctv-storage-calculator/"><meta property="og:image" content="https://cableminttools.com/hero-v6.png">
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-R5K0LXZLD9"></script>
+<script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments)}gtag('js',new Date());gtag('config','G-R5K0LXZLD9');</script>
+<style>:root{--ink:#152733;--deep:#0f1f29;--green:#138756;--bg:#f4f7f6;--muted:#4e6067;--line:#dce6e1}*{box-sizing:border-box}body{font:16px/1.6 Inter,Arial,sans-serif;color:var(--ink);background:var(--bg);margin:0}a{color:#08764b}.wrap{width:min(1020px,92%);margin:auto}.nav{background:#fff;border-bottom:1px solid var(--line)}.nav .wrap{min-height:72px;display:flex;align-items:center;justify-content:space-between;gap:20px;flex-wrap:wrap;padding-block:10px}.brand{display:flex;align-items:center;gap:10px;color:var(--ink);font-weight:800;text-decoration:none}.brand img{width:43px;height:43px}nav .links{display:flex;gap:18px;flex-wrap:wrap}nav .links a{font-size:14px;font-weight:700;text-decoration:none}.hero{background:var(--deep);color:white;padding:54px 0 40px}.hero h1{font-size:clamp(30px,5vw,47px);line-height:1.12;max-width:860px}.hero p{max-width:790px;color:#e0e9e9;font-size:18px}main{padding:35px 0 70px}.panel{background:#fff;border:1px solid var(--line);border-radius:16px;padding:clamp(20px,4vw,36px);margin-bottom:24px}.panel h2{margin-top:0;font-size:26px}form .fields{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}label{display:block;font-weight:700;font-size:14px}input,select{font:inherit;padding:12px;width:100%;border:1px solid #a9c0b4;border-radius:8px;background:white;margin-top:6px}button,.btn{display:inline-block;background:#138756;border:0;color:white;font:inherit;font-weight:800;border-radius:9px;padding:12px 20px;margin-top:20px;cursor:pointer;text-decoration:none}.btn.secondary{background:white;color:#15563e;border:1px solid #25885e}.result{background:#eaf8f0;border-left:5px solid var(--green);padding:16px;margin-top:18px;border-radius:5px}.result strong{font-size:24px}.fine{color:var(--muted);font-size:14px}.grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:20px}.grid .panel{height:100%}footer{background:#fff;border-top:1px solid var(--line);padding:26px 0}.crumb{font-size:14px}.crumb a{color:#d6ecdf}@media(max-width:650px){form .fields,.grid{grid-template-columns:1fr}nav .links{gap:10px}}nav .links .account-login{border:1px solid #bfd6ca;padding:5px 10px;border-radius:7px}nav .links .account-register{background:#138756;color:#fff;padding:6px 10px;border-radius:7px}
+/* Free search landing-page calculators */
+.calc-intro{color:var(--muted);margin-top:-7px}
+.calc-actions{display:flex;gap:12px;flex-wrap:wrap;align-items:center;margin-top:4px}
+.calc-actions button,.calc-actions .btn{margin-top:16px}
+.calc-results{background:#eaf8f0;border:1px solid #b6e0ca;border-left:5px solid var(--green);padding:18px;margin-top:20px;border-radius:9px}
+.calc-results[hidden]{display:none}
+.calc-results h3{margin:0 0 12px}
+.calc-stats{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
+.calc-stat{background:#fff;border-radius:9px;padding:12px}
+.calc-stat span{display:block;font-size:13px;color:var(--muted)}
+.calc-stat strong{font-size:22px;line-height:1.3;display:block;margin-top:3px}
+.calc-status{margin-top:13px;font-weight:800}
+.calc-upsell{padding-top:14px;margin-top:16px;border-top:1px solid #cde3d6}
+.calc-upsell a{font-weight:800}
+@media(max-width:650px){.calc-stats{grid-template-columns:1fr}}
+</style><link rel="stylesheet" href="/cablemint-actions.css?v=20261221-mint-1">
+<meta name="google" content="notranslate"><link rel="stylesheet" href="/site-language.css?v=4">
+<link rel="alternate" hreflang="en" href="https://cableminttools.com/cctv-storage-calculator/">
+<link rel="alternate" hreflang="es" href="https://cableminttools.com/es/cctv-storage-calculator/">
+<link rel="alternate" hreflang="pt-BR" href="https://cableminttools.com/pt-br/cctv-storage-calculator/">
+<link rel="alternate" hreflang="fr" href="https://cableminttools.com/fr/cctv-storage-calculator/">
+<link rel="alternate" hreflang="x-default" href="https://cableminttools.com/cctv-storage-calculator/"></head>
+<body><nav class="cm-languages" aria-label="Idioma"><a href="/cctv-storage-calculator/" hreflang="en" lang="en">English</a><a href="/es/cctv-storage-calculator/" hreflang="es" lang="es" aria-current="page">Español</a><a href="/pt-br/cctv-storage-calculator/" hreflang="pt-BR" lang="pt-BR">Português (Brasil)</a><a href="/fr/cctv-storage-calculator/" hreflang="fr" lang="fr">Français</a></nav><nav class="nav"><div class="wrap"><a class="brand" href="/es/"><img src="/logo.png" alt="Logotipo de CableMint Tools">CableMint Tools</a><div class="links"><a href="/es/">Inicio</a><a href="/field-tools/?lang=es#calculators">Todas las herramientas de campo</a><a href="/es/poe-budget-calculator/">Presupuesto PoE</a><a href="/es/cctv-storage-calculator/">Almacenamiento CCTV</a><a class="account-login" href="/field-tools/?auth=login">Iniciar sesión</a><a class="account-register" href="/field-tools/?auth=signup">Crear cuenta gratis</a></div></div></nav>
+<header class="hero"><div class="wrap"><div class="crumb"><a href="/es/">Inicio</a> / Calculadora de campo gratuita</div><h1>Calculadora gratuita de almacenamiento CCTV</h1><p>Estima cuánto almacenamiento de grabación requiere tu instalación de cámaras de seguridad. Ajusta la cantidad de cámaras, tasa de bits promedio, retención, horas diarias de grabación y reserva.</p></div></header>
+<main class="wrap"><section class="panel"><h2>Estima el almacenamiento de video grabado</h2>
+<p class="calc-intro">Introduce los datos de la instalación para obtener una estimación inmediata. No se requiere iniciar sesión.</p>
+<form id="cctvForm">
+<div class="fields">
+<div><label for="cameras">Cantidad de cámaras</label><input id="cameras" name="cameras" type="number" min="1" max="10000" step="1" value="16" required></div>
+<div><label for="bitrate">Tasa de bits promedio por cámara (Mbps)</label><input id="bitrate" name="bitrate" type="number" min="0.1" max="1000" step="any" value="4" required></div>
+<div><label for="days">Período de retención (días)</label><input id="days" name="days" type="number" min="1" max="3650" step="1" value="30" required></div>
+<div><label for="hours">Horas de grabación al día</label><input id="hours" name="hours" type="number" min="0.1" max="24" step="any" value="24" required></div>
+<div><label for="overhead">Margen de planificación</label><select id="overhead" name="overhead"><option value="1">0%</option><option value="1.1" selected>10%</option><option value="1.2">20%</option><option value="1.3">30%</option></select></div>
+</div>
+<div class="calc-actions"><button type="submit">Calcular almacenamiento</button></div>
+</form>
+<div id="cctvResults" class="calc-results" aria-live="polite" aria-atomic="true" hidden>
+<h3>Almacenamiento estimado de grabación</h3>
+<div class="calc-stats">
+<div class="calc-stat"><span>Capacidad total estimada</span><strong id="cctvTotal">—</strong></div>
+<div class="calc-stat"><span>Video grabado por día (sin margen)</span><strong id="cctvDaily">—</strong></div>
+</div>
+<p class="fine">TB decimales (1 TB = 1.000 GB). La estimación excluye RAID, formato de discos y capacidad reservada. La tasa de bits real y el movimiento afectan la retención.</p>
+<div class="calc-upsell"><strong>¿Quieres documentar toda la instalación?</strong> Usa CableMint Field Tools para gestionar proyectos y guardar cálculos, o explora Pro para informes PDF con tu marca.
+<div class="calc-actions"><a class="btn" id="openCalculator" href="/field-tools/?lang=es#cctv">Abrir CCTV en Field Tools →</a><a class="btn secondary" data-track-cta="cctv_pricing" href="/pricing/">Explorar informes Pro</a></div></div>
+<div class="calc-upsell" style="margin-top:14px;border:1px solid #b9ddc9;background:#f0faf4"><strong>Documenta las cámaras de tu estimación de almacenamiento</strong><p style="margin:7px 0 12px">Registra ubicaciones de cámaras, detalles de montaje, notas de red y condiciones del sitio en CCTV Site Survey Kit.</p><div class="calc-actions"><a class="btn" href="/store/#cctv-survey" data-store="calculator_result" data-track-cta="result_product"> Ver CCTV Site Survey Kit →</a></div></div>
+</div>
+<p class="fine">Cálculo gratuito, sin cuenta. Usa las tasas de bits del fabricante o medidas del VMS para mayor precisión.</p>
+</section>
+<section class="panel"><h2>Cómo funciona la estimación de almacenamiento CCTV</h2><p>Para 16 cámaras IP que graban continuamente a 4 Mbps en promedio durante 30 días, calcula primero el video sin margen y luego añade una reserva. La grabación por movimiento, tasa de bits variable, complejidad de la escena, códecs, RAID y capacidad reservada del NVR pueden modificar los requisitos reales. Confirma el dimensionamiento con la configuración de las cámaras y el VMS antes de comprar discos.</p>
+<p>Multiplica la cantidad de cámaras por la tasa de bits promedio en megabits por segundo, convierte bits en bytes dividiendo entre 8 y multiplica por los segundos de grabación del período de retención. Añade un margen por incertidumbre o capacidad adicional.</p>
+<h3>Ejemplo: 16 cámaras durante 30 días</h3><p>Con 4 Mbps por cámara en promedio, grabando 24 horas al día durante 30 días, se estiman 20,736 TB de video sin margen; con un 10% extra, unos 22,81 TB. El uso real puede variar por complejidad de escena, códecs, grabación por movimiento, resolución, fotogramas por segundo, audio y comportamiento del VMS/NVR.</p>
+<h3>¿Qué pasa con la grabación por movimiento?</h3><p>Si las cámaras solo graban parte del día, cambia el campo de horas de grabación como <em>supuesto de planificación</em>. La grabación por movimiento es variable; comprueba las tasas de bits medidas y las grabaciones reales antes de elegir los discos.</p>
+<p>Es una estimación de planificación, no una garantía de espacio útil ni de retención. Considera por separado RAID o redundancia de disco, sobrecarga del sistema de archivos, capacidad reservada y política de almacenamiento de tu plataforma.</p></section>
+<div class="grid"><section class="panel"><h2>Más calculadoras gratuitas</h2><p>Usa CableMint Field Tools para ancho de banda de cámaras, presupuestos PoE, pérdida de fibra, caída de tensión y más.</p><a class="btn" href="/field-tools/?lang=es#calculators">Abrir todas las herramientas de campo</a><p><a href="/es/poe-budget-calculator/">Prueba también la calculadora PoE →</a></p></section>
+<section class="panel"><h2>Planifica todo el sitio de cámaras</h2><p>Registra posiciones de cámaras, condiciones del sitio, notas de red e información de planificación con CableMint CCTV Site Survey Kit.</p><a class="btn secondary" data-store="cctv_site_survey" href="/store/#cctv-survey">Ver CCTV Site Survey Kit</a><p class="fine">Descarga digital de pago en CableMint o Etsy. La calculadora anterior es gratuita.</p></section></div></main><footer><div class="wrap"><strong>CableMint Tools</strong> · Diseñado para el trabajo práctico de baja tensión · <a href="/support/">Soporte</a> · <a href="/privacy/">Privacidad</a></div><p class="cm-language-note">Inicio, plan Company, Device Capture y calculadoras disponibles en español. Los espacios de trabajo, pagos, otros apartados, documentos legales, capturas y videos pueden seguir en inglés.</p></footer>
+<script>document.querySelectorAll('[data-store]').forEach(a=>a.addEventListener('click',()=>{if(typeof gtag==='function')gtag('event','select_item',{item_list_name:'free_calculator_recommendations',product_name:a.dataset.store,link_url:a.href,link_text:a.textContent.trim()})}));
+const calcLink=document.getElementById('openCalculator');if(calcLink)calcLink.addEventListener('click',()=>{if(typeof gtag==='function')gtag('event','field_tool_link_click',{target_tool:'cctv',link_url:calcLink.href})});
+const cctvForm=document.getElementById('cctvForm');
+function renderCctv(track){
+  if(!cctvForm.reportValidity())return;
+  const count=Number(document.getElementById('cameras').value),bitrate=Number(document.getElementById('bitrate').value),
+    days=Number(document.getElementById('days').value),hours=Number(document.getElementById('hours').value),
+    factor=Number(document.getElementById('overhead').value);
+  if(![count,bitrate,days,hours,factor].every(Number.isFinite)||count<=0||bitrate<=0||days<=0||hours<=0||hours>24)return;
+  const daily=count*bitrate*1e6/8*3600*hours/1e12;
+  document.getElementById('cctvDaily').textContent=daily.toFixed(2)+' TB/día';
+  document.getElementById('cctvTotal').textContent=(daily*days*factor).toFixed(2)+' TB';
+  document.getElementById('cctvResults').hidden=false;
+  if(track&&typeof gtag==='function')gtag('event','calculator_used',{calculator_name:'cctv_storage',page_location:location.href});
+}
+cctvForm.addEventListener('submit',e=>{e.preventDefault();renderCctv(true)});
+renderCctv(false);
+
+document.querySelectorAll('[data-track-cta]').forEach(a=>a.addEventListener('click',()=>{
+  if(typeof gtag==='function')gtag('event','landing_cta_click',{cta_name:a.dataset.trackCta,link_url:a.href});
+}));</script></body></html>

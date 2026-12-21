@@ -9,8 +9,8 @@ OUT=Path(sys.argv[2]) if len(sys.argv)>2 else ROOT
 HERE=Path(__file__).resolve().parent
 CAT=json.loads((HERE/'catalog.json').read_text())
 ORIGIN='https://cableminttools.com'
-LOCALES={'en':('','English','Language',''), 'es':('es','Español','Idioma','Inicio y plan Company disponibles en español. Otros apartados, espacios de trabajo, documentos legales, texto de las imágenes y videos siguen en inglés.'), 'pt-BR':('pt-br','Português (Brasil)','Idioma','Página inicial e plano Company em português. Outras páginas, espaços de trabalho, documentos legais, texto das imagens e vídeos ainda estão em inglês.'), 'fr':('fr','Français','Langue','Accueil et offre Company disponibles en français. Les autres pages, espaces de travail, documents juridiques, textes des images et vidéos restent en anglais.')}
-PATHS=['index.html','company-plan/index.html']
+LOCALES={'en':('','English','Language',''), 'es':('es','Español','Idioma','Inicio, plan Company, Device Capture y calculadoras disponibles en español. Los espacios de trabajo, pagos, otros apartados, documentos legales, capturas y videos pueden seguir en inglés.'), 'pt-BR':('pt-br','Português (Brasil)','Idioma','Página inicial, plano Company, Device Capture e calculadoras em português. Espaços de trabalho, pagamentos, outras páginas, documentos legais, capturas de tela e vídeos podem continuar em inglês.'), 'fr':('fr','Français','Langue','Accueil, offre Company, Device Capture et calculatrices disponibles en français. Les espaces de travail, paiements, autres pages, documents juridiques, captures et vidéos peuvent rester en anglais.')}
+PATHS=['index.html','company-plan/index.html','device-capture/index.html','poe-budget-calculator/index.html','cctv-storage-calculator/index.html']
 def route(page, code):
  suffix=page.removesuffix('index.html')
  prefix=LOCALES[code][0]
@@ -38,6 +38,11 @@ def adapt_link(value,page,code):
  for target in PATHS:
   if path==route(target,'en') and not parsed.query:
    return u.urlunsplit(('','',route(target,code),parsed.query,parsed.fragment))
+ if path=='/field-tools/' and code!='en' and not parsed.query and not parsed.fragment.startswith('workspace'):
+  return u.urlunsplit(('','',path,'lang='+code,parsed.fragment or 'calculators'))
+ # Preserve auth and workspace routes; they remain in English in this phase.
+ if path=='/field-tools/' and code!='en' and parsed.query.startswith('tool='):
+  return u.urlunsplit(('','',path,parsed.query+'&lang='+code,parsed.fragment))
  return u.urlunsplit(('','',path,parsed.query,parsed.fragment))
 subjects={'es':('Solicitud de demo de CableMint Company','Nombre de la empresa:','Tamaño aproximado del equipo de campo:','Dispositivos utilizados (Android o iPhone):','Horario preferido para la demo:'),'pt-BR':('Solicitação de demonstração do CableMint Company','Nome da empresa:','Tamanho aproximado da equipe de campo:','Dispositivos utilizados (Android ou iPhone):','Horário preferido para a demonstração:'),'fr':('Demande de démonstration CableMint Company','Nom de l’entreprise :','Taille approximative de l’équipe de terrain :','Appareils utilisés (Android ou iPhone) :','Créneau souhaité pour la démo :')}
 for page in PATHS:
@@ -67,7 +72,7 @@ for page in PATHS:
    elif t.is_tail:target.tail=leading+translated+trailing
   for el in d.iter():
    if not isinstance(el.tag,str):continue
-   for a in ('alt','aria-label','title','placeholder'):
+   for a in ('alt','aria-label','title','placeholder','label'):
     val=el.get(a)
     if val:
      tr=attribute(val,code,page)
@@ -92,6 +97,14 @@ for page in PATHS:
    if el.tag=='style' and el.text:
     for key in ('Popular starting point','Best value','New estimating tool','New change-order tool'):
      el.text=el.text.replace('content:"'+key+'"','content:"'+CAT['attributes'][key][code]+'"')
+  if page in ('poe-budget-calculator/index.html','cctv-storage-calculator/index.html'):
+   for script in d.xpath('//script[not(@src)]'):
+    if not script.text:continue
+    for key in ('PASS','CAUTION','FAIL','TB/day'):
+     if key=='TB/day':
+      script.text=script.text.replace("' TB/day'","' "+CAT['attributes'][key][code]+"'")
+     else:
+      script.text=script.text.replace("'"+key+"'","'"+CAT['attributes'][key][code]+"'")
   head=d.find('head');head.append(html.Element('meta',name='google',content='notranslate'))
   for node in html.fragments_fromstring(head_extra(page)):
    if not isinstance(node,str):head.append(node)
@@ -120,8 +133,6 @@ for page in PATHS:
   foot=d.xpath('//footer')[0]
   note=html.Element('p',{'class':'cm-language-note'})
   note.text=LOCALES[code][3]
-  if page=='index.html':
-   note.text=note.text.replace('texto de las imágenes','otros recursos gráficos').replace('texto das imagens','outros recursos gráficos').replace('textes des images','autres ressources graphiques')
   foot.append(note)
   localized=html.tostring(d,encoding='unicode',doctype='<!DOCTYPE html>',method='html')
   write(route(page,code).lstrip('/')+'index.html',localized)

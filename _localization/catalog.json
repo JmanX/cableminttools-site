@@ -1458,6 +1458,2404 @@
       "es": "Abrir herramientas de campo",
       "pt-BR": "Abrir ferramentas de campo",
       "fr": "Ouvrir les outils de terrain"
+    },
+    "Document CCTV cameras, access control and network installs. Scan MAC addresses and serial numbers, organize devices by location, and sync to the web. Android Pro app.": {
+      "es": "Documenta CCTV, control de acceso y redes. Escanea direcciones MAC y números de serie, organiza equipos por ubicación y sincroniza con la web. Aplicación Android Pro.",
+      "pt-BR": "Documente CFTV, controle de acesso e redes. Escaneie endereços MAC e números de série, organize equipamentos por local e sincronize com a web. App Android Pro.",
+      "fr": "Documentez les installations CCTV, le contrôle d’accès et les réseaux. Scannez adresses MAC et numéros de série, organisez les équipements par emplacement et synchronisez avec le web. Application Android Pro."
+    },
+    "CableMint Device Capture — Scan Labels. Organize Installs.": {
+      "es": "CableMint Device Capture — Escanea etiquetas. Organiza instalaciones.",
+      "pt-BR": "CableMint Device Capture — Escaneie etiquetas. Organize instalações.",
+      "fr": "CableMint Device Capture — Scannez les étiquettes. Organisez les installations."
+    },
+    "Scan device MAC addresses and serial numbers on site, assign locations, and sync job records to the web. CableMint Pro required.": {
+      "es": "Escanea direcciones MAC y números de serie en campo, asigna ubicaciones y sincroniza registros con la web. Requiere CableMint Pro.",
+      "pt-BR": "Escaneie endereços MAC e números de série em campo, atribua locais e sincronize registros com a web. Requer CableMint Pro.",
+      "fr": "Scannez les adresses MAC et numéros de série sur site, attribuez les emplacements et synchronisez les relevés. CableMint Pro requis."
+    },
+    "Designed for": {
+      "es": "Diseñada para",
+      "pt-BR": "Projetado para",
+      "fr": "Conçue pour"
+    },
+    "Actual Device Capture app demonstration": {
+      "es": "Demostración real de Device Capture",
+      "pt-BR": "Demonstração real do Device Capture",
+      "fr": "Démonstration réelle de Device Capture"
+    },
+    "CableMint Device Capture demo: scan, verify, save, and sync": {
+      "es": "Demo de CableMint Device Capture: escanear, verificar, guardar y sincronizar",
+      "pt-BR": "Demonstração CableMint Device Capture: escanear, verificar, salvar e sincronizar",
+      "fr": "Démo CableMint Device Capture : scanner, vérifier, enregistrer et synchroniser"
+    },
+    "Browse screenshots": {
+      "es": "Explorar capturas de pantalla",
+      "pt-BR": "Explorar capturas de tela",
+      "fr": "Parcourir les captures d’écran"
+    },
+    "Previous screenshots": {
+      "es": "Capturas anteriores",
+      "pt-BR": "Capturas anteriores",
+      "fr": "Captures précédentes"
+    },
+    "Next screenshots": {
+      "es": "Capturas siguientes",
+      "pt-BR": "Próximas capturas",
+      "fr": "Captures suivantes"
+    },
+    "Device Capture screenshots": {
+      "es": "Capturas de Device Capture",
+      "pt-BR": "Capturas do Device Capture",
+      "fr": "Captures d’écran Device Capture"
+    },
+    "Open full Track every field project screenshot": {
+      "es": "Abrir captura completa de seguimiento de proyectos",
+      "pt-BR": "Abrir captura completa de acompanhamento de projetos",
+      "fr": "Ouvrir la capture complète du suivi des projets"
+    },
+    "Track every field project: See project activity and synced jobs": {
+      "es": "Sigue cada proyecto de campo: consulta actividad y trabajos sincronizados",
+      "pt-BR": "Acompanhe cada projeto de campo: veja atividade e trabalhos sincronizados",
+      "fr": "Suivez chaque projet de terrain : consultez l’activité et les interventions synchronisées"
+    },
+    "Open full Capture devices faster screenshot": {
+      "es": "Abrir captura completa de registro rápido",
+      "pt-BR": "Abrir captura completa de registro rápido",
+      "fr": "Ouvrir la capture complète de relevé rapide"
+    },
+    "Capture devices faster: Choose the device type before scanning": {
+      "es": "Registra equipos más rápido: elige el tipo antes de escanear",
+      "pt-BR": "Registre equipamentos mais rápido: escolha o tipo antes de escanear",
+      "fr": "Relevez les équipements plus vite : choisissez le type avant le scan"
+    },
+    "Open full Scan MAC and serial labels screenshot": {
+      "es": "Abrir captura completa de escaneo MAC y serie",
+      "pt-BR": "Abrir captura completa de escaneamento MAC e série",
+      "fr": "Ouvrir la capture complète du scan MAC et série"
+    },
+    "Scan MAC and serial labels: Camera, gallery and manual capture options": {
+      "es": "Escaneo de MAC y serie: cámara, galería y registro manual",
+      "pt-BR": "Escaneamento de MAC e série: câmera, galeria e registro manual",
+      "fr": "Scan MAC et série : caméra, galerie et saisie manuelle"
+    },
+    "Open full Verify before saving screenshot": {
+      "es": "Abrir captura completa de verificación",
+      "pt-BR": "Abrir captura completa de verificação",
+      "fr": "Ouvrir la capture complète de vérification"
+    },
+    "Verify before saving: Review the identifiers and correct them": {
+      "es": "Verifica antes de guardar: revisa y corrige identificadores",
+      "pt-BR": "Verifique antes de salvar: revise e corrija identificadores",
+      "fr": "Vérifiez avant d’enregistrer : contrôlez et corrigez les identifiants"
+    },
+    "Open full Track Gaps and Punch Lists screenshot": {
+      "es": "Abrir captura completa de pendientes",
+      "pt-BR": "Abrir captura completa de pendências",
+      "fr": "Ouvrir la capture complète des réserves"
+    },
+    "Track Gaps and Punch Lists: Document missing devices and work": {
+      "es": "Lista de pendientes: documenta equipos y trabajos pendientes",
+      "pt-BR": "Lista de pendências: documente equipamentos e trabalhos pendentes",
+      "fr": "Liste de réserves : documentez les équipements manquants et travaux en attente"
+    },
+    "Open full Resolve issues with photo proof screenshot": {
+      "es": "Abrir captura completa de resolución con fotos",
+      "pt-BR": "Abrir captura completa de resolução com fotos",
+      "fr": "Ouvrir la capture complète de résolution avec photos"
+    },
+    "Resolve issues with photo proof: Keep closeout evidence together": {
+      "es": "Resuelve pendientes con fotos: reúne evidencia de cierre",
+      "pt-BR": "Resolva pendências com fotos: reúna evidências de encerramento",
+      "fr": "Levez les réserves avec des photos : regroupez les justificatifs de fin de chantier"
+    },
+    "Calculate total PoE device power, headroom, and whether your switch's available PoE budget is enough. Free low-voltage planning calculator.": {
+      "es": "Calcula potencia total PoE, reserva y suficiencia del presupuesto del switch. Calculadora gratuita de baja tensión.",
+      "pt-BR": "Calcule potência PoE total, reserva e se o orçamento do switch é suficiente. Calculadora grátis de baixa tensão.",
+      "fr": "Calculez la puissance PoE totale, la réserve et si le budget du commutateur suffit. Calculatrice gratuite de courants faibles."
+    },
+    "Estimate CCTV storage requirements from camera count, average recording bitrate, daily recording time, retention days, and storage overhead.": {
+      "es": "Estima almacenamiento CCTV según cantidad de cámaras, tasa de bits promedio, horas de grabación, días de retención y margen.",
+      "pt-BR": "Estime armazenamento CFTV conforme quantidade de câmeras, taxa de bits média, horas de gravação, dias de retenção e margem.",
+      "fr": "Estimez le stockage CCTV selon le nombre de caméras, le débit moyen, les heures d’enregistrement, la durée de conservation et la marge."
+    },
+    "CableMint Tools logo": {
+      "es": "Logotipo de CableMint Tools",
+      "pt-BR": "Logotipo do CableMint Tools",
+      "fr": "Logo CableMint Tools"
+    },
+    "Calculator selection": {
+      "es": "Selección de calculadora",
+      "pt-BR": "Seleção de calculadora",
+      "fr": "Sélection de calculatrice"
+    },
+    "Free calculators": {
+      "es": "Calculadoras gratuitas",
+      "pt-BR": "Calculadoras grátis",
+      "fr": "Calculatrices gratuites"
+    },
+    "Example: 123 Main St - MDF": {
+      "es": "Ejemplo: Edificio A - MDF",
+      "pt-BR": "Exemplo: Bloco A - MDF",
+      "fr": "Exemple : Bâtiment A - MDF"
+    },
+    "Calculated": {
+      "es": "Calculado",
+      "pt-BR": "Calculado",
+      "fr": "Calculé"
+    },
+    "Optional / calculated": {
+      "es": "Opcional / calculado",
+      "pt-BR": "Opcional / calculado",
+      "fr": "Facultatif / calculé"
+    },
+    "Related CableMint tools": {
+      "es": "Herramientas CableMint relacionadas",
+      "pt-BR": "Ferramentas CableMint relacionadas",
+      "fr": "Outils CableMint associés"
+    },
+    "PASS": {
+      "es": "APROBADO",
+      "pt-BR": "APROVADO",
+      "fr": "CONFORME"
+    },
+    "CAUTION": {
+      "es": "PRECAUCIÓN",
+      "pt-BR": "ATENÇÃO",
+      "fr": "ATTENTION"
+    },
+    "FAIL": {
+      "es": "NO APROBADO",
+      "pt-BR": "REPROVADO",
+      "fr": "NON CONFORME"
+    },
+    "TB/day": {
+      "es": "TB/día",
+      "pt-BR": "TB/dia",
+      "fr": "TB/jour"
+    },
+    "days": {
+      "es": "días",
+      "pt-BR": "dias",
+      "fr": "jours"
+    },
+    "hours": {
+      "es": "horas",
+      "pt-BR": "horas",
+      "fr": "heures"
+    },
+    "PASS — headroom maintained": {
+      "es": "APROBADO — reserva mantenida",
+      "pt-BR": "APROVADO — reserva mantida",
+      "fr": "CONFORME — réserve maintenue"
+    },
+    "CAUTION — limited headroom": {
+      "es": "PRECAUCIÓN — reserva limitada",
+      "pt-BR": "ATENÇÃO — reserva limitada",
+      "fr": "ATTENTION — réserve limitée"
+    },
+    "FAIL — budget exceeded": {
+      "es": "NO APROBADO — presupuesto excedido",
+      "pt-BR": "REPROVADO — orçamento excedido",
+      "fr": "NON CONFORME — budget dépassé"
+    },
+    "GOOD — comfortable headroom": {
+      "es": "BIEN — reserva suficiente",
+      "pt-BR": "BOM — reserva suficiente",
+      "fr": "BON — réserve suffisante"
+    },
+    "CAUTION — moderate utilization": {
+      "es": "PRECAUCIÓN — utilización moderada",
+      "pt-BR": "ATENÇÃO — utilização moderada",
+      "fr": "ATTENTION — utilisation modérée"
+    },
+    "HIGH — consider faster uplink or redesign": {
+      "es": "ALTO — considera un enlace más rápido o rediseño",
+      "pt-BR": "ALTO — considere uplink mais rápido ou reprojeto",
+      "fr": "ÉLEVÉ — envisagez une liaison plus rapide ou une nouvelle conception"
+    },
+    "PASS — within selected standard": {
+      "es": "APROBADO — dentro del estándar elegido",
+      "pt-BR": "APROVADO — dentro do padrão selecionado",
+      "fr": "CONFORME — dans la norme choisie"
+    },
+    "FAIL — exceeds selected standard": {
+      "es": "NO APROBADO — supera el estándar elegido",
+      "pt-BR": "REPROVADO — excede o padrão selecionado",
+      "fr": "NON CONFORME — dépasse la norme choisie"
+    },
+    "Enter volts and amps greater than or equal to 0.": {
+      "es": "Introduce voltios y amperios mayores o iguales a 0.",
+      "pt-BR": "Informe volts e amperes maiores ou iguais a 0.",
+      "fr": "Saisissez des volts et ampères supérieurs ou égaux à 0."
+    },
+    "Enter watts and a voltage greater than 0.": {
+      "es": "Introduce vatios y una tensión mayor que 0.",
+      "pt-BR": "Informe watts e uma tensão maior que 0.",
+      "fr": "Saisissez des watts et une tension supérieure à 0."
+    },
+    "Enter watts and amps greater than 0.": {
+      "es": "Introduce vatios y amperios mayores que 0.",
+      "pt-BR": "Informe watts e amperes maiores que 0.",
+      "fr": "Saisissez des watts et ampères supérieurs à 0."
+    },
+    "Enter volts and amps greater than 0.": {
+      "es": "Introduce voltios y amperios mayores que 0.",
+      "pt-BR": "Informe volts e amperes maiores que 0.",
+      "fr": "Saisissez des volts et ampères supérieurs à 0."
+    },
+    "Enter amps + resistance, or watts + amps.": {
+      "es": "Introduce amperios + resistencia, o vatios + amperios.",
+      "pt-BR": "Informe amperes + resistência ou watts + amperes.",
+      "fr": "Saisissez ampères + résistance, ou watts + ampères."
+    },
+    "Enter volts + resistance, or watts + volts.": {
+      "es": "Introduce voltios + resistencia, o vatios + voltios.",
+      "pt-BR": "Informe volts + resistência ou watts + volts.",
+      "fr": "Saisissez volts + résistance, ou watts + volts."
+    },
+    "Enter any valid pair of volts, amps, or resistance.": {
+      "es": "Introduce dos valores válidos de voltios, amperios o resistencia.",
+      "pt-BR": "Informe dois valores válidos entre volts, amperes ou resistência.",
+      "fr": "Saisissez deux valeurs valides parmi volts, ampères et résistance."
+    },
+    "Enter battery voltage, amp-hours, and load greater than 0.": {
+      "es": "Introduce tensión de batería, amperios-hora y carga mayores que 0.",
+      "pt-BR": "Informe tensão, ampères-hora e carga maiores que 0.",
+      "fr": "Saisissez tension, ampères-heures et charge supérieurs à 0."
+    },
+    "Enter camera count and bitrate greater than 0.": {
+      "es": "Introduce cantidad de cámaras y tasa de bits mayores que 0.",
+      "pt-BR": "Informe quantidade de câmeras e taxa de bits maiores que 0.",
+      "fr": "Saisissez un nombre de caméras et un débit supérieurs à 0."
+    },
+    "Enter a valid device draw and device count.": {
+      "es": "Introduce consumo y cantidad de equipos válidos.",
+      "pt-BR": "Informe consumo e quantidade de equipamentos válidos.",
+      "fr": "Saisissez une consommation et un nombre d’équipements valides."
+    },
+    "Calculate first.": {
+      "es": "Calcula primero.",
+      "pt-BR": "Calcule primeiro.",
+      "fr": "Calculez d’abord."
+    },
+    "Could not check cloud project. Try again.": {
+      "es": "No se pudo comprobar el proyecto en la nube. Inténtalo de nuevo.",
+      "pt-BR": "Não foi possível verificar o projeto na nuvem. Tente novamente.",
+      "fr": "Impossible de vérifier le projet cloud. Réessayez."
+    },
+    "Could not create cloud project. Try again.": {
+      "es": "No se pudo crear el proyecto en la nube. Inténtalo de nuevo.",
+      "pt-BR": "Não foi possível criar o projeto na nuvem. Tente novamente.",
+      "fr": "Impossible de créer le projet cloud. Réessayez."
+    },
+    "Could not save to cloud. Try again.": {
+      "es": "No se pudo guardar en la nube. Inténtalo de nuevo.",
+      "pt-BR": "Não foi possível salvar na nuvem. Tente novamente.",
+      "fr": "Impossible d’enregistrer dans le cloud. Réessayez."
+    },
+    "Use or pin a calculator and it will appear here.": {
+      "es": "Usa o fija una calculadora y aparecerá aquí.",
+      "pt-BR": "Use ou fixe uma calculadora e ela aparecerá aqui.",
+      "fr": "Utilisez ou épinglez une calculatrice pour l’afficher ici."
+    },
+    "Have cameras to document?": {
+      "es": "¿Tienes cámaras que documentar?",
+      "pt-BR": "Tem câmeras para documentar?",
+      "fr": "Des caméras à documenter ?"
+    },
+    "Use the CCTV Site Survey Kit to record camera locations, mounting plans, network details, and site notes.": {
+      "es": "Usa CCTV Site Survey Kit para registrar ubicaciones, planes de montaje, detalles de red y notas del sitio.",
+      "pt-BR": "Use CCTV Site Survey Kit para registrar locais das câmeras, planos de montagem, detalhes de rede e notas do local.",
+      "fr": "Utilisez CCTV Site Survey Kit pour consigner les emplacements, plans de montage, détails réseau et notes du site."
+    },
+    "View CCTV Survey Kit": {
+      "es": "Ver CCTV Survey Kit",
+      "pt-BR": "Ver CCTV Survey Kit",
+      "fr": "Voir CCTV Survey Kit"
+    },
+    "Track every camera and cable": {
+      "es": "Registra cada cámara y cable",
+      "pt-BR": "Registre cada câmera e cabo",
+      "fr": "Suivez chaque caméra et câble"
+    },
+    "Keep a device list, location details, and cable records alongside your bandwidth plan.": {
+      "es": "Mantén una lista de equipos, ubicaciones y registros de cables junto a tu plan de ancho de banda.",
+      "pt-BR": "Mantenha uma lista de equipamentos, locais e registros de cabos junto ao plano de largura de banda.",
+      "fr": "Conservez l’inventaire, les emplacements et les relevés de câbles avec votre plan de bande passante."
+    },
+    "Document the devices behind this PoE budget": {
+      "es": "Documenta los equipos de este presupuesto PoE",
+      "pt-BR": "Documente os equipamentos deste orçamento PoE",
+      "fr": "Documentez les équipements de ce budget PoE"
+    },
+    "Track powered devices, switch locations, cable runs, and installation status in one workbook.": {
+      "es": "Registra equipos alimentados, ubicaciones de switches, tendidos y estado de instalación en una hoja de cálculo.",
+      "pt-BR": "Registre equipamentos alimentados, locais dos switches, trechos de cabos e status de instalação em uma planilha.",
+      "fr": "Suivez les équipements alimentés, emplacements des commutateurs, liaisons de câbles et états d’installation dans un classeur."
+    },
+    "Document your PoE devices": {
+      "es": "Documenta tus equipos PoE",
+      "pt-BR": "Documente seus equipamentos PoE",
+      "fr": "Documentez vos équipements PoE"
+    },
+    "Record camera and access point details as part of your site handoff.": {
+      "es": "Registra detalles de cámaras y puntos de acceso para la entrega del sitio.",
+      "pt-BR": "Registre detalhes de câmeras e pontos de acesso para a entrega do local.",
+      "fr": "Consignez les détails des caméras et points d’accès pour la réception du site."
+    },
+    "Document your fiber links": {
+      "es": "Documenta tus enlaces de fibra",
+      "pt-BR": "Documente seus enlaces de fibra",
+      "fr": "Documentez vos liaisons fibre"
+    },
+    "Log fiber runs, strand assignments, connector endpoints and related details.": {
+      "es": "Registra tendidos de fibra, asignación de hilos, extremos de conectores y detalles relacionados.",
+      "pt-BR": "Registre trechos de fibra, atribuição de fibras, extremidades de conectores e detalhes relacionados.",
+      "fr": "Consignez les liaisons fibre, affectations de brins, extrémités des connecteurs et détails associés."
+    },
+    "View Fiber Documentation Kit": {
+      "es": "Ver Fiber Documentation Kit",
+      "pt-BR": "Ver Fiber Documentation Kit",
+      "fr": "Voir Fiber Documentation Kit"
+    },
+    "Keep your installation records organized": {
+      "es": "Mantén organizados tus registros de instalación",
+      "pt-BR": "Mantenha seus registros de instalação organizados",
+      "fr": "Organisez vos relevés d’installation"
+    },
+    "Capture cable runs, device labels, and associated project documentation.": {
+      "es": "Registra tendidos de cable, etiquetas de equipos y documentación asociada.",
+      "pt-BR": "Registre trechos de cabos, etiquetas de equipamentos e documentação associada.",
+      "fr": "Relevez les liaisons de câbles, étiquettes d’équipements et documents associés."
+    },
+    "Turn estimates into a repeatable process": {
+      "es": "Convierte los presupuestos en un proceso repetible",
+      "pt-BR": "Transforme estimativas em um processo repetível",
+      "fr": "Transformez vos devis en processus réutilisable"
+    },
+    "Estimate job costs, markup, and gross profit with a contractor-focused Excel workbook.": {
+      "es": "Estima costos, recargo y beneficio bruto con una plantilla Excel para contratistas.",
+      "pt-BR": "Estime custos, acréscimo e lucro bruto com uma planilha Excel para instaladores.",
+      "fr": "Estimez les coûts, la majoration et le bénéfice brut avec un classeur Excel pour installateurs."
+    },
+    "View Estimate + Profit Calculator": {
+      "es": "Ver Estimate + Profit Calculator",
+      "pt-BR": "Ver Estimate + Profit Calculator",
+      "fr": "Voir Estimate + Profit Calculator"
+    },
+    "Keep your field documentation together": {
+      "es": "Mantén junta tu documentación de campo",
+      "pt-BR": "Mantenha sua documentação de campo reunida",
+      "fr": "Regroupez votre documentation de terrain"
+    },
+    "Record your security devices and other low-voltage installation details.": {
+      "es": "Registra equipos de seguridad y otros detalles de instalación de baja tensión.",
+      "pt-BR": "Registre equipamentos de segurança e outros detalhes de instalação de baixa tensão.",
+      "fr": "Consignez vos équipements de sécurité et autres détails d’installation de courants faibles."
+    },
+    "Main Site": {
+      "es": "Sitio principal",
+      "pt-BR": "Site principal",
+      "fr": "Site principal"
+    },
+    "CableMint Field Tools": {
+      "es": "CableMint Field Tools",
+      "pt-BR": "CableMint Field Tools",
+      "fr": "CableMint Field Tools"
+    },
+    "Free field tools": {
+      "es": "Herramientas de campo gratuitas",
+      "pt-BR": "Ferramentas de campo grátis",
+      "fr": "Outils de terrain gratuits"
+    },
+    "Calculations are planning aids, not engineering approval.": {
+      "es": "Los cálculos son ayudas de planificación, no aprobación de ingeniería.",
+      "pt-BR": "Os cálculos são auxílios de planejamento, não aprovação de engenharia.",
+      "fr": "Les calculs aident à planifier et ne constituent pas une validation technique."
+    },
+    "Free PoE Budget Calculator for Security Cameras & Switches | CableMint": {
+      "es": "Calculadora gratuita de potencia PoE para cámaras y switches | CableMint",
+      "pt-BR": "Calculadora grátis de potência PoE para câmeras e switches | CableMint",
+      "fr": "Calculatrice gratuite de budget PoE pour caméras et commutateurs | CableMint"
+    },
+    "Free CCTV Storage Calculator for IP Cameras | CableMint": {
+      "es": "Calculadora gratuita de almacenamiento CCTV para cámaras IP | CableMint",
+      "pt-BR": "Calculadora grátis de armazenamento CFTV para câmeras IP | CableMint",
+      "fr": "Calculatrice gratuite de stockage CCTV pour caméras IP | CableMint"
+    },
+    "Network & security": {
+      "es": "Redes y seguridad",
+      "pt-BR": "Redes e segurança",
+      "fr": "Réseaux et sécurité"
+    },
+    "Electrical & power": {
+      "es": "Electricidad y alimentación",
+      "pt-BR": "Eletricidade e alimentação",
+      "fr": "Électricité et alimentation"
+    },
+    "Fiber & estimating": {
+      "es": "Fibra y presupuestos",
+      "pt-BR": "Fibra e orçamentos",
+      "fr": "Fibre et devis"
+    }
+  },
+  "device-capture/index.html": {
+    "CCTV Device Documentation App | CableMint Device Capture": {
+      "es": "Aplicación de documentación CCTV | CableMint Device Capture",
+      "pt-BR": "Aplicativo de documentação de CFTV | CableMint Device Capture",
+      "fr": "Application de documentation CCTV | CableMint Device Capture"
+    },
+    "Digital Downloads": {
+      "es": "Descargas digitales",
+      "pt-BR": "Downloads digitais",
+      "fr": "Téléchargements numériques"
+    },
+    "See plans": {
+      "es": "Ver planes",
+      "pt-BR": "Ver planos",
+      "fr": "Voir les offres"
+    },
+    "Android app for low-voltage installers": {
+      "es": "Aplicación Android para instaladores de baja tensión",
+      "pt-BR": "App Android para instaladores de baixa tensão",
+      "fr": "Application Android pour les installateurs de courants faibles"
+    },
+    "Scan device labels.": {
+      "es": "Escanea las etiquetas.",
+      "pt-BR": "Escaneie as etiquetas.",
+      "fr": "Scannez les étiquettes."
+    },
+    "Know what went where.": {
+      "es": "Sabe qué equipo quedó en cada lugar.",
+      "pt-BR": "Saiba onde cada equipamento foi instalado.",
+      "fr": "Sachez où chaque équipement est installé."
+    },
+    "Document CCTV cameras, access control readers and network equipment while you install. Scan a label, verify its MAC address or serial number, save the device under its project and room, and sync records to the web workspace.": {
+      "es": "Documenta cámaras CCTV, lectores de control de acceso y equipos de red mientras instalas. Escanea una etiqueta, verifica la dirección MAC o el número de serie, guarda el equipo en su proyecto y sala, y sincroniza los registros con el espacio de trabajo web.",
+      "pt-BR": "Documente câmeras de CFTV, leitores de controle de acesso e equipamentos de rede durante a instalação. Escaneie uma etiqueta, verifique o endereço MAC ou o número de série, salve o equipamento no projeto e na sala correspondentes e sincronize os registros com o espaço de trabalho web.",
+      "fr": "Documentez les caméras CCTV, les lecteurs de contrôle d’accès et les équipements réseau pendant l’installation. Scannez une étiquette, vérifiez l’adresse MAC ou le numéro de série, enregistrez l’équipement dans son projet et son local, puis synchronisez les relevés avec l’espace de travail web."
+    },
+    "Networking & low voltage": {
+      "es": "Redes y baja tensión",
+      "pt-BR": "Redes e baixa tensão",
+      "fr": "Réseaux et courants faibles"
+    },
+    "Device Capture requires Personal Pro or an assigned Company field seat": {
+      "es": "Device Capture requiere Personal Pro o una plaza de campo asignada de Company",
+      "pt-BR": "Device Capture requer Personal Pro ou uma vaga de técnico atribuída no Company",
+      "fr": "Device Capture nécessite Personal Pro ou un accès technicien Company attribué"
+    },
+    "Choose Personal Pro for individual work, or": {
+      "es": "Elige Personal Pro para trabajo individual, o",
+      "pt-BR": "Escolha Personal Pro para trabalho individual ou",
+      "fr": "Choisissez Personal Pro pour le travail individuel, ou"
+    },
+    "for a team. Install the Android app from Google Play, then sign in. A free account does not unlock scanning or sync in the Android app.": {
+      "es": "para un equipo. Instala la aplicación Android desde Google Play e inicia sesión. Una cuenta gratuita no permite escanear ni sincronizar en la aplicación Android.",
+      "pt-BR": "para uma equipe. Instale o app Android pelo Google Play e entre na conta. Uma conta gratuita não libera o escaneamento nem a sincronização no app Android.",
+      "fr": "pour une équipe. Installez l’application Android depuis Google Play, puis connectez-vous. Un compte gratuit ne permet ni le scan ni la synchronisation dans l’application Android."
+    },
+    "See the three steps": {
+      "es": "Ver los tres pasos",
+      "pt-BR": "Veja as três etapas",
+      "fr": "Voir les trois étapes"
+    },
+    "From $4.99/month or $39/year": {
+      "es": "Desde US$4.99 al mes o US$39 al año",
+      "pt-BR": "A partir de US$ 4,99/mês ou US$ 39/ano",
+      "fr": "À partir de 4,99 USD/mois ou 39 USD/an"
+    },
+    "Software subscription. No physical equipment included.": {
+      "es": "Suscripción de software. No incluye equipos físicos.",
+      "pt-BR": "Assinatura de software. Não inclui equipamentos físicos.",
+      "fr": "Abonnement logiciel. Aucun équipement physique inclus."
+    },
+    "Watch 27-second demo": {
+      "es": "Ver demo de 27 segundos",
+      "pt-BR": "Ver demonstração de 27 segundos",
+      "fr": "Voir la démo de 27 secondes"
+    },
+    "Already subscribed? Download the Android app below. Device and country availability may vary.": {
+      "es": "¿Ya tienes una suscripción? Descarga la aplicación Android. La disponibilidad puede variar según el dispositivo y el país.",
+      "pt-BR": "Já tem uma assinatura? Baixe o app Android abaixo. A disponibilidade pode variar por dispositivo e país.",
+      "fr": "Déjà abonné ? Téléchargez l’application Android ci-dessous. La disponibilité peut varier selon l’appareil et le pays."
+    },
+    "27-second app demo": {
+      "es": "Demo de la aplicación de 27 segundos",
+      "pt-BR": "Demonstração do app de 27 segundos",
+      "fr": "Démo de l’application de 27 secondes"
+    },
+    "Synthetic test data": {
+      "es": "Datos de prueba ficticios",
+      "pt-BR": "Dados de teste fictícios",
+      "fr": "Données de test fictives"
+    },
+    "Your browser does not support embedded videos.": {
+      "es": "Tu navegador no admite videos integrados.",
+      "pt-BR": "Seu navegador não suporta vídeos incorporados.",
+      "fr": "Votre navigateur ne prend pas en charge les vidéos intégrées."
+    },
+    "Watch the demonstration": {
+      "es": "Ver la demostración",
+      "pt-BR": "Assista à demonstração",
+      "fr": "Voir la démonstration"
+    },
+    "Recorded on a Galaxy S24 Ultra using the isolated Personal workflow. No customer records shown.": {
+      "es": "Grabado en un Galaxy S24 Ultra con un flujo Personal aislado. No se muestran registros de clientes.",
+      "pt-BR": "Gravado em um Galaxy S24 Ultra com o fluxo Personal isolado. Nenhum registro de cliente é exibido.",
+      "fr": "Enregistré sur un Galaxy S24 Ultra avec le flux Personal isolé. Aucune donnée client n’est affichée."
+    },
+    "Label and barcode capture": {
+      "es": "Captura de etiquetas y códigos de barras",
+      "pt-BR": "Captura de etiquetas e códigos de barras",
+      "fr": "Scan des étiquettes et codes-barres"
+    },
+    "MAC and serial review": {
+      "es": "Revisión de MAC y número de serie",
+      "pt-BR": "Revisão de MAC e número de série",
+      "fr": "Vérification des adresses MAC et numéros de série"
+    },
+    "Project-based records": {
+      "es": "Registros por proyecto",
+      "pt-BR": "Registros por projeto",
+      "fr": "Relevés par projet"
+    },
+    "Offline queue and sync": {
+      "es": "Cola sin conexión y sincronización",
+      "pt-BR": "Fila offline e sincronização",
+      "fr": "File d’attente hors ligne et synchronisation"
+    },
+    "SEE THE APP": {
+      "es": "CONOCE LA APLICACIÓN",
+      "pt-BR": "CONHEÇA O APLICATIVO",
+      "fr": "DÉCOUVREZ L’APPLICATION"
+    },
+    "Built for real field work.": {
+      "es": "Diseñada para el trabajo de campo real.",
+      "pt-BR": "Feito para o trabalho de campo real.",
+      "fr": "Conçue pour le terrain."
+    },
+    "Explore actual CableMint Device Capture screens. Swipe through to see projects, label scanning, verification, and Gap documentation.": {
+      "es": "Explora las pantallas reales de CableMint Device Capture. Desliza para ver proyectos, escaneo de etiquetas, verificación y documentación de pendientes (Gap).",
+      "pt-BR": "Explore as telas reais do CableMint Device Capture. Deslize para ver projetos, escaneamento de etiquetas, verificação e documentação de pendências (Gap).",
+      "fr": "Découvrez les écrans réels de CableMint Device Capture. Faites défiler pour voir les projets, le scan des étiquettes, la vérification et la documentation des réserves (Gap)."
+    },
+    "See project activity and synced jobs": {
+      "es": "Consulta la actividad de los proyectos y los trabajos sincronizados",
+      "pt-BR": "Veja a atividade dos projetos e os trabalhos sincronizados",
+      "fr": "Consultez l’activité des projets et les interventions synchronisées"
+    },
+    "Choose the device type before scanning": {
+      "es": "Elige el tipo de equipo antes de escanear",
+      "pt-BR": "Escolha o tipo de equipamento antes de escanear",
+      "fr": "Choisissez le type d’équipement avant le scan"
+    },
+    "Camera, gallery and manual capture options": {
+      "es": "Opciones de cámara, galería y registro manual",
+      "pt-BR": "Opções de câmera, galeria e registro manual",
+      "fr": "Options de caméra, galerie et saisie manuelle"
+    },
+    "Review the identifiers and correct them": {
+      "es": "Revisa y corrige los identificadores",
+      "pt-BR": "Revise e corrija os identificadores",
+      "fr": "Vérifiez et corrigez les identifiants"
+    },
+    "Document missing devices and work": {
+      "es": "Documenta equipos y trabajos pendientes",
+      "pt-BR": "Documente equipamentos e trabalhos pendentes",
+      "fr": "Documentez les équipements manquants et travaux en attente"
+    },
+    "Keep closeout evidence together": {
+      "es": "Reúne las evidencias de cierre",
+      "pt-BR": "Reúna as evidências de encerramento",
+      "fr": "Regroupez les justificatifs de fin de chantier"
+    },
+    "Promotional screenshots demonstrate app features using example device records. The video above is a separate recorded workflow with synthetic data.": {
+      "es": "Las capturas promocionales muestran funciones con registros de ejemplo. El video anterior es un flujo grabado por separado con datos ficticios.",
+      "pt-BR": "As capturas promocionais mostram recursos do app com registros de exemplo. O vídeo acima é um fluxo gravado separadamente com dados fictícios.",
+      "fr": "Les captures promotionnelles illustrent les fonctionnalités avec des relevés d’exemple. La vidéo ci-dessus présente un parcours distinct enregistré avec des données fictives."
+    },
+    "BUILT AROUND ACTUAL FIELD WORK": {
+      "es": "DISEÑADA PARA EL TRABAJO DE CAMPO",
+      "pt-BR": "PROJETADO PARA O TRABALHO DE CAMPO",
+      "fr": "CONÇUE POUR LES INTERVENTIONS SUR LE TERRAIN"
+    },
+    "Know which device went where.": {
+      "es": "Sabe dónde quedó instalado cada equipo.",
+      "pt-BR": "Saiba onde cada equipamento foi instalado.",
+      "fr": "Sachez où chaque équipement a été installé."
+    },
+    "From the first scan to project closeout, keep the important details together and easier to find.": {
+      "es": "Desde el primer escaneo hasta el cierre del proyecto, mantén los datos importantes juntos y fáciles de encontrar.",
+      "pt-BR": "Do primeiro escaneamento ao encerramento do projeto, mantenha os dados importantes juntos e fáceis de encontrar.",
+      "fr": "Du premier scan à la réception du chantier, regroupez les informations importantes pour les retrouver facilement."
+    },
+    "Scan and verify labels": {
+      "es": "Escanea y verifica etiquetas",
+      "pt-BR": "Escaneie e verifique etiquetas",
+      "fr": "Scannez et vérifiez les étiquettes"
+    },
+    "Capture supported equipment labels and barcodes, then review MAC addresses and serial numbers before saving.": {
+      "es": "Captura etiquetas y códigos de barras compatibles, y revisa las direcciones MAC y números de serie antes de guardar.",
+      "pt-BR": "Capture etiquetas e códigos de barras compatíveis e revise os endereços MAC e números de série antes de salvar.",
+      "fr": "Scannez les étiquettes et codes-barres compatibles, puis vérifiez les adresses MAC et numéros de série avant l’enregistrement."
+    },
+    "Organize devices by location": {
+      "es": "Organiza equipos por ubicación",
+      "pt-BR": "Organize equipamentos por local",
+      "fr": "Organisez les équipements par emplacement"
+    },
+    "Keep project, building, floor, room and device type details with each record.": {
+      "es": "Guarda el proyecto, edificio, piso, sala y tipo de equipo con cada registro.",
+      "pt-BR": "Guarde projeto, prédio, andar, sala e tipo de equipamento em cada registro.",
+      "fr": "Conservez le projet, le bâtiment, l’étage, le local et le type d’équipement avec chaque relevé."
+    },
+    "Keep working offline": {
+      "es": "Sigue trabajando sin conexión",
+      "pt-BR": "Continue trabalhando offline",
+      "fr": "Continuez à travailler hors ligne"
+    },
+    "Queue captures without a connection and sync when you reconnect.": {
+      "es": "Pon los registros en cola sin conexión y sincronízalos al reconectarte.",
+      "pt-BR": "Coloque os registros em fila offline e sincronize ao se reconectar.",
+      "fr": "Mettez les relevés en file d’attente hors ligne et synchronisez-les au retour de la connexion."
+    },
+    "Sync to the web workspace": {
+      "es": "Sincroniza con el espacio de trabajo web",
+      "pt-BR": "Sincronize com o espaço de trabalho web",
+      "fr": "Synchronisez avec l’espace de travail web"
+    },
+    "Review your saved project records from CableMint's web workspace and get duplicate warnings.": {
+      "es": "Revisa tus registros guardados en el espacio web de CableMint y recibe avisos de duplicados.",
+      "pt-BR": "Revise os registros salvos no espaço web do CableMint e receba avisos de duplicidade.",
+      "fr": "Consultez vos relevés enregistrés dans l’espace web CableMint et recevez des alertes de doublons."
+    },
+    "FROM INSTALL TO HANDOFF": {
+      "es": "DE LA INSTALACIÓN A LA ENTREGA",
+      "pt-BR": "DA INSTALAÇÃO À ENTREGA",
+      "fr": "DE L’INSTALLATION À LA RÉCEPTION"
+    },
+    "A simpler way to document a job.": {
+      "es": "Una forma más sencilla de documentar un trabajo.",
+      "pt-BR": "Uma forma mais simples de documentar um trabalho.",
+      "fr": "Une façon plus simple de documenter un chantier."
+    },
+    "No need to hunt through photos and spreadsheets to find which device was installed in which room.": {
+      "es": "No hace falta buscar entre fotos y hojas de cálculo para saber qué equipo se instaló en cada sala.",
+      "pt-BR": "Não é preciso procurar em fotos e planilhas para saber qual equipamento foi instalado em cada sala.",
+      "fr": "Plus besoin de fouiller dans les photos et tableurs pour savoir quel équipement est installé dans chaque local."
+    },
+    "Example: documenting a CCTV installation": {
+      "es": "Ejemplo: documentar una instalación de CCTV",
+      "pt-BR": "Exemplo: documentando uma instalação de CFTV",
+      "fr": "Exemple : documenter une installation CCTV"
+    },
+    "As each camera goes up, keep the important identification and location details together:": {
+      "es": "Al instalar cada cámara, reúne los datos importantes de identificación y ubicación:",
+      "pt-BR": "Ao instalar cada câmera, reúna os dados importantes de identificação e localização:",
+      "fr": "À chaque installation de caméra, regroupez les informations d’identification et d’emplacement :"
+    },
+    "Capture:": {
+      "es": "Captura:",
+      "pt-BR": "Capture:",
+      "fr": "Relevé :"
+    },
+    "Scan the camera label; review and correct the MAC address or serial number before saving.": {
+      "es": "Escanea la etiqueta de la cámara; revisa y corrige la dirección MAC o el número de serie antes de guardar.",
+      "pt-BR": "Escaneie a etiqueta da câmera; revise e corrija o endereço MAC ou número de série antes de salvar.",
+      "fr": "Scannez l’étiquette de la caméra ; vérifiez et corrigez l’adresse MAC ou le numéro de série avant l’enregistrement."
+    },
+    "Organize:": {
+      "es": "Organiza:",
+      "pt-BR": "Organize:",
+      "fr": "Organisation :"
+    },
+    "Assign the project, building, floor, room and device type.": {
+      "es": "Asigna el proyecto, edificio, piso, sala y tipo de equipo.",
+      "pt-BR": "Atribua o projeto, prédio, andar, sala e tipo de equipamento.",
+      "fr": "Attribuez le projet, le bâtiment, l’étage, le local et le type d’équipement."
+    },
+    "Sync:": {
+      "es": "Sincroniza:",
+      "pt-BR": "Sincronize:",
+      "fr": "Synchronisation :"
+    },
+    "Save in the field, queue records when offline, and review them in the CableMint web workspace once connected.": {
+      "es": "Guarda en campo, pon los registros en cola sin conexión y revísalos en el espacio de trabajo web de CableMint al reconectarte.",
+      "pt-BR": "Salve em campo, coloque os registros em fila offline e revise-os no espaço de trabalho web do CableMint quando estiver conectado.",
+      "fr": "Enregistrez sur le terrain, mettez les relevés en file d’attente hors ligne et consultez-les dans l’espace web CableMint une fois connecté."
+    },
+    "FOR INSTALLATION TEAMS": {
+      "es": "PARA EQUIPOS DE INSTALACIÓN",
+      "pt-BR": "PARA EQUIPES DE INSTALAÇÃO",
+      "fr": "POUR LES ÉQUIPES D’INSTALLATION"
+    },
+    "Give your crew one shared workspace.": {
+      "es": "Ofrece a tu equipo un espacio de trabajo compartido.",
+      "pt-BR": "Dê à sua equipe um espaço de trabalho compartilhado.",
+      "fr": "Offrez à votre équipe un espace de travail partagé."
+    },
+    "Assign projects, organize device records, punch lists and evidence photos, and review field work together. Company Plan includes three field seats for $54.99/month.": {
+      "es": "Asigna proyectos, organiza registros de equipos, listas de pendientes y fotos de evidencia, y revisa juntos el trabajo de campo. El plan Company incluye tres plazas de técnico por US$54.99 al mes.",
+      "pt-BR": "Atribua projetos, organize registros de equipamentos, listas de pendências e fotos de evidências e revise o trabalho de campo em equipe. O plano Company inclui três vagas de técnico por US$ 54,99/mês.",
+      "fr": "Attribuez les projets, organisez les relevés d’équipements, listes de réserves et photos justificatives, puis examinez ensemble le travail de terrain. L’offre Company inclut trois accès techniciens pour 54,99 USD/mois."
+    },
+    "Spend less time typing device details.": {
+      "es": "Dedica menos tiempo a escribir datos de equipos.",
+      "pt-BR": "Gaste menos tempo digitando dados de equipamentos.",
+      "fr": "Passez moins de temps à saisir les informations des équipements."
+    },
+    "Start with Personal Pro at $4.99/month or $39/year, or Company at $54.99/month for three field seats. Download Device Capture from Google Play and sign in to document your next low-voltage installation.": {
+      "es": "Empieza con Personal Pro por US$4.99 al mes o US$39 al año, o Company por US$54.99 al mes con tres plazas de técnico. Descarga Device Capture desde Google Play e inicia sesión para documentar tu próxima instalación de baja tensión.",
+      "pt-BR": "Comece com Personal Pro por US$ 4,99/mês ou US$ 39/ano, ou Company por US$ 54,99/mês com três vagas de técnico. Baixe Device Capture pelo Google Play e entre na conta para documentar sua próxima instalação de baixa tensão.",
+      "fr": "Commencez avec Personal Pro à 4,99 USD/mois ou 39 USD/an, ou Company à 54,99 USD/mois pour trois accès techniciens. Téléchargez Device Capture depuis Google Play et connectez-vous pour documenter votre prochaine installation de courants faibles."
+    },
+    "Android Device Capture requires Personal Pro or an assigned Company field seat. Free web calculators are separate.": {
+      "es": "Device Capture para Android requiere Personal Pro o una plaza de técnico asignada de Company. Las calculadoras web gratuitas son independientes.",
+      "pt-BR": "Device Capture para Android requer Personal Pro ou uma vaga de técnico atribuída no Company. As calculadoras web gratuitas são independentes.",
+      "fr": "Device Capture sur Android nécessite Personal Pro ou un accès technicien Company attribué. Les calculatrices web gratuites sont distinctes."
+    },
+    "QUESTIONS": {
+      "es": "PREGUNTAS",
+      "pt-BR": "PERGUNTAS",
+      "fr": "QUESTIONS"
+    },
+    "Good to know.": {
+      "es": "Conviene saberlo.",
+      "pt-BR": "Bom saber.",
+      "fr": "Bon à savoir."
+    },
+    "How do I start using Device Capture?": {
+      "es": "¿Cómo empiezo a usar Device Capture?",
+      "pt-BR": "Como começo a usar Device Capture?",
+      "fr": "Comment commencer à utiliser Device Capture ?"
+    },
+    "First, sign in or create a CableMint account and": {
+      "es": "Primero, inicia sesión o crea una cuenta CableMint y",
+      "pt-BR": "Primeiro, entre ou crie uma conta CableMint e",
+      "fr": "Connectez-vous d’abord ou créez un compte CableMint, puis"
+    },
+    "choose Personal Pro or Company": {
+      "es": "elige Personal Pro o Company",
+      "pt-BR": "escolha Personal Pro ou Company",
+      "fr": "choisissez Personal Pro ou Company"
+    },
+    ". Then install Device Capture from Google Play and sign in with the same account.": {
+      "es": ". Después instala Device Capture desde Google Play e inicia sesión con la misma cuenta.",
+      "pt-BR": ". Depois instale Device Capture pelo Google Play e entre com a mesma conta.",
+      "fr": ". Installez ensuite Device Capture depuis Google Play et connectez-vous avec le même compte."
+    },
+    "Where can I download the Android app?": {
+      "es": "¿Dónde descargo la aplicación Android?",
+      "pt-BR": "Onde baixo o app Android?",
+      "fr": "Où télécharger l’application Android ?"
+    },
+    "Get CableMint Device Capture from": {
+      "es": "Descarga CableMint Device Capture desde",
+      "pt-BR": "Baixe CableMint Device Capture pelo",
+      "fr": "Téléchargez CableMint Device Capture sur"
+    },
+    "Google Play": {
+      "es": "Google Play",
+      "pt-BR": "Google Play",
+      "fr": "Google Play"
+    },
+    ". You need active Personal Pro access or an assigned Company field seat to use it. If you cannot open the listing, check your Google Play country and device compatibility.": {
+      "es": ". Necesitas Personal Pro activo o una plaza de técnico Company asignada. Si no puedes abrir la ficha, comprueba el país de Google Play y la compatibilidad de tu equipo.",
+      "pt-BR": ". Você precisa de Personal Pro ativo ou de uma vaga de técnico Company atribuída. Se não conseguir abrir a página, confira o país do Google Play e a compatibilidade do dispositivo.",
+      "fr": ". Un abonnement Personal Pro actif ou un accès technicien Company attribué est requis. Si la fiche ne s’ouvre pas, vérifiez le pays Google Play et la compatibilité de l’appareil."
+    },
+    "Do I need a paid plan to use Device Capture?": {
+      "es": "¿Necesito un plan de pago para usar Device Capture?",
+      "pt-BR": "Preciso de um plano pago para usar Device Capture?",
+      "fr": "Faut-il une offre payante pour utiliser Device Capture ?"
+    },
+    "Yes. Personal Pro or an assigned Company field seat is required.": {
+      "es": "Sí. Se requiere Personal Pro o una plaza de técnico Company asignada.",
+      "pt-BR": "Sim. É necessário Personal Pro ou uma vaga de técnico Company atribuída.",
+      "fr": "Oui. Personal Pro ou un accès technicien Company attribué est requis."
+    },
+    "A free account alone is not enough. Company technicians do not need a separate Personal Pro subscription for assigned Company work. See": {
+      "es": "Una cuenta gratuita no es suficiente. Los técnicos Company no necesitan una suscripción Personal Pro independiente para los trabajos Company asignados. Consulta",
+      "pt-BR": "Uma conta gratuita não basta. Técnicos Company não precisam de uma assinatura Personal Pro separada para os trabalhos Company atribuídos. Consulte",
+      "fr": "Un compte gratuit ne suffit pas. Les techniciens Company n’ont pas besoin d’un abonnement Personal Pro distinct pour les missions Company attribuées. Consultez"
+    },
+    "plans and pricing": {
+      "es": "planes y precios",
+      "pt-BR": "planos e preços",
+      "fr": "les offres et tarifs"
+    },
+    "to get started.": {
+      "es": "para comenzar.",
+      "pt-BR": "para começar.",
+      "fr": "pour commencer."
+    },
+    "Does it work without service?": {
+      "es": "¿Funciona sin cobertura?",
+      "pt-BR": "Funciona sem sinal?",
+      "fr": "Fonctionne-t-elle sans réseau ?"
+    },
+    "Device Capture supports an offline queue for captured records. When a connection returns, queued changes can sync to the web workspace.": {
+      "es": "Device Capture permite poner los registros capturados en cola sin conexión. Al recuperar la conexión, los cambios pendientes se pueden sincronizar con el espacio de trabajo web.",
+      "pt-BR": "Device Capture permite colocar registros capturados em fila offline. Quando a conexão voltar, as alterações podem ser sincronizadas com o espaço de trabalho web.",
+      "fr": "Device Capture permet de mettre les relevés en file d’attente hors ligne. Au retour de la connexion, les changements peuvent être synchronisés avec l’espace de travail web."
+    },
+    "Are the web calculators still free?": {
+      "es": "¿Las calculadoras web siguen siendo gratuitas?",
+      "pt-BR": "As calculadoras web continuam gratuitas?",
+      "fr": "Les calculatrices web sont-elles toujours gratuites ?"
+    },
+    "Yes. CableMint's free web calculators are separate from the paid Android Device Capture app. Certain browser workspace features also require Personal Pro access.": {
+      "es": "Sí. Las calculadoras web gratuitas de CableMint son independientes de la aplicación Android Device Capture de pago. Algunas funciones del espacio web también requieren Personal Pro.",
+      "pt-BR": "Sim. As calculadoras web gratuitas do CableMint são independentes do app pago Device Capture para Android. Certos recursos do espaço de trabalho no navegador também exigem Personal Pro.",
+      "fr": "Oui. Les calculatrices web gratuites CableMint sont distinctes de l’application Android payante Device Capture. Certaines fonctions de l’espace web nécessitent aussi Personal Pro."
+    },
+    "Skip to content": {
+      "es": "Ir al contenido",
+      "pt-BR": "Ir para o conteúdo",
+      "fr": "Aller au contenu"
+    },
+    "CableMint Tools": {
+      "es": "CableMint Tools",
+      "pt-BR": "CableMint Tools",
+      "fr": "CableMint Tools"
+    },
+    "Home": {
+      "es": "Inicio",
+      "pt-BR": "Início",
+      "fr": "Accueil"
+    },
+    "Field Tools": {
+      "es": "Herramientas de campo",
+      "pt-BR": "Ferramentas de campo",
+      "fr": "Outils de terrain"
+    },
+    "Company Plan": {
+      "es": "Plan Company",
+      "pt-BR": "Plano Company",
+      "fr": "Offre Company"
+    },
+    "CCTV & security": {
+      "es": "CCTV y seguridad",
+      "pt-BR": "CFTV e segurança",
+      "fr": "Vidéosurveillance et sécurité"
+    },
+    "Access control": {
+      "es": "Control de acceso",
+      "pt-BR": "Controle de acesso",
+      "fr": "Contrôle d’accès"
+    },
+    ".": {
+      "es": ".",
+      "pt-BR": ".",
+      "fr": "."
+    },
+    "Compare plans": {
+      "es": "Comparar planes",
+      "pt-BR": "Comparar planos",
+      "fr": "Comparer les offres"
+    },
+    "Coming soon to the": {
+      "es": "Próximamente en",
+      "pt-BR": "Em breve na",
+      "fr": "Bientôt sur l’"
+    },
+    "App Store": {
+      "es": "App Store",
+      "pt-BR": "App Store",
+      "fr": "App Store"
+    },
+    "‹": {
+      "es": "‹",
+      "pt-BR": "‹",
+      "fr": "‹"
+    },
+    "›": {
+      "es": "›",
+      "pt-BR": "›",
+      "fr": "›"
+    },
+    "▥": {
+      "es": "▥",
+      "pt-BR": "▥",
+      "fr": "▥"
+    },
+    "▦": {
+      "es": "▦",
+      "pt-BR": "▦",
+      "fr": "▦"
+    },
+    "↻": {
+      "es": "↻",
+      "pt-BR": "↻",
+      "fr": "↻"
+    },
+    "⇄": {
+      "es": "⇄",
+      "pt-BR": "⇄",
+      "fr": "⇄"
+    },
+    "Explore Company Plan →": {
+      "es": "Conoce el plan Company →",
+      "pt-BR": "Conheça o plano Company →",
+      "fr": "Découvrir l’offre Company →"
+    },
+    "Digital tools for connected work.": {
+      "es": "Herramientas digitales para un trabajo conectado.",
+      "pt-BR": "Ferramentas digitais para um trabalho conectado.",
+      "fr": "Des outils numériques pour un travail connecté."
+    },
+    "Shop Downloads": {
+      "es": "Tienda de descargas",
+      "pt-BR": "Loja de arquivos",
+      "fr": "Boutique numérique"
+    },
+    "Pricing": {
+      "es": "Precios",
+      "pt-BR": "Preços",
+      "fr": "Tarifs"
+    },
+    "Support": {
+      "es": "Soporte",
+      "pt-BR": "Suporte",
+      "fr": "Assistance"
+    },
+    "Privacy": {
+      "es": "Privacidad",
+      "pt-BR": "Privacidade",
+      "fr": "Confidentialité"
+    },
+    "Terms": {
+      "es": "Términos",
+      "pt-BR": "Termos",
+      "fr": "Conditions"
+    }
+  },
+  "poe-budget-calculator/index.html": {
+    "Free PoE Budget Calculator for Security Cameras & Switches | CableMint": {
+      "es": "Calculadora gratuita de potencia PoE para cámaras y switches | CableMint",
+      "pt-BR": "Calculadora grátis de potência PoE para câmeras e switches | CableMint",
+      "fr": "Calculatrice gratuite de budget PoE pour caméras et commutateurs | CableMint"
+    },
+    "All Field Tools": {
+      "es": "Todas las herramientas de campo",
+      "pt-BR": "Todas as ferramentas de campo",
+      "fr": "Tous les outils de terrain"
+    },
+    "PoE Budget": {
+      "es": "Presupuesto PoE",
+      "pt-BR": "Orçamento PoE",
+      "fr": "Budget PoE"
+    },
+    "CCTV Storage": {
+      "es": "Almacenamiento CCTV",
+      "pt-BR": "Armazenamento CFTV",
+      "fr": "Stockage CCTV"
+    },
+    "/ Free field calculator": {
+      "es": "/ Calculadora de campo gratuita",
+      "pt-BR": "/ Calculadora de campo grátis",
+      "fr": "/ Calculatrice de terrain gratuite"
+    },
+    "Free PoE Budget Calculator": {
+      "es": "Calculadora gratuita de potencia PoE",
+      "pt-BR": "Calculadora grátis de potência PoE",
+      "fr": "Calculatrice gratuite de budget PoE"
+    },
+    "Check whether a PoE switch has enough power for your cameras, access points, and other network devices. Use each device's manufacturer-rated draw for planning.": {
+      "es": "Comprueba si un switch PoE tiene suficiente potencia para tus cámaras, puntos de acceso y otros equipos de red. Usa el consumo nominal indicado por el fabricante de cada equipo.",
+      "pt-BR": "Verifique se um switch PoE tem potência suficiente para câmeras, pontos de acesso e outros equipamentos de rede. Use o consumo nominal informado pelo fabricante de cada equipamento.",
+      "fr": "Vérifiez si un commutateur PoE fournit assez de puissance pour vos caméras, points d’accès et autres équipements réseau. Utilisez la consommation nominale indiquée par chaque fabricant."
+    },
+    "Calculate your PoE requirements": {
+      "es": "Calcula tus requisitos PoE",
+      "pt-BR": "Calcule os requisitos de PoE",
+      "fr": "Calculez vos besoins PoE"
+    },
+    "Check your switch's total power budget before installing cameras, access points, or other powered devices. No sign-in required.": {
+      "es": "Comprueba el presupuesto total de potencia del switch antes de instalar cámaras, puntos de acceso u otros equipos alimentados. No se requiere iniciar sesión.",
+      "pt-BR": "Confira o orçamento total de potência do switch antes de instalar câmeras, pontos de acesso ou outros equipamentos alimentados. Não é necessário entrar na conta.",
+      "fr": "Vérifiez le budget total de puissance du commutateur avant d’installer des caméras, points d’accès ou autres équipements alimentés. Connexion non requise."
+    },
+    "Number of PoE devices": {
+      "es": "Cantidad de equipos PoE",
+      "pt-BR": "Quantidade de equipamentos PoE",
+      "fr": "Nombre d’équipements PoE"
+    },
+    "Power per device (W)": {
+      "es": "Potencia por equipo (W)",
+      "pt-BR": "Potência por equipamento (W)",
+      "fr": "Puissance par équipement (W)"
+    },
+    "Switch PoE budget (W)": {
+      "es": "Presupuesto PoE del switch (W)",
+      "pt-BR": "Orçamento PoE do switch (W)",
+      "fr": "Budget PoE du commutateur (W)"
+    },
+    "Reserve a portion of the switch budget": {
+      "es": "Reserva una parte del presupuesto del switch",
+      "pt-BR": "Reserve uma parte do orçamento do switch",
+      "fr": "Réserver une partie du budget du commutateur"
+    },
+    "Check PoE budget": {
+      "es": "Comprobar presupuesto PoE",
+      "pt-BR": "Verificar orçamento PoE",
+      "fr": "Vérifier le budget PoE"
+    },
+    "PoE power budget check": {
+      "es": "Comprobación de potencia PoE",
+      "pt-BR": "Verificação de potência PoE",
+      "fr": "Vérification de puissance PoE"
+    },
+    "Total estimated device load": {
+      "es": "Carga total estimada de los equipos",
+      "pt-BR": "Carga total estimada dos equipamentos",
+      "fr": "Charge totale estimée des équipements"
+    },
+    "Power remaining on the switch": {
+      "es": "Potencia restante en el switch",
+      "pt-BR": "Potência restante no switch",
+      "fr": "Puissance restante du commutateur"
+    },
+    "Max load with selected headroom": {
+      "es": "Carga máxima con la reserva elegida",
+      "pt-BR": "Carga máxima com a reserva escolhida",
+      "fr": "Charge maximale avec la réserve choisie"
+    },
+    "Planning result": {
+      "es": "Resultado de planificación",
+      "pt-BR": "Resultado do planejamento",
+      "fr": "Résultat de planification"
+    },
+    "A total-budget check only. Verify the per-port wattage, IEEE PoE standard, switch specs, and peak device draw before installation.": {
+      "es": "Solo comprueba el presupuesto total. Verifica la potencia por puerto, el estándar IEEE PoE, las especificaciones del switch y el consumo máximo de los equipos antes de instalar.",
+      "pt-BR": "Verifica apenas o orçamento total. Confira a potência por porta, o padrão IEEE PoE, as especificações do switch e o consumo de pico dos equipamentos antes de instalar.",
+      "fr": "Vérifie uniquement le budget total. Contrôlez la puissance par port, la norme IEEE PoE, les caractéristiques du commutateur et la consommation maximale des équipements avant l’installation."
+    },
+    "Need site documentation?": {
+      "es": "¿Necesitas documentar el sitio?",
+      "pt-BR": "Precisa documentar o local?",
+      "fr": "Besoin de documenter le site ?"
+    },
+    "Open Field Tools for saved calculations and project workflows; CableMint Pro adds branded PDF reports.": {
+      "es": "Abre Field Tools para guardar cálculos y gestionar proyectos; CableMint Pro añade informes PDF con tu marca.",
+      "pt-BR": "Abra Field Tools para salvar cálculos e gerenciar projetos; CableMint Pro adiciona relatórios PDF com sua marca.",
+      "fr": "Ouvrez Field Tools pour enregistrer les calculs et gérer les projets ; CableMint Pro ajoute des rapports PDF à votre marque."
+    },
+    "Open PoE in Field Tools →": {
+      "es": "Abrir PoE en Field Tools →",
+      "pt-BR": "Abrir PoE no Field Tools →",
+      "fr": "Ouvrir PoE dans Field Tools →"
+    },
+    "Explore Pro reports": {
+      "es": "Explorar informes Pro",
+      "pt-BR": "Explore relatórios Pro",
+      "fr": "Découvrir les rapports Pro"
+    },
+    "Turn your PoE plan into a device schedule": {
+      "es": "Convierte tu plan PoE en una lista de equipos",
+      "pt-BR": "Transforme seu plano PoE em uma lista de equipamentos",
+      "fr": "Transformez votre plan PoE en inventaire d’équipements"
+    },
+    "Track camera and access-point locations, cable runs, MAC addresses, and installation status in the Cable + Device Tracker. Use it alongside your switch power estimate.": {
+      "es": "Registra ubicaciones de cámaras y puntos de acceso, tendidos de cable, direcciones MAC y estado de instalación en Cable + Device Tracker. Úsalo junto con la estimación de potencia del switch.",
+      "pt-BR": "Registre locais de câmeras e pontos de acesso, trechos de cabos, endereços MAC e status da instalação no Cable + Device Tracker. Use-o junto com a estimativa de potência do switch.",
+      "fr": "Suivez les emplacements des caméras et points d’accès, les liaisons de câbles, adresses MAC et états d’installation dans Cable + Device Tracker. Utilisez-le avec votre estimation de puissance du commutateur."
+    },
+    "View Cable + Device Tracker →": {
+      "es": "Ver Cable + Device Tracker →",
+      "pt-BR": "Ver Cable + Device Tracker →",
+      "fr": "Voir Cable + Device Tracker →"
+    },
+    "Free to calculate. Use each device's rated maximum draw—including IR, heaters, or accessory loads where applicable.": {
+      "es": "Cálculo gratuito. Usa el consumo máximo nominal de cada equipo, incluida la iluminación IR, calefactores o accesorios cuando corresponda.",
+      "pt-BR": "Cálculo grátis. Use o consumo máximo nominal de cada equipamento, incluindo iluminação IR, aquecedores ou acessórios quando aplicável.",
+      "fr": "Calcul gratuit. Utilisez la consommation nominale maximale de chaque équipement, y compris l’éclairage IR, les chauffages ou accessoires le cas échéant."
+    },
+    "How to size a PoE switch": {
+      "es": "Cómo dimensionar un switch PoE",
+      "pt-BR": "Como dimensionar um switch PoE",
+      "fr": "Comment dimensionner un commutateur PoE"
+    },
+    "For a 24-camera deployment, use each camera's maximum rated draw rather than its typical power. Add access points, intercoms, and other powered devices to the total before comparing it with the switch budget. Leave reserve capacity for future changes and peak draw. The calculator evaluates total watts; always verify each port's PoE class and wattage separately.": {
+      "es": "Para instalar 24 cámaras, usa el consumo máximo nominal de cada cámara, no el consumo típico. Suma los puntos de acceso, intercomunicadores y otros equipos alimentados antes de comparar el total con el presupuesto del switch. Deja capacidad de reserva para cambios futuros y picos de consumo. La calculadora evalúa vatios totales; verifica siempre la clase PoE y potencia de cada puerto por separado.",
+      "pt-BR": "Para instalar 24 câmeras, use o consumo máximo nominal de cada câmera, não o consumo típico. Some pontos de acesso, interfones e outros equipamentos alimentados antes de comparar o total com o orçamento do switch. Deixe capacidade de reserva para futuras mudanças e picos de consumo. A calculadora avalia a potência total; sempre confira a classe PoE e a potência de cada porta separadamente.",
+      "fr": "Pour une installation de 24 caméras, utilisez la consommation nominale maximale de chaque caméra et non sa consommation typique. Ajoutez les points d’accès, interphones et autres équipements alimentés avant de comparer au budget du commutateur. Prévoyez une réserve pour les évolutions et pointes de consommation. La calculatrice évalue la puissance totale ; vérifiez toujours séparément la classe PoE et la puissance de chaque port."
+    },
+    "Device load:": {
+      "es": "Carga de los equipos:",
+      "pt-BR": "Carga dos equipamentos:",
+      "fr": "Charge des équipements :"
+    },
+    "number of devices × maximum watts per device.": {
+      "es": "cantidad de equipos × vatios máximos por equipo.",
+      "pt-BR": "quantidade de equipamentos × potência máxima por equipamento.",
+      "fr": "nombre d’équipements × puissance maximale en watts par équipement."
+    },
+    "Headroom:": {
+      "es": "Reserva:",
+      "pt-BR": "Reserva:",
+      "fr": "Réserve :"
+    },
+    "reserve a portion of the switch's available PoE budget.": {
+      "es": "reserva una parte de la potencia PoE disponible del switch.",
+      "pt-BR": "reserve uma parte da potência PoE disponível do switch.",
+      "fr": "réservez une partie du budget PoE disponible du commutateur."
+    },
+    "Max planned load:": {
+      "es": "Carga máxima planificada:",
+      "pt-BR": "Carga máxima planejada:",
+      "fr": "Charge maximale prévue :"
+    },
+    "switch PoE budget × (1 − reserve percentage). The estimated device load should be below that planned maximum.": {
+      "es": "presupuesto PoE del switch × (1 − porcentaje de reserva). La carga estimada debe ser inferior a ese máximo.",
+      "pt-BR": "orçamento PoE do switch × (1 − percentual de reserva). A carga estimada deve ficar abaixo desse máximo.",
+      "fr": "budget PoE du commutateur × (1 − pourcentage de réserve). La charge estimée doit être inférieure à ce maximum prévu."
+    },
+    "Example: 24 security cameras": {
+      "es": "Ejemplo: 24 cámaras de seguridad",
+      "pt-BR": "Exemplo: 24 câmeras de segurança",
+      "fr": "Exemple : 24 caméras de sécurité"
+    },
+    "If 24 cameras each draw up to 12 W, the total is 288 W. A switch providing 370 W of": {
+      "es": "Si 24 cámaras consumen hasta 12 W cada una, el total es de 288 W. Un switch que suministra 370 W de",
+      "pt-BR": "Se 24 câmeras consomem até 12 W cada, o total é de 288 W. Um switch que fornece 370 W de",
+      "fr": "Si 24 caméras consomment jusqu’à 12 W chacune, le total est de 288 W. Un commutateur fournissant 370 W de"
+    },
+    "available PoE power": {
+      "es": "potencia PoE disponible",
+      "pt-BR": "potência PoE disponível",
+      "fr": "puissance PoE disponible"
+    },
+    "has a 296 W planned device-load limit when reserving 20% of its budget (74 W). The 288 W camera load passes this total-budget check, provided each port can supply its attached device.": {
+      "es": "tiene un límite planificado de carga de 296 W al reservar el 20% de su presupuesto (74 W). La carga de 288 W supera la comprobación del presupuesto total, siempre que cada puerto pueda alimentar su equipo.",
+      "pt-BR": "tem um limite de carga planejado de 296 W ao reservar 20% do orçamento (74 W). A carga de 288 W passa na verificação do orçamento total, desde que cada porta consiga alimentar seu equipamento.",
+      "fr": "a une limite de charge prévue de 296 W en réservant 20 % de son budget (74 W). La charge de 288 W respecte ce budget total, à condition que chaque port puisse alimenter l’équipement raccordé."
+    },
+    "What else should you check?": {
+      "es": "¿Qué más debes comprobar?",
+      "pt-BR": "O que mais deve verificar?",
+      "fr": "Que faut-il vérifier d’autre ?"
+    },
+    "Use manufacturer maximum draw, including IR illumination, heaters, or other peak loads where applicable.": {
+      "es": "Usa el consumo máximo del fabricante, incluida la iluminación IR, calefactores u otras cargas de pico cuando corresponda.",
+      "pt-BR": "Use o consumo máximo informado pelo fabricante, incluindo iluminação IR, aquecedores ou outras cargas de pico quando aplicável.",
+      "fr": "Utilisez la consommation maximale constructeur, y compris l’éclairage IR, les chauffages et autres pointes de charge le cas échéant."
+    },
+    "Confirm the IEEE PoE standard and per-port power limit match each device.": {
+      "es": "Confirma que el estándar IEEE PoE y la potencia por puerto sean adecuados para cada equipo.",
+      "pt-BR": "Confirme se o padrão IEEE PoE e o limite de potência por porta são adequados a cada equipamento.",
+      "fr": "Confirmez que la norme IEEE PoE et la limite de puissance par port conviennent à chaque équipement."
+    },
+    "Verify the quoted switch budget is available to powered devices, not only the switch's AC input rating.": {
+      "es": "Verifica que el presupuesto indicado esté disponible para los equipos alimentados y no sea solo la potencia de entrada de CA del switch.",
+      "pt-BR": "Verifique se o orçamento informado está disponível aos equipamentos alimentados, e não apenas a potência de entrada CA do switch.",
+      "fr": "Vérifiez que le budget annoncé est disponible pour les équipements alimentés et ne correspond pas seulement à la puissance d’entrée CA du commutateur."
+    },
+    "Review cable length, wiring quality, voltage drop, and UPS runtime separately.": {
+      "es": "Revisa por separado la longitud del cable, calidad del cableado, caída de tensión y autonomía del UPS.",
+      "pt-BR": "Confira separadamente o comprimento do cabo, qualidade do cabeamento, queda de tensão e autonomia do nobreak.",
+      "fr": "Vérifiez séparément la longueur des câbles, la qualité du câblage, la chute de tension et l’autonomie de l’onduleur."
+    },
+    "This is an estimate, not an electrical compliance determination or a replacement for manufacturer specifications.": {
+      "es": "Es una estimación, no una certificación de conformidad eléctrica ni un sustituto de las especificaciones del fabricante.",
+      "pt-BR": "É uma estimativa, não uma certificação de conformidade elétrica nem substitui as especificações do fabricante.",
+      "fr": "Il s’agit d’une estimation, non d’une validation de conformité électrique ni d’un substitut aux spécifications constructeur."
+    },
+    "More free field tools": {
+      "es": "Más herramientas de campo gratuitas",
+      "pt-BR": "Mais ferramentas de campo grátis",
+      "fr": "Autres outils de terrain gratuits"
+    },
+    "Need to size several device types, calculate CCTV storage, or document a full site? Use the existing CableMint Field Tools app.": {
+      "es": "¿Necesitas dimensionar varios tipos de equipos, calcular almacenamiento CCTV o documentar un sitio completo? Usa CableMint Field Tools.",
+      "pt-BR": "Precisa dimensionar vários tipos de equipamentos, calcular armazenamento de CFTV ou documentar um local completo? Use CableMint Field Tools.",
+      "fr": "Besoin de dimensionner divers équipements, de calculer le stockage CCTV ou de documenter un site complet ? Utilisez CableMint Field Tools."
+    },
+    "Also try the CCTV Storage Calculator →": {
+      "es": "Prueba también la calculadora de almacenamiento CCTV →",
+      "pt-BR": "Experimente também a calculadora de armazenamento CFTV →",
+      "fr": "Essayez aussi la calculatrice de stockage CCTV →"
+    },
+    "Document the installation": {
+      "es": "Documenta la instalación",
+      "pt-BR": "Documente a instalação",
+      "fr": "Documentez l’installation"
+    },
+    "Track cable runs, device locations, endpoints, and project records using the CableMint Cable + Device Tracker for Excel and Google Sheets.": {
+      "es": "Registra tendidos, ubicaciones de equipos, extremos de cables y registros de proyecto con CableMint Cable + Device Tracker para Excel y Google Sheets.",
+      "pt-BR": "Registre trechos de cabos, locais de equipamentos, extremidades e registros de projetos com CableMint Cable + Device Tracker para Excel e Google Sheets.",
+      "fr": "Suivez les liaisons de câbles, emplacements des équipements, extrémités et relevés de projet avec CableMint Cable + Device Tracker pour Excel et Google Sheets."
+    },
+    "View Cable + Device Tracker": {
+      "es": "Ver Cable + Device Tracker",
+      "pt-BR": "Ver Cable + Device Tracker",
+      "fr": "Voir Cable + Device Tracker"
+    },
+    "Paid Excel download through CableMint or Etsy. The calculator above is free.": {
+      "es": "Descarga de Excel de pago en CableMint o Etsy. La calculadora anterior es gratuita.",
+      "pt-BR": "Download Excel pago pelo CableMint ou Etsy. A calculadora acima é grátis.",
+      "fr": "Téléchargement Excel payant via CableMint ou Etsy. La calculatrice ci-dessus est gratuite."
+    },
+    "· Built around practical low-voltage field workflows ·": {
+      "es": "· Diseñado para el trabajo práctico de baja tensión ·",
+      "pt-BR": "· Criado para o trabalho prático de baixa tensão ·",
+      "fr": "· Conçu pour les interventions pratiques en courants faibles ·"
+    },
+    "CableMint Tools": {
+      "es": "CableMint Tools",
+      "pt-BR": "CableMint Tools",
+      "fr": "CableMint Tools"
+    },
+    "Home": {
+      "es": "Inicio",
+      "pt-BR": "Início",
+      "fr": "Accueil"
+    },
+    "Log In": {
+      "es": "Iniciar sesión",
+      "pt-BR": "Entrar",
+      "fr": "Connexion"
+    },
+    "Sign Up Free": {
+      "es": "Crear cuenta gratis",
+      "pt-BR": "Criar conta grátis",
+      "fr": "Créer un compte gratuit"
+    },
+    "10%": {
+      "es": "10%",
+      "pt-BR": "10%",
+      "fr": "10%"
+    },
+    "20%": {
+      "es": "20%",
+      "pt-BR": "20%",
+      "fr": "20%"
+    },
+    "25%": {
+      "es": "25%",
+      "pt-BR": "25%",
+      "fr": "25%"
+    },
+    "30%": {
+      "es": "30%",
+      "pt-BR": "30%",
+      "fr": "30%"
+    },
+    "—": {
+      "es": "—",
+      "pt-BR": "—",
+      "fr": "—"
+    },
+    "Open Field Tools": {
+      "es": "Abrir herramientas de campo",
+      "pt-BR": "Abrir ferramentas de campo",
+      "fr": "Ouvrir les outils de terrain"
+    },
+    "Support": {
+      "es": "Soporte",
+      "pt-BR": "Suporte",
+      "fr": "Assistance"
+    },
+    "·": {
+      "es": "·",
+      "pt-BR": "·",
+      "fr": "·"
+    },
+    "Privacy": {
+      "es": "Privacidad",
+      "pt-BR": "Privacidade",
+      "fr": "Confidentialité"
+    }
+  },
+  "cctv-storage-calculator/index.html": {
+    "Free CCTV Storage Calculator for IP Cameras | CableMint": {
+      "es": "Calculadora gratuita de almacenamiento CCTV para cámaras IP | CableMint",
+      "pt-BR": "Calculadora grátis de armazenamento CFTV para câmeras IP | CableMint",
+      "fr": "Calculatrice gratuite de stockage CCTV pour caméras IP | CableMint"
+    },
+    "Free CCTV Storage Calculator": {
+      "es": "Calculadora gratuita de almacenamiento CCTV",
+      "pt-BR": "Calculadora grátis de armazenamento CFTV",
+      "fr": "Calculatrice gratuite de stockage CCTV"
+    },
+    "Estimate how much recording storage your security camera installation may require. Adjust camera count, average bitrate, retention, daily recording hours, and overhead.": {
+      "es": "Estima cuánto almacenamiento de grabación requiere tu instalación de cámaras de seguridad. Ajusta la cantidad de cámaras, tasa de bits promedio, retención, horas diarias de grabación y reserva.",
+      "pt-BR": "Estime quanto armazenamento de gravação sua instalação de câmeras de segurança pode exigir. Ajuste a quantidade de câmeras, taxa de bits média, retenção, horas diárias de gravação e reserva.",
+      "fr": "Estimez le stockage nécessaire pour votre installation de caméras de sécurité. Ajustez le nombre de caméras, le débit binaire moyen, la durée de conservation, les heures d’enregistrement quotidiennes et la marge."
+    },
+    "Estimate recorded video storage": {
+      "es": "Estima el almacenamiento de video grabado",
+      "pt-BR": "Estime o armazenamento de vídeo gravado",
+      "fr": "Estimez le stockage vidéo enregistré"
+    },
+    "Enter your installation details to get an instant storage estimate here. No sign-in required.": {
+      "es": "Introduce los datos de la instalación para obtener una estimación inmediata. No se requiere iniciar sesión.",
+      "pt-BR": "Informe os dados da instalação para obter uma estimativa imediata. Não é necessário entrar na conta.",
+      "fr": "Renseignez les données de l’installation pour obtenir une estimation immédiate. Connexion non requise."
+    },
+    "Number of cameras": {
+      "es": "Cantidad de cámaras",
+      "pt-BR": "Quantidade de câmeras",
+      "fr": "Nombre de caméras"
+    },
+    "Average bitrate per camera (Mbps)": {
+      "es": "Tasa de bits promedio por cámara (Mbps)",
+      "pt-BR": "Taxa de bits média por câmera (Mbps)",
+      "fr": "Débit binaire moyen par caméra (Mbps)"
+    },
+    "Retention period (days)": {
+      "es": "Período de retención (días)",
+      "pt-BR": "Período de retenção (dias)",
+      "fr": "Durée de conservation (jours)"
+    },
+    "Recording hours per day": {
+      "es": "Horas de grabación al día",
+      "pt-BR": "Horas de gravação por dia",
+      "fr": "Heures d’enregistrement par jour"
+    },
+    "Planning allowance": {
+      "es": "Margen de planificación",
+      "pt-BR": "Margem de planejamento",
+      "fr": "Marge de planification"
+    },
+    "Calculate storage": {
+      "es": "Calcular almacenamiento",
+      "pt-BR": "Calcular armazenamento",
+      "fr": "Calculer le stockage"
+    },
+    "Estimated recording storage": {
+      "es": "Almacenamiento estimado de grabación",
+      "pt-BR": "Armazenamento estimado de gravação",
+      "fr": "Stockage d’enregistrement estimé"
+    },
+    "Total capacity estimate": {
+      "es": "Capacidad total estimada",
+      "pt-BR": "Capacidade total estimada",
+      "fr": "Capacité totale estimée"
+    },
+    "Recorded video per day (before allowance)": {
+      "es": "Video grabado por día (sin margen)",
+      "pt-BR": "Vídeo gravado por dia (sem margem)",
+      "fr": "Vidéo enregistrée par jour (hors marge)"
+    },
+    "Decimal TB (1 TB = 1,000 GB). This estimate excludes RAID, drive formatting, and reserved disk capacity. Actual bitrate and motion activity affect retention.": {
+      "es": "TB decimales (1 TB = 1.000 GB). La estimación excluye RAID, formato de discos y capacidad reservada. La tasa de bits real y el movimiento afectan la retención.",
+      "pt-BR": "TB decimais (1 TB = 1.000 GB). A estimativa exclui RAID, formatação dos discos e capacidade reservada. A taxa de bits real e o movimento afetam a retenção.",
+      "fr": "TB décimaux (1 TB = 1 000 GB). Cette estimation exclut le RAID, le formatage des disques et la capacité réservée. Le débit réel et l’activité de mouvement influent sur la durée de conservation."
+    },
+    "Document the whole installation?": {
+      "es": "¿Quieres documentar toda la instalación?",
+      "pt-BR": "Quer documentar toda a instalação?",
+      "fr": "Besoin de documenter toute l’installation ?"
+    },
+    "Use CableMint Field Tools for project workflows and saved calculations, or explore Pro for branded PDF reports.": {
+      "es": "Usa CableMint Field Tools para gestionar proyectos y guardar cálculos, o explora Pro para informes PDF con tu marca.",
+      "pt-BR": "Use CableMint Field Tools para gerenciar projetos e salvar cálculos ou explore Pro para relatórios PDF com sua marca.",
+      "fr": "Utilisez CableMint Field Tools pour gérer vos projets et enregistrer les calculs, ou découvrez Pro pour des rapports PDF à votre marque."
+    },
+    "Open CCTV in Field Tools →": {
+      "es": "Abrir CCTV en Field Tools →",
+      "pt-BR": "Abrir CFTV no Field Tools →",
+      "fr": "Ouvrir CCTV dans Field Tools →"
+    },
+    "Document the cameras behind your storage estimate": {
+      "es": "Documenta las cámaras de tu estimación de almacenamiento",
+      "pt-BR": "Documente as câmeras da sua estimativa de armazenamento",
+      "fr": "Documentez les caméras derrière votre estimation de stockage"
+    },
+    "Record camera locations, mounting details, network notes, and site conditions in the CCTV Site Survey Kit.": {
+      "es": "Registra ubicaciones de cámaras, detalles de montaje, notas de red y condiciones del sitio en CCTV Site Survey Kit.",
+      "pt-BR": "Registre locais das câmeras, detalhes de montagem, notas de rede e condições do local no CCTV Site Survey Kit.",
+      "fr": "Consignez les emplacements des caméras, détails de montage, informations réseau et conditions du site dans CCTV Site Survey Kit."
+    },
+    "View CCTV Site Survey Kit →": {
+      "es": "Ver CCTV Site Survey Kit →",
+      "pt-BR": "Ver CCTV Site Survey Kit →",
+      "fr": "Voir CCTV Site Survey Kit →"
+    },
+    "Free to calculate, no account required. Use manufacturer bitrates or measured VMS values for better accuracy.": {
+      "es": "Cálculo gratuito, sin cuenta. Usa las tasas de bits del fabricante o medidas del VMS para mayor precisión.",
+      "pt-BR": "Cálculo grátis, sem conta. Use taxas de bits do fabricante ou medidas do VMS para maior precisão.",
+      "fr": "Calcul gratuit, sans compte. Utilisez les débits constructeur ou mesurés par le VMS pour une meilleure précision."
+    },
+    "How the CCTV storage estimate works": {
+      "es": "Cómo funciona la estimación de almacenamiento CCTV",
+      "pt-BR": "Como funciona a estimativa de armazenamento CFTV",
+      "fr": "Comment fonctionne l’estimation du stockage CCTV"
+    },
+    "For 16 IP cameras recording continuously at an average 4 Mbps for 30 days, estimate the raw video requirement first, then add a planning allowance. Motion recording, variable bitrate, scene complexity, codecs, RAID, and reserved NVR capacity can change the practical storage requirement. Confirm the sizing against your camera settings and VMS before purchasing drives.": {
+      "es": "Para 16 cámaras IP que graban continuamente a 4 Mbps en promedio durante 30 días, calcula primero el video sin margen y luego añade una reserva. La grabación por movimiento, tasa de bits variable, complejidad de la escena, códecs, RAID y capacidad reservada del NVR pueden modificar los requisitos reales. Confirma el dimensionamiento con la configuración de las cámaras y el VMS antes de comprar discos.",
+      "pt-BR": "Para 16 câmeras IP gravando continuamente a 4 Mbps em média por 30 dias, estime primeiro o vídeo bruto e depois adicione uma margem. Gravação por movimento, taxa de bits variável, complexidade da cena, codecs, RAID e capacidade reservada do NVR podem mudar a necessidade real. Confirme o dimensionamento com a configuração das câmeras e o VMS antes de comprar discos.",
+      "fr": "Pour 16 caméras IP enregistrant en continu à 4 Mbps en moyenne pendant 30 jours, estimez d’abord le volume vidéo brut, puis ajoutez une marge. L’enregistrement sur mouvement, le débit variable, la complexité de la scène, les codecs, le RAID et la capacité réservée du NVR peuvent modifier le besoin réel. Validez le dimensionnement avec les réglages des caméras et le VMS avant d’acheter les disques."
+    },
+    "Multiply camera count by average bitrate in megabits per second, convert bits to bytes by dividing by 8, and multiply by recording seconds over the retention period. Then add a planning allowance for uncertainty or extra capacity.": {
+      "es": "Multiplica la cantidad de cámaras por la tasa de bits promedio en megabits por segundo, convierte bits en bytes dividiendo entre 8 y multiplica por los segundos de grabación del período de retención. Añade un margen por incertidumbre o capacidad adicional.",
+      "pt-BR": "Multiplique a quantidade de câmeras pela taxa de bits média em megabits por segundo, converta bits em bytes dividindo por 8 e multiplique pelos segundos de gravação no período de retenção. Adicione uma margem para incerteza ou capacidade extra.",
+      "fr": "Multipliez le nombre de caméras par le débit moyen en mégabits par seconde, convertissez les bits en octets en divisant par 8, puis multipliez par les secondes d’enregistrement sur la durée de conservation. Ajoutez une marge pour l’incertitude ou la capacité supplémentaire."
+    },
+    "Example: 16 cameras for 30 days": {
+      "es": "Ejemplo: 16 cámaras durante 30 días",
+      "pt-BR": "Exemplo: 16 câmeras por 30 dias",
+      "fr": "Exemple : 16 caméras pendant 30 jours"
+    },
+    "At an average of 4 Mbps per camera, recording 24 hours every day for 30 days, the estimate is 20.736 TB of video data before overhead; with 10% extra allowance, about 22.81 TB. Actual storage use may differ because of scene complexity, codecs, motion recording, resolution, frame rate, audio, and VMS/NVR behavior.": {
+      "es": "Con 4 Mbps por cámara en promedio, grabando 24 horas al día durante 30 días, se estiman 20,736 TB de video sin margen; con un 10% extra, unos 22,81 TB. El uso real puede variar por complejidad de escena, códecs, grabación por movimiento, resolución, fotogramas por segundo, audio y comportamiento del VMS/NVR.",
+      "pt-BR": "Com 4 Mbps por câmera em média, gravando 24 horas por dia por 30 dias, a estimativa é de 20,736 TB de vídeo sem margem; com 10% extra, cerca de 22,81 TB. O uso real pode variar conforme complexidade da cena, codecs, gravação por movimento, resolução, taxa de quadros, áudio e comportamento do VMS/NVR.",
+      "fr": "À 4 Mbps en moyenne par caméra, avec 24 heures d’enregistrement quotidiennes pendant 30 jours, l’estimation est de 20,736 TB de vidéo hors marge ; avec 10 % supplémentaires, environ 22,81 TB. L’utilisation réelle peut varier selon la complexité de la scène, les codecs, le mouvement, la résolution, la fréquence d’images, l’audio et le comportement du VMS/NVR."
+    },
+    "What about motion recording?": {
+      "es": "¿Qué pasa con la grabación por movimiento?",
+      "pt-BR": "E a gravação por movimento?",
+      "fr": "Qu’en est-il de l’enregistrement sur mouvement ?"
+    },
+    "If cameras only record for part of each day, change the recording-hours field as a": {
+      "es": "Si las cámaras solo graban parte del día, cambia el campo de horas de grabación como",
+      "pt-BR": "Se as câmeras gravam apenas parte do dia, ajuste o campo de horas de gravação como",
+      "fr": "Si les caméras n’enregistrent qu’une partie de la journée, ajustez le champ des heures d’enregistrement à titre"
+    },
+    "planning assumption": {
+      "es": "supuesto de planificación",
+      "pt-BR": "hipótese de planejamento",
+      "fr": "d’hypothèse de planification"
+    },
+    ". Motion recording is variable, so check measured bitrates and real footage before final drive selection.": {
+      "es": ". La grabación por movimiento es variable; comprueba las tasas de bits medidas y las grabaciones reales antes de elegir los discos.",
+      "pt-BR": ". A gravação por movimento é variável; confira as taxas de bits medidas e as gravações reais antes de escolher os discos.",
+      "fr": ". L’enregistrement sur mouvement varie ; vérifiez les débits mesurés et les vidéos réelles avant de choisir les disques."
+    },
+    "This is a planning estimate, not a guarantee of usable disk space or retention. Account separately for RAID or drive redundancy, filesystem overhead, reserved capacity, and your recording platform's storage policy.": {
+      "es": "Es una estimación de planificación, no una garantía de espacio útil ni de retención. Considera por separado RAID o redundancia de disco, sobrecarga del sistema de archivos, capacidad reservada y política de almacenamiento de tu plataforma.",
+      "pt-BR": "É uma estimativa de planejamento, não uma garantia de espaço útil nem de retenção. Considere separadamente RAID ou redundância de disco, sobrecarga do sistema de arquivos, capacidade reservada e política de armazenamento da plataforma.",
+      "fr": "Il s’agit d’une estimation de planification, non d’une garantie de capacité utile ou de conservation. Tenez compte séparément du RAID ou de la redondance des disques, du système de fichiers, de la capacité réservée et de la politique de stockage de votre plateforme."
+    },
+    "More free calculators": {
+      "es": "Más calculadoras gratuitas",
+      "pt-BR": "Mais calculadoras grátis",
+      "fr": "Autres calculatrices gratuites"
+    },
+    "Use the full CableMint Field Tools app for camera bandwidth, PoE budgets, fiber loss, voltage drop, and more.": {
+      "es": "Usa CableMint Field Tools para ancho de banda de cámaras, presupuestos PoE, pérdida de fibra, caída de tensión y más.",
+      "pt-BR": "Use CableMint Field Tools para largura de banda de câmeras, orçamentos PoE, perda de fibra, queda de tensão e muito mais.",
+      "fr": "Utilisez CableMint Field Tools pour la bande passante des caméras, les budgets PoE, les pertes fibre, la chute de tension et plus encore."
+    },
+    "Open all Field Tools": {
+      "es": "Abrir todas las herramientas de campo",
+      "pt-BR": "Abrir todas as ferramentas de campo",
+      "fr": "Ouvrir tous les outils de terrain"
+    },
+    "Also try the PoE Budget Calculator →": {
+      "es": "Prueba también la calculadora PoE →",
+      "pt-BR": "Experimente também a calculadora PoE →",
+      "fr": "Essayez aussi la calculatrice PoE →"
+    },
+    "Plan the whole camera site": {
+      "es": "Planifica todo el sitio de cámaras",
+      "pt-BR": "Planeje todo o local das câmeras",
+      "fr": "Planifiez l’ensemble du site vidéo"
+    },
+    "Capture camera positions, site conditions, networking notes, and installation planning information using the CableMint CCTV Site Survey Kit.": {
+      "es": "Registra posiciones de cámaras, condiciones del sitio, notas de red e información de planificación con CableMint CCTV Site Survey Kit.",
+      "pt-BR": "Registre posições das câmeras, condições do local, notas de rede e informações de planejamento com CableMint CCTV Site Survey Kit.",
+      "fr": "Consignez les positions des caméras, conditions du site, informations réseau et données de planification avec CableMint CCTV Site Survey Kit."
+    },
+    "View CCTV Site Survey Kit": {
+      "es": "Ver CCTV Site Survey Kit",
+      "pt-BR": "Ver CCTV Site Survey Kit",
+      "fr": "Voir CCTV Site Survey Kit"
+    },
+    "Paid digital download through CableMint or Etsy. The calculator above is free.": {
+      "es": "Descarga digital de pago en CableMint o Etsy. La calculadora anterior es gratuita.",
+      "pt-BR": "Download digital pago pelo CableMint ou Etsy. A calculadora acima é grátis.",
+      "fr": "Téléchargement numérique payant via CableMint ou Etsy. La calculatrice ci-dessus est gratuite."
+    },
+    "CableMint Tools": {
+      "es": "CableMint Tools",
+      "pt-BR": "CableMint Tools",
+      "fr": "CableMint Tools"
+    },
+    "Home": {
+      "es": "Inicio",
+      "pt-BR": "Início",
+      "fr": "Accueil"
+    },
+    "All Field Tools": {
+      "es": "Todas las herramientas de campo",
+      "pt-BR": "Todas as ferramentas de campo",
+      "fr": "Tous les outils de terrain"
+    },
+    "PoE Budget": {
+      "es": "Presupuesto PoE",
+      "pt-BR": "Orçamento PoE",
+      "fr": "Budget PoE"
+    },
+    "CCTV Storage": {
+      "es": "Almacenamiento CCTV",
+      "pt-BR": "Armazenamento CFTV",
+      "fr": "Stockage CCTV"
+    },
+    "Log In": {
+      "es": "Iniciar sesión",
+      "pt-BR": "Entrar",
+      "fr": "Connexion"
+    },
+    "Sign Up Free": {
+      "es": "Crear cuenta gratis",
+      "pt-BR": "Criar conta grátis",
+      "fr": "Créer un compte gratuit"
+    },
+    "/ Free field calculator": {
+      "es": "/ Calculadora de campo gratuita",
+      "pt-BR": "/ Calculadora de campo grátis",
+      "fr": "/ Calculatrice de terrain gratuite"
+    },
+    "0%": {
+      "es": "0%",
+      "pt-BR": "0%",
+      "fr": "0%"
+    },
+    "10%": {
+      "es": "10%",
+      "pt-BR": "10%",
+      "fr": "10%"
+    },
+    "20%": {
+      "es": "20%",
+      "pt-BR": "20%",
+      "fr": "20%"
+    },
+    "30%": {
+      "es": "30%",
+      "pt-BR": "30%",
+      "fr": "30%"
+    },
+    "—": {
+      "es": "—",
+      "pt-BR": "—",
+      "fr": "—"
+    },
+    "Explore Pro reports": {
+      "es": "Explorar informes Pro",
+      "pt-BR": "Explore relatórios Pro",
+      "fr": "Découvrir les rapports Pro"
+    },
+    "· Built around practical low-voltage field workflows ·": {
+      "es": "· Diseñado para el trabajo práctico de baja tensión ·",
+      "pt-BR": "· Criado para o trabalho prático de baixa tensão ·",
+      "fr": "· Conçu pour les interventions pratiques en courants faibles ·"
+    },
+    "Support": {
+      "es": "Soporte",
+      "pt-BR": "Suporte",
+      "fr": "Assistance"
+    },
+    "·": {
+      "es": "·",
+      "pt-BR": "·",
+      "fr": "·"
+    },
+    "Privacy": {
+      "es": "Privacidad",
+      "pt-BR": "Privacidade",
+      "fr": "Confidentialité"
+    }
+  },
+  "field-tools/index.html": {
+    "Field Calculators": {
+      "es": "Calculadoras de campo",
+      "pt-BR": "Calculadoras de campo",
+      "fr": "Calculatrices de terrain"
+    },
+    "Calculate CCTV storage, network power, fiber loss, electrical load and job estimates.": {
+      "es": "Calcula almacenamiento CCTV, potencia de red, pérdida de fibra, carga eléctrica y presupuestos de trabajo.",
+      "pt-BR": "Calcule armazenamento CFTV, potência de rede, perda de fibra, carga elétrica e estimativas de serviço.",
+      "fr": "Calculez le stockage CCTV, la puissance réseau, les pertes fibre, la charge électrique et les devis."
+    },
+    "Free · No account required": {
+      "es": "Gratis · Sin cuenta",
+      "pt-BR": "Grátis · Sem conta",
+      "fr": "Gratuit · Sans compte"
+    },
+    "Calculators": {
+      "es": "Calculadoras",
+      "pt-BR": "Calculadoras",
+      "fr": "Calculatrices"
+    },
+    "Choose a calculator": {
+      "es": "Elige una calculadora",
+      "pt-BR": "Escolha uma calculadora",
+      "fr": "Choisissez une calculatrice"
+    },
+    "Camera Bandwidth": {
+      "es": "Ancho de banda de cámaras",
+      "pt-BR": "Largura de banda de câmeras",
+      "fr": "Bande passante des caméras"
+    },
+    "PoE Class Check": {
+      "es": "Comprobación de clase PoE",
+      "pt-BR": "Verificação de classe PoE",
+      "fr": "Vérification de classe PoE"
+    },
+    "Volts / Amps / Watts": {
+      "es": "Voltios / Amperios / Vatios",
+      "pt-BR": "Volts / Amperes / Watts",
+      "fr": "Volts / Ampères / Watts"
+    },
+    "Ohm's Law": {
+      "es": "Ley de Ohm",
+      "pt-BR": "Lei de Ohm",
+      "fr": "Loi d’Ohm"
+    },
+    "Battery Runtime": {
+      "es": "Autonomía de batería",
+      "pt-BR": "Autonomia de bateria",
+      "fr": "Autonomie de batterie"
+    },
+    "Voltage Drop": {
+      "es": "Caída de tensión",
+      "pt-BR": "Queda de tensão",
+      "fr": "Chute de tension"
+    },
+    "Fiber Loss": {
+      "es": "Pérdida de fibra",
+      "pt-BR": "Perda de fibra",
+      "fr": "Pertes fibre"
+    },
+    "Labor + Markup": {
+      "es": "Mano de obra + Recargo",
+      "pt-BR": "Mão de obra + Acréscimo",
+      "fr": "Main-d’œuvre + Majoration"
+    },
+    "Quick Access": {
+      "es": "Acceso rápido",
+      "pt-BR": "Acesso rápido",
+      "fr": "Accès rapide"
+    },
+    "Your most-used and pinned tools will appear here.": {
+      "es": "Aquí aparecerán tus herramientas más usadas y fijadas.",
+      "pt-BR": "Suas ferramentas mais usadas e fixadas aparecerão aqui.",
+      "fr": "Vos outils les plus utilisés et épinglés apparaîtront ici."
+    },
+    "Network & security": {
+      "es": "Redes y seguridad",
+      "pt-BR": "Redes e segurança",
+      "fr": "Réseaux et sécurité"
+    },
+    "Electrical & power": {
+      "es": "Electricidad y alimentación",
+      "pt-BR": "Eletricidade e alimentação",
+      "fr": "Électricité et alimentation"
+    },
+    "Fiber & estimating": {
+      "es": "Fibra y presupuestos",
+      "pt-BR": "Fibra e orçamentos",
+      "fr": "Fibre et devis"
+    },
+    "Current Project / Site": {
+      "es": "Proyecto / Sitio actual",
+      "pt-BR": "Projeto / Local atual",
+      "fr": "Projet / Site actuel"
+    },
+    "(optional for calculators)": {
+      "es": "(opcional para calculadoras)",
+      "pt-BR": "(opcional para calculadoras)",
+      "fr": "(facultatif pour les calculatrices)"
+    },
+    "Use a project name to keep saved calculations, device captures, and reports together.": {
+      "es": "Usa un nombre de proyecto para reunir cálculos guardados, registros de equipos e informes.",
+      "pt-BR": "Use um nome de projeto para reunir cálculos salvos, registros de equipamentos e relatórios.",
+      "fr": "Utilisez un nom de projet pour regrouper les calculs enregistrés, relevés d’équipements et rapports."
+    },
+    "CCTV Storage Calculator": {
+      "es": "Calculadora de almacenamiento CCTV",
+      "pt-BR": "Calculadora de armazenamento CFTV",
+      "fr": "Calculatrice de stockage CCTV"
+    },
+    "Estimate recording storage from camera count, bitrate, retention, and recording schedule.": {
+      "es": "Estima almacenamiento de grabación a partir de la cantidad de cámaras, tasa de bits, retención y horario de grabación.",
+      "pt-BR": "Estime o armazenamento de gravação pela quantidade de câmeras, taxa de bits, retenção e horário de gravação.",
+      "fr": "Estimez le stockage d’enregistrement selon le nombre de caméras, le débit, la conservation et les horaires d’enregistrement."
+    },
+    "Cameras": {
+      "es": "Cámaras",
+      "pt-BR": "Câmeras",
+      "fr": "Caméras"
+    },
+    "Retention (days)": {
+      "es": "Retención (días)",
+      "pt-BR": "Retenção (dias)",
+      "fr": "Conservation (jours)"
+    },
+    "Storage overhead": {
+      "es": "Margen de almacenamiento",
+      "pt-BR": "Margem de armazenamento",
+      "fr": "Marge de stockage"
+    },
+    "Calculate": {
+      "es": "Calcular",
+      "pt-BR": "Calcular",
+      "fr": "Calculer"
+    },
+    "Save Result": {
+      "es": "Guardar resultado",
+      "pt-BR": "Salvar resultado",
+      "fr": "Enregistrer le résultat"
+    },
+    "☆ Pin Tool": {
+      "es": "☆ Fijar herramienta",
+      "pt-BR": "☆ Fixar ferramenta",
+      "fr": "☆ Épingler l’outil"
+    },
+    "Estimated storage": {
+      "es": "Almacenamiento estimado",
+      "pt-BR": "Armazenamento estimado",
+      "fr": "Stockage estimé"
+    },
+    "Raw daily storage": {
+      "es": "Almacenamiento diario bruto",
+      "pt-BR": "Armazenamento diário bruto",
+      "fr": "Stockage quotidien brut"
+    },
+    "Estimate only. VBR, motion recording, analytics, RAID, codec efficiency, and scene activity can materially change actual requirements.": {
+      "es": "Solo estimación. VBR, grabación por movimiento, analítica, RAID, eficiencia de códec y actividad de escena pueden alterar sustancialmente los requisitos reales.",
+      "pt-BR": "Apenas estimativa. VBR, gravação por movimento, análise de vídeo, RAID, eficiência do codec e atividade da cena podem alterar significativamente os requisitos reais.",
+      "fr": "Estimation uniquement. Le VBR, l’enregistrement sur mouvement, l’analyse vidéo, le RAID, l’efficacité des codecs et l’activité de la scène peuvent modifier fortement le besoin réel."
+    },
+    "Volts / Amps / Watts Calculator": {
+      "es": "Calculadora de voltios / amperios / vatios",
+      "pt-BR": "Calculadora de volts / amperes / watts",
+      "fr": "Calculatrice volts / ampères / watts"
+    },
+    "Enter any two electrical values and calculate the third using DC power: Watts = Volts × Amps.": {
+      "es": "Introduce dos valores eléctricos y calcula el tercero para corriente continua: vatios = voltios × amperios.",
+      "pt-BR": "Informe dois valores elétricos e calcule o terceiro em corrente contínua: watts = volts × amperes.",
+      "fr": "Saisissez deux valeurs électriques et calculez la troisième en courant continu : watts = volts × ampères."
+    },
+    "Solve for": {
+      "es": "Calcular",
+      "pt-BR": "Calcular",
+      "fr": "Calculer"
+    },
+    "Watts (W)": {
+      "es": "Vatios (W)",
+      "pt-BR": "Watts (W)",
+      "fr": "Watts (W)"
+    },
+    "Amps (A)": {
+      "es": "Amperios (A)",
+      "pt-BR": "Amperes (A)",
+      "fr": "Ampères (A)"
+    },
+    "Volts (V)": {
+      "es": "Voltios (V)",
+      "pt-BR": "Volts (V)",
+      "fr": "Volts (V)"
+    },
+    "Calculated value": {
+      "es": "Valor calculado",
+      "pt-BR": "Valor calculado",
+      "fr": "Valeur calculée"
+    },
+    "Formula": {
+      "es": "Fórmula",
+      "pt-BR": "Fórmula",
+      "fr": "Formule"
+    },
+    "Useful for APs, cameras, access-control devices, power supplies, and other DC loads when a spec sheet gives only two of the three values. For AC equipment, power factor can matter, so VA and watts may not be identical.": {
+      "es": "Útil para puntos de acceso, cámaras, control de acceso, fuentes de alimentación y otras cargas de CC cuando la ficha técnica solo indica dos valores. En equipos de CA, el factor de potencia puede influir; VA y vatios no siempre coinciden.",
+      "pt-BR": "Útil para pontos de acesso, câmeras, controle de acesso, fontes de alimentação e outras cargas CC quando a ficha técnica fornece apenas dois valores. Em equipamentos CA, o fator de potência pode influenciar; VA e watts podem ser diferentes.",
+      "fr": "Utile pour les points d’accès, caméras, équipements de contrôle d’accès, alimentations et autres charges CC lorsque la fiche technique ne donne que deux valeurs. En CA, le facteur de puissance peut intervenir ; VA et watts ne sont pas toujours identiques."
+    },
+    "Ohm's Law Calculator": {
+      "es": "Calculadora de la ley de Ohm",
+      "pt-BR": "Calculadora da lei de Ohm",
+      "fr": "Calculatrice de la loi d’Ohm"
+    },
+    "Solve voltage, current, resistance, or power from any two known values.": {
+      "es": "Calcula tensión, corriente, resistencia o potencia a partir de dos valores conocidos.",
+      "pt-BR": "Calcule tensão, corrente, resistência ou potência a partir de dois valores conhecidos.",
+      "fr": "Calculez la tension, le courant, la résistance ou la puissance à partir de deux valeurs connues."
+    },
+    "Resistance (Ω)": {
+      "es": "Resistencia (Ω)",
+      "pt-BR": "Resistência (Ω)",
+      "fr": "Résistance (Ω)"
+    },
+    "For DC resistive circuits. Electronics with regulation, inrush, inductive loads, or AC power factor may not behave like a simple resistor.": {
+      "es": "Para circuitos resistivos de CC. La electrónica con regulación, corriente de arranque, cargas inductivas o factor de potencia de CA puede no comportarse como una resistencia simple.",
+      "pt-BR": "Para circuitos resistivos CC. Eletrônicos com regulação, corrente de partida, cargas indutivas ou fator de potência CA podem não se comportar como uma resistência simples.",
+      "fr": "Pour circuits résistifs en CC. Les équipements avec régulation, courant d’appel, charges inductives ou facteur de puissance CA peuvent ne pas se comporter comme une simple résistance."
+    },
+    "Battery Runtime Calculator": {
+      "es": "Calculadora de autonomía de batería",
+      "pt-BR": "Calculadora de autonomia de bateria",
+      "fr": "Calculatrice d’autonomie de batterie"
+    },
+    "Estimate runtime for DC battery-backed loads such as access control, cameras, radios, and network devices.": {
+      "es": "Estima la autonomía de cargas CC respaldadas por batería, como control de acceso, cámaras, radios y equipos de red.",
+      "pt-BR": "Estime a autonomia de cargas CC com bateria de backup, como controle de acesso, câmeras, rádios e equipamentos de rede.",
+      "fr": "Estimez l’autonomie des charges CC secourues par batterie : contrôle d’accès, caméras, radios et équipements réseau."
+    },
+    "Battery voltage (V)": {
+      "es": "Tensión de batería (V)",
+      "pt-BR": "Tensão da bateria (V)",
+      "fr": "Tension de la batterie (V)"
+    },
+    "Battery capacity (Ah)": {
+      "es": "Capacidad de batería (Ah)",
+      "pt-BR": "Capacidade da bateria (Ah)",
+      "fr": "Capacité de la batterie (Ah)"
+    },
+    "Total load (W)": {
+      "es": "Carga total (W)",
+      "pt-BR": "Carga total (W)",
+      "fr": "Charge totale (W)"
+    },
+    "Usable capacity": {
+      "es": "Capacidad utilizable",
+      "pt-BR": "Capacidade utilizável",
+      "fr": "Capacité utilisable"
+    },
+    "System efficiency": {
+      "es": "Eficiencia del sistema",
+      "pt-BR": "Eficiência do sistema",
+      "fr": "Rendement du système"
+    },
+    "Estimated runtime": {
+      "es": "Autonomía estimada",
+      "pt-BR": "Autonomia estimada",
+      "fr": "Autonomie estimée"
+    },
+    "Usable energy": {
+      "es": "Energía utilizable",
+      "pt-BR": "Energia utilizável",
+      "fr": "Énergie utilisable"
+    },
+    "Equivalent load current": {
+      "es": "Corriente de carga equivalente",
+      "pt-BR": "Corrente de carga equivalente",
+      "fr": "Courant de charge équivalent"
+    },
+    "Planning estimate only. Real runtime varies with battery age, chemistry, discharge rate, temperature, inverter/DC-DC losses, and manufacturer discharge curves.": {
+      "es": "Solo estimación. La autonomía real varía según antigüedad y química de la batería, tasa de descarga, temperatura, pérdidas de inversor/CC-CC y curvas de descarga del fabricante.",
+      "pt-BR": "Apenas estimativa. A autonomia real varia conforme idade e química da bateria, taxa de descarga, temperatura, perdas do inversor/CC-CC e curvas de descarga do fabricante.",
+      "fr": "Estimation uniquement. L’autonomie réelle varie avec l’âge et la chimie de la batterie, le taux de décharge, la température, les pertes de l’onduleur/CC-CC et les courbes de décharge constructeur."
+    },
+    "Camera Bandwidth Calculator": {
+      "es": "Calculadora de ancho de banda de cámaras",
+      "pt-BR": "Calculadora de largura de banda de câmeras",
+      "fr": "Calculatrice de bande passante des caméras"
+    },
+    "Estimate total CCTV network bandwidth from camera count and average bitrate.": {
+      "es": "Estima el ancho de banda total de CCTV según cantidad de cámaras y tasa de bits promedio.",
+      "pt-BR": "Estime a largura de banda total de CFTV pela quantidade de câmeras e taxa de bits média.",
+      "fr": "Estimez la bande passante totale CCTV selon le nombre de caméras et le débit moyen."
+    },
+    "Overhead / growth allowance": {
+      "es": "Margen / reserva para crecimiento",
+      "pt-BR": "Margem / reserva para expansão",
+      "fr": "Marge / réserve d’évolution"
+    },
+    "Uplink size": {
+      "es": "Capacidad del enlace ascendente",
+      "pt-BR": "Capacidade do uplink",
+      "fr": "Capacité de la liaison montante"
+    },
+    "Estimated total bandwidth": {
+      "es": "Ancho de banda total estimado",
+      "pt-BR": "Largura de banda total estimada",
+      "fr": "Bande passante totale estimée"
+    },
+    "Bandwidth incl. allowance": {
+      "es": "Ancho de banda con margen",
+      "pt-BR": "Largura de banda com margem",
+      "fr": "Bande passante avec marge"
+    },
+    "Uplink utilization": {
+      "es": "Utilización del enlace ascendente",
+      "pt-BR": "Utilização do uplink",
+      "fr": "Utilisation de la liaison montante"
+    },
+    "Status": {
+      "es": "Estado",
+      "pt-BR": "Status",
+      "fr": "État"
+    },
+    "Planning estimate based on average stream bitrate. VBR spikes, substreams, analytics, multicast, recording architecture, and client viewing traffic can increase real network usage.": {
+      "es": "Estimación basada en tasa de bits promedio. Picos VBR, subflujos, analítica, multicast, arquitectura de grabación y visualización de clientes pueden aumentar el uso real de red.",
+      "pt-BR": "Estimativa baseada na taxa de bits média. Picos VBR, substreams, análise de vídeo, multicast, arquitetura de gravação e visualização dos clientes podem aumentar o uso real da rede.",
+      "fr": "Estimation basée sur le débit moyen. Les pointes VBR, sous-flux, analyses vidéo, multicast, architecture d’enregistrement et consultations des clients peuvent accroître l’utilisation réelle du réseau."
+    },
+    "PoE Class / Device Load Checker": {
+      "es": "Comprobación de clase PoE / carga del equipo",
+      "pt-BR": "Verificação de classe PoE / carga do equipamento",
+      "fr": "Vérification de classe PoE / charge de l’équipement"
+    },
+    "Compare a device's stated power draw against common IEEE PoE delivery limits.": {
+      "es": "Compara el consumo declarado de un equipo con los límites habituales de alimentación IEEE PoE.",
+      "pt-BR": "Compare o consumo declarado de um equipamento com os limites comuns de alimentação IEEE PoE.",
+      "fr": "Comparez la consommation annoncée d’un équipement aux limites courantes d’alimentation IEEE PoE."
+    },
+    "Device maximum draw (W)": {
+      "es": "Consumo máximo del equipo (W)",
+      "pt-BR": "Consumo máximo do equipamento (W)",
+      "fr": "Consommation maximale de l’équipement (W)"
+    },
+    "PoE standard": {
+      "es": "Estándar PoE",
+      "pt-BR": "Padrão PoE",
+      "fr": "Norme PoE"
+    },
+    "802.3af PoE — 12.95 W at device": {
+      "es": "802.3af PoE — 12.95 W en el equipo",
+      "pt-BR": "802.3af PoE — 12,95 W no equipamento",
+      "fr": "802.3af PoE — 12,95 W côté équipement"
+    },
+    "802.3at PoE+ — 25.5 W at device": {
+      "es": "802.3at PoE+ — 25.5 W en el equipo",
+      "pt-BR": "802.3at PoE+ — 25,5 W no equipamento",
+      "fr": "802.3at PoE+ — 25,5 W côté équipement"
+    },
+    "802.3bt Type 3 — 51 W at device": {
+      "es": "802.3bt Tipo 3 — 51 W en el equipo",
+      "pt-BR": "802.3bt Tipo 3 — 51 W no equipamento",
+      "fr": "802.3bt Type 3 — 51 W côté équipement"
+    },
+    "802.3bt Type 4 — 71.3 W at device": {
+      "es": "802.3bt Tipo 4 — 71.3 W en el equipo",
+      "pt-BR": "802.3bt Tipo 4 — 71,3 W no equipamento",
+      "fr": "802.3bt Type 4 — 71,3 W côté équipement"
+    },
+    "Number of devices": {
+      "es": "Cantidad de equipos",
+      "pt-BR": "Quantidade de equipamentos",
+      "fr": "Nombre d’équipements"
+    },
+    "Check Device": {
+      "es": "Comprobar equipo",
+      "pt-BR": "Verificar equipamento",
+      "fr": "Vérifier l’équipement"
+    },
+    "Per-device result": {
+      "es": "Resultado por equipo",
+      "pt-BR": "Resultado por equipamento",
+      "fr": "Résultat par équipement"
+    },
+    "Headroom per device": {
+      "es": "Reserva por equipo",
+      "pt-BR": "Reserva por equipamento",
+      "fr": "Réserve par équipement"
+    },
+    "Total device load": {
+      "es": "Carga total de los equipos",
+      "pt-BR": "Carga total dos equipamentos",
+      "fr": "Charge totale des équipements"
+    },
+    "Uses approximate maximum power available at the powered device for common IEEE classes. Always confirm the exact PSE/PD specifications, cable conditions, and vendor requirements.": {
+      "es": "Usa la potencia máxima aproximada disponible en el equipo alimentado para clases IEEE habituales. Confirma siempre las especificaciones exactas de PSE/PD, condiciones del cable y requisitos del fabricante.",
+      "pt-BR": "Usa a potência máxima aproximada disponível no equipamento alimentado para classes IEEE comuns. Sempre confirme as especificações exatas de PSE/PD, condições do cabo e requisitos do fabricante.",
+      "fr": "Utilise la puissance maximale approximative disponible côté équipement alimenté pour les classes IEEE courantes. Vérifiez toujours les caractéristiques exactes PSE/PD, l’état du câble et les exigences constructeur."
+    },
+    "PoE Budget Calculator": {
+      "es": "Calculadora de presupuesto PoE",
+      "pt-BR": "Calculadora de orçamento PoE",
+      "fr": "Calculatrice de budget PoE"
+    },
+    "Check whether a switch has enough PoE capacity with practical headroom.": {
+      "es": "Comprueba si un switch tiene capacidad PoE suficiente con una reserva práctica.",
+      "pt-BR": "Verifique se o switch tem capacidade PoE suficiente com uma reserva prática.",
+      "fr": "Vérifiez si un commutateur dispose d’une capacité PoE suffisante avec une réserve pratique."
+    },
+    "Average watts per device": {
+      "es": "Vatios promedio por equipo",
+      "pt-BR": "Potência média por equipamento (W)",
+      "fr": "Puissance moyenne par équipement (W)"
+    },
+    "Recommended headroom": {
+      "es": "Reserva recomendada",
+      "pt-BR": "Reserva recomendada",
+      "fr": "Réserve recommandée"
+    },
+    "Estimated load": {
+      "es": "Carga estimada",
+      "pt-BR": "Carga estimada",
+      "fr": "Charge estimée"
+    },
+    "Remaining capacity": {
+      "es": "Capacidad restante",
+      "pt-BR": "Capacidade restante",
+      "fr": "Capacité restante"
+    },
+    "Use device maximum draw and manufacturer specifications for final design.": {
+      "es": "Usa el consumo máximo del equipo y las especificaciones del fabricante para el diseño final.",
+      "pt-BR": "Use o consumo máximo do equipamento e as especificações do fabricante no projeto final.",
+      "fr": "Utilisez la consommation maximale et les spécifications constructeur pour la conception finale."
+    },
+    "Fiber Loss Budget": {
+      "es": "Presupuesto de pérdida de fibra",
+      "pt-BR": "Orçamento de perda de fibra",
+      "fr": "Budget de pertes fibre"
+    },
+    "Estimate passive optical loss from distance, connectors, and splices.": {
+      "es": "Estima pérdidas ópticas pasivas por distancia, conectores y empalmes.",
+      "pt-BR": "Estime perdas ópticas passivas pela distância, conectores e emendas.",
+      "fr": "Estimez les pertes optiques passives dues à la distance, aux connecteurs et aux épissures."
+    },
+    "Fiber length (km)": {
+      "es": "Longitud de fibra (km)",
+      "pt-BR": "Comprimento da fibra (km)",
+      "fr": "Longueur de fibre (km)"
+    },
+    "Fiber attenuation (dB/km)": {
+      "es": "Atenuación de fibra (dB/km)",
+      "pt-BR": "Atenuação da fibra (dB/km)",
+      "fr": "Atténuation fibre (dB/km)"
+    },
+    "Mated connector pairs": {
+      "es": "Pares de conectores acoplados",
+      "pt-BR": "Pares de conectores acoplados",
+      "fr": "Paires de connecteurs raccordés"
+    },
+    "Loss per connector pair (dB)": {
+      "es": "Pérdida por par de conectores (dB)",
+      "pt-BR": "Perda por par de conectores (dB)",
+      "fr": "Perte par paire de connecteurs (dB)"
+    },
+    "Splices": {
+      "es": "Empalmes",
+      "pt-BR": "Emendas",
+      "fr": "Épissures"
+    },
+    "Loss per splice (dB)": {
+      "es": "Pérdida por empalme (dB)",
+      "pt-BR": "Perda por emenda (dB)",
+      "fr": "Perte par épissure (dB)"
+    },
+    "Engineering margin (dB)": {
+      "es": "Margen de ingeniería (dB)",
+      "pt-BR": "Margem de engenharia (dB)",
+      "fr": "Marge de conception (dB)"
+    },
+    "Passive link loss": {
+      "es": "Pérdida pasiva del enlace",
+      "pt-BR": "Perda passiva do enlace",
+      "fr": "Perte passive de la liaison"
+    },
+    "Design budget incl. margin": {
+      "es": "Presupuesto de diseño con margen",
+      "pt-BR": "Orçamento de projeto com margem",
+      "fr": "Budget de conception avec marge"
+    },
+    "Use project standards and manufacturer limits for acceptance. Default component allowances are intentionally editable.": {
+      "es": "Usa normas del proyecto y límites del fabricante para la aceptación. Los márgenes predeterminados de componentes son editables.",
+      "pt-BR": "Use normas do projeto e limites do fabricante para a aceitação. Os valores padrão dos componentes podem ser editados.",
+      "fr": "Utilisez les normes du projet et les limites constructeur pour la réception. Les valeurs par défaut des composants sont modifiables."
+    },
+    "Voltage Drop Calculator": {
+      "es": "Calculadora de caída de tensión",
+      "pt-BR": "Calculadora de queda de tensão",
+      "fr": "Calculatrice de chute de tension"
+    },
+    "Quick DC copper voltage-drop estimate for common low-voltage circuits.": {
+      "es": "Estimación rápida de caída de tensión en cobre CC para circuitos comunes de baja tensión.",
+      "pt-BR": "Estimativa rápida de queda de tensão em cobre CC para circuitos comuns de baixa tensão.",
+      "fr": "Estimation rapide de chute de tension sur cuivre en CC pour les circuits courants de faible tension."
+    },
+    "Source voltage (VDC)": {
+      "es": "Tensión de origen (VDC)",
+      "pt-BR": "Tensão da fonte (VDC)",
+      "fr": "Tension de source (VDC)"
+    },
+    "Load current (A)": {
+      "es": "Corriente de carga (A)",
+      "pt-BR": "Corrente de carga (A)",
+      "fr": "Courant de charge (A)"
+    },
+    "One-way cable length (ft)": {
+      "es": "Longitud de cable de ida (ft/pies)",
+      "pt-BR": "Comprimento do cabo em um sentido (ft/pés)",
+      "fr": "Longueur aller du câble (ft/pieds)"
+    },
+    "Copper wire gauge": {
+      "es": "Calibre de cable de cobre",
+      "pt-BR": "Bitola do fio de cobre",
+      "fr": "Calibre du conducteur en cuivre"
+    },
+    "Voltage drop": {
+      "es": "Caída de tensión",
+      "pt-BR": "Queda de tensão",
+      "fr": "Chute de tension"
+    },
+    "Voltage at load": {
+      "es": "Tensión en la carga",
+      "pt-BR": "Tensão na carga",
+      "fr": "Tension à la charge"
+    },
+    "Percent drop": {
+      "es": "Porcentaje de caída",
+      "pt-BR": "Percentual de queda",
+      "fr": "Pourcentage de chute"
+    },
+    "Approximate DC copper calculation using round-trip conductor length. Confirm conductor resistance, temperature, and equipment voltage tolerance for final design.": {
+      "es": "Cálculo aproximado de cobre CC con longitud de conductor de ida y vuelta. Confirma resistencia del conductor, temperatura y tolerancia de tensión del equipo para el diseño final.",
+      "pt-BR": "Cálculo aproximado de cobre CC usando o comprimento de ida e volta do condutor. Confirme resistência do condutor, temperatura e tolerância de tensão do equipamento no projeto final.",
+      "fr": "Calcul approximatif sur cuivre CC avec longueur aller-retour. Vérifiez la résistance du conducteur, la température et la tolérance de tension de l’équipement pour la conception finale."
+    },
+    "Labor + Markup Calculator": {
+      "es": "Calculadora de mano de obra + recargo",
+      "pt-BR": "Calculadora de mão de obra + acréscimo",
+      "fr": "Calculatrice main-d’œuvre + majoration"
+    },
+    "Estimate sell price, gross profit, and margin from labor and material costs.": {
+      "es": "Estima precio de venta, beneficio bruto y margen a partir de costos de mano de obra y materiales.",
+      "pt-BR": "Estime preço de venda, lucro bruto e margem com base nos custos de mão de obra e materiais.",
+      "fr": "Estimez le prix de vente, le bénéfice brut et la marge à partir des coûts de main-d’œuvre et de matériaux."
+    },
+    "Labor hours": {
+      "es": "Horas de mano de obra",
+      "pt-BR": "Horas de mão de obra",
+      "fr": "Heures de main-d’œuvre"
+    },
+    "Internal labor cost / hr ($)": {
+      "es": "Costo interno de mano de obra / h (USD)",
+      "pt-BR": "Custo interno de mão de obra / h (USD)",
+      "fr": "Coût interne de main-d’œuvre / h (USD)"
+    },
+    "Materials cost ($)": {
+      "es": "Costo de materiales (USD)",
+      "pt-BR": "Custo de materiais (USD)",
+      "fr": "Coût des matériaux (USD)"
+    },
+    "Other direct costs ($)": {
+      "es": "Otros costos directos (USD)",
+      "pt-BR": "Outros custos diretos (USD)",
+      "fr": "Autres coûts directs (USD)"
+    },
+    "Markup on total cost": {
+      "es": "Recargo sobre costo total",
+      "pt-BR": "Acréscimo sobre custo total",
+      "fr": "Majoration du coût total"
+    },
+    "Total cost": {
+      "es": "Costo total",
+      "pt-BR": "Custo total",
+      "fr": "Coût total"
+    },
+    "Suggested sell price": {
+      "es": "Precio de venta sugerido",
+      "pt-BR": "Preço de venda sugerido",
+      "fr": "Prix de vente suggéré"
+    },
+    "Gross profit": {
+      "es": "Beneficio bruto",
+      "pt-BR": "Lucro bruto",
+      "fr": "Bénéfice brut"
+    },
+    "Gross margin": {
+      "es": "Margen bruto",
+      "pt-BR": "Margem bruta",
+      "fr": "Marge brute"
+    },
+    "Markup and margin are different. This calculator applies markup to total direct cost, then shows resulting gross margin.": {
+      "es": "Recargo y margen son distintos. La calculadora aplica el recargo al costo directo total y muestra el margen bruto resultante.",
+      "pt-BR": "Acréscimo e margem são diferentes. A calculadora aplica o acréscimo ao custo direto total e mostra a margem bruta resultante.",
+      "fr": "La majoration et la marge sont distinctes. La calculatrice applique la majoration au coût direct total et indique la marge brute obtenue."
+    },
+    "Device Capture app": {
+      "es": "Aplicación Device Capture",
+      "pt-BR": "App Device Capture",
+      "fr": "Application Device Capture"
+    },
+    "Scan labels and sync records with Personal Pro or an assigned Company field seat.": {
+      "es": "Escanea etiquetas y sincroniza registros con Personal Pro o una plaza de técnico Company asignada.",
+      "pt-BR": "Escaneie etiquetas e sincronize registros com Personal Pro ou uma vaga de técnico Company atribuída.",
+      "fr": "Scannez les étiquettes et synchronisez les relevés avec Personal Pro ou un accès technicien Company attribué."
+    },
+    "App details": {
+      "es": "Detalles de la aplicación",
+      "pt-BR": "Detalhes do app",
+      "fr": "Détails de l’application"
+    },
+    "Company plan": {
+      "es": "Plan Company",
+      "pt-BR": "Plano Company",
+      "fr": "Offre Company"
+    },
+    "Project documentation": {
+      "es": "Documentación de proyectos",
+      "pt-BR": "Documentação de projetos",
+      "fr": "Documentation des projets"
+    },
+    "Editable templates for cable tracking, CCTV, racks, fiber, access control and closeout.": {
+      "es": "Plantillas editables de cableado, CCTV, racks, fibra, control de acceso y cierre.",
+      "pt-BR": "Modelos editáveis de cabeamento, CFTV, racks, fibra, controle de acesso e encerramento.",
+      "fr": "Modèles modifiables pour câblage, CCTV, baies, fibre, contrôle d’accès et réception."
+    },
+    "Documentation kits": {
+      "es": "Kits de documentación",
+      "pt-BR": "Kits de documentação",
+      "fr": "Kits de documentation"
+    },
+    "Browse templates": {
+      "es": "Explorar plantillas",
+      "pt-BR": "Explorar modelos",
+      "fr": "Parcourir les modèles"
+    },
+    "CCTV Storage": {
+      "es": "Almacenamiento CCTV",
+      "pt-BR": "Armazenamento CFTV",
+      "fr": "Stockage CCTV"
+    },
+    "PoE Budget": {
+      "es": "Presupuesto PoE",
+      "pt-BR": "Orçamento PoE",
+      "fr": "Budget PoE"
+    },
+    "Average bitrate per camera (Mbps)": {
+      "es": "Tasa de bits promedio por cámara (Mbps)",
+      "pt-BR": "Taxa de bits média por câmera (Mbps)",
+      "fr": "Débit binaire moyen par caméra (Mbps)"
+    },
+    "Recording hours per day": {
+      "es": "Horas de grabación al día",
+      "pt-BR": "Horas de gravação por dia",
+      "fr": "Heures d’enregistrement par jour"
+    },
+    "0%": {
+      "es": "0%",
+      "pt-BR": "0%",
+      "fr": "0%"
+    },
+    "10%": {
+      "es": "10%",
+      "pt-BR": "10%",
+      "fr": "10%"
+    },
+    "20%": {
+      "es": "20%",
+      "pt-BR": "20%",
+      "fr": "20%"
+    },
+    "30%": {
+      "es": "30%",
+      "pt-BR": "30%",
+      "fr": "30%"
+    },
+    "—": {
+      "es": "—",
+      "pt-BR": "—",
+      "fr": "—"
+    },
+    "W = V × A": {
+      "es": "W = V × A",
+      "pt-BR": "W = V × A",
+      "fr": "W = V × A"
+    },
+    "V = I × R": {
+      "es": "V = I × R",
+      "pt-BR": "V = I × R",
+      "fr": "V = I × R"
+    },
+    "50%": {
+      "es": "50%",
+      "pt-BR": "50%",
+      "fr": "50%"
+    },
+    "70%": {
+      "es": "70%",
+      "pt-BR": "70%",
+      "fr": "70%"
+    },
+    "80%": {
+      "es": "80%",
+      "pt-BR": "80%",
+      "fr": "80%"
+    },
+    "90%": {
+      "es": "90%",
+      "pt-BR": "90%",
+      "fr": "90%"
+    },
+    "85%": {
+      "es": "85%",
+      "pt-BR": "85%",
+      "fr": "85%"
+    },
+    "95%": {
+      "es": "95%",
+      "pt-BR": "95%",
+      "fr": "95%"
+    },
+    "Number of cameras": {
+      "es": "Cantidad de cámaras",
+      "pt-BR": "Quantidade de câmeras",
+      "fr": "Nombre de caméras"
+    },
+    "100 Mbps": {
+      "es": "100 Mbps",
+      "pt-BR": "100 Mbps",
+      "fr": "100 Mbps"
+    },
+    "1 Gbps": {
+      "es": "1 Gbps",
+      "pt-BR": "1 Gbps",
+      "fr": "1 Gbps"
+    },
+    "2.5 Gbps": {
+      "es": "2.5 Gbps",
+      "pt-BR": "2.5 Gbps",
+      "fr": "2.5 Gbps"
+    },
+    "10 Gbps": {
+      "es": "10 Gbps",
+      "pt-BR": "10 Gbps",
+      "fr": "10 Gbps"
+    },
+    "Number of PoE devices": {
+      "es": "Cantidad de equipos PoE",
+      "pt-BR": "Quantidade de equipamentos PoE",
+      "fr": "Nombre d’équipements PoE"
+    },
+    "Switch PoE budget (W)": {
+      "es": "Presupuesto PoE del switch (W)",
+      "pt-BR": "Orçamento PoE do switch (W)",
+      "fr": "Budget PoE du commutateur (W)"
+    },
+    "25%": {
+      "es": "25%",
+      "pt-BR": "25%",
+      "fr": "25%"
+    },
+    "18 AWG": {
+      "es": "18 AWG",
+      "pt-BR": "18 AWG",
+      "fr": "18 AWG"
+    },
+    "16 AWG": {
+      "es": "16 AWG",
+      "pt-BR": "16 AWG",
+      "fr": "16 AWG"
+    },
+    "14 AWG": {
+      "es": "14 AWG",
+      "pt-BR": "14 AWG",
+      "fr": "14 AWG"
+    },
+    "12 AWG": {
+      "es": "12 AWG",
+      "pt-BR": "12 AWG",
+      "fr": "12 AWG"
+    },
+    "10 AWG": {
+      "es": "10 AWG",
+      "pt-BR": "10 AWG",
+      "fr": "10 AWG"
+    },
+    "Google Play ↗": {
+      "es": "Google Play ↗",
+      "pt-BR": "Google Play ↗",
+      "fr": "Google Play ↗"
     }
   }
 }
