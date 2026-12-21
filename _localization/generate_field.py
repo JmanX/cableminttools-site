@@ -13,14 +13,14 @@ def once(old,new):
  global src
  assert src.count(old)==1,(old,src.count(old))
  src=src.replace(old,new,1)
-if '/field-tools/calculator-language.js?v=1' not in src:
+if '/field-tools/calculator-language.js?v=2' not in src:
  once('</head>','<link rel="stylesheet" href="/site-language.css?v=4">\n</head>')
  once('<script>\nconst ', '<script>\nconst ') if False else None
  # Place script after the body is constructed, before application code starts.
  once('<script>\n', '<script>\n') if False else None
  m=re.search(r'<script>\s*\n', src[src.index('</footer>'):]); assert m
  at=src.index('</footer>')+m.start()
- src=src[:at]+'<script src="/field-tools/calculator-language.js?v=1"></script>\n'+src[at:]
+ src=src[:at]+'<script src="/field-tools/calculator-language.js?v=2"></script>\n'+src[at:]
  # If a localization script cannot load, the original functionality remains.
  once("function setMetrics(id,vals){const metrics=$(id).querySelectorAll('.metric strong');vals.forEach((v,i)=>{if(metrics[i])metrics[i].innerHTML=v})}",
  """function calcT(s){return window.CableMintCalculatorLanguage?.translate(s)||s}
@@ -47,7 +47,7 @@ else:
  dest=out/p;dest.parent.mkdir(parents=True,exist_ok=True);dest.write_text(src)
 # Catalog is emitted as a standalone script; no network translation requests,
 # no user-entered text is passed to the dictionary and no stored values are changed.
-maps={k:{**{key:v[k] for key,v in C['attributes'].items() if k in v and (key in src or key in ('TB/day','days','hours'))}, **{key:v[k] for key,v in C[p].items()}} for k in ('es','pt-BR','fr')}
+maps={k:{**{key:v[k] for key,v in C['attributes'].items() if k in v}, **{key:v[k] for key,v in C[p].items()}} for k in ('es','pt-BR','fr')}
 # Cross-page translation keys for offer and shared labels.
 for k in maps:
  for page in ('index.html','company-plan/index.html','poe-budget-calculator/index.html','cctv-storage-calculator/index.html'):
@@ -58,13 +58,17 @@ js="""(() => {
 const dictionaries = DICTIONARIES;
 const params = new URLSearchParams(location.search);
 const requested = params.get('lang');
-const code = Object.hasOwn(dictionaries, requested || '') ? requested : 'en';
+let stored=null;try{stored=localStorage.getItem('cm_site_locale')}catch{}
+const selected=requested!==null ? requested : stored;
+const code = Object.hasOwn(dictionaries,selected || '') ? selected : 'en';
+try{localStorage.setItem('cm_site_locale',code)}catch{}
+document.documentElement.lang=code;
 const dict = dictionaries[code] || {};
 const translate = s => Object.hasOwn(dict,s) ? dict[s] : s;
 const introductions = {
- es: 'Las calculadoras están en español. El inicio de sesión, los espacios de trabajo y los informes guardados siguen en inglés.',
- 'pt-BR': 'As calculadoras estão em português. Login, espaços de trabalho e relatórios salvos continuam em inglês.',
- fr: 'Les calculatrices sont en français. La connexion, les espaces de travail et les rapports enregistrés restent en anglais.'
+ es: 'Las calculadoras, la cuenta y el espacio personal están disponibles en español. Algunos mensajes e informes PDF siguen en inglés.',
+ 'pt-BR': 'Calculadoras, conta e espaço pessoal estão disponíveis em português. Algumas mensagens e relatórios PDF continuam em inglês.',
+ fr: 'Calculatrices, compte et espace personnel sont disponibles en français. Certains messages et rapports PDF restent en anglais.'
 };
 const names = {'en':'English','es':'Español','pt-BR':'Português (Brasil)','fr':'Français'};
 const prefixes = {'en':'','es':'es/','pt-BR':'pt-br/','fr':'fr/'};
@@ -79,6 +83,7 @@ function textNode(n) {
 }
 function staticText(el){
  if(!el || code==='en') return;
+ for(const o of el.querySelectorAll('option:not([value])'))o.value=o.value;
  const walker=document.createTreeWalker(el,NodeFilter.SHOW_TEXT);
  let n;while(n=walker.nextNode())textNode(n);
  for(const x of [el,...el.querySelectorAll('*')])for(const a of ['aria-label','placeholder','title','label']){
@@ -108,7 +113,17 @@ const nav=document.createElement('nav');nav.className='cm-languages';
 nav.setAttribute('aria-label',({en:'Language',es:'Idioma','pt-BR':'Idioma',fr:'Langue'})[code]);
 for(const [k,v] of Object.entries(names)){
  const a=document.createElement('a');
- a.lang=k;a.textContent=v;a.href='/field-tools/'+(k==='en'?'':'?lang='+encodeURIComponent(k))+'#calculators';
+ a.lang=k;a.textContent=v;
+ const target=()=>{
+  const u=new URL('/field-tools/',location.origin);u.searchParams.set('lang',k);
+  const p=new URLSearchParams(location.search);
+  for(const key of ['auth','return','tool'])if(p.has(key))u.searchParams.set(key,p.get(key));
+  const hash=location.hash;
+  if(/^#(?:workspace(?:-(?:devices|capture|gaps|projects))?|calculators|[a-zA-Z][a-zA-Z0-9-]{0,35})$/.test(hash))u.hash=hash;
+  else u.hash=document.body.dataset.fieldView==='workspace'?'workspace':'calculators';
+  return u.pathname+u.search+u.hash;
+ };
+ a.href=target();a.addEventListener('click',()=>{a.href=target()});
  if(k===code)a.setAttribute('aria-current','page');
  nav.append(a);
 }
@@ -116,10 +131,16 @@ document.body.prepend(nav);
 if(code==='en')return;
 mode.lang=code;
 staticText(mode);
+for(const el of ['accountBar','workspaceMode'].map(id=>document.getElementById(id)))staticText(el);
+staticText(document.querySelector('.viewtoggle'));
+staticText(document.querySelector('header'));
+staticText(document.querySelector('footer'));
+const brand=document.querySelector('header a.brand');if(brand)brand.href='/'+prefixes[code];
+const upgrade=document.getElementById('upgradeBtn');if(upgrade)upgrade.href='/'+prefixes[code]+'pricing/';
 const calcTab=document.getElementById('calculatorsViewBtn');
-calcTab.lang=code;staticText(calcTab);
+calcTab.lang=code;
 const home=document.querySelector('header a.home');
-if(home){home.href='/'+prefixes[code];home.lang=code;staticText(home);}
+if(home){home.href='/'+prefixes[code];home.lang=code;}
 for(const a of mode.querySelectorAll('a[href]')){
  const u=new URL(a.href,location.origin);
  if(u.origin===location.origin && ['/device-capture/','/company-plan/'].includes(u.pathname))a.href='/'+prefixes[code]+u.pathname.slice(1)+u.hash;

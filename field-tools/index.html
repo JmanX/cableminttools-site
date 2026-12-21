@@ -307,6 +307,9 @@ body[data-field-view="calculators"] .viewbtn[data-view="calculators"].active {ba
   .calculator-resource + .calculator-resource {border-left:0;border-top:1px solid #dce7df}
 }
 
+html:not([lang="en"]) .passwordwrap input{padding-right:106px}
+html:not([lang="en"]) .accountactions{min-width:0}
+html:not([lang="en"]) :is(.accountactions button,.accountactions a,.workspaceactions button,.viewbtn){overflow-wrap:anywhere;white-space:normal}
 </style>
 <link rel="stylesheet" href="/cablemint-actions.css?v=20261221-mint-1">
 <link rel="stylesheet" href="/site-language.css?v=4">
@@ -651,7 +654,7 @@ body[data-field-view="calculators"] .viewbtn[data-view="calculators"].active {ba
 
 </div></main>
 <footer><div class="wrap">CableMint Field Tools<span class="footer-calculators"> · Calculations are planning aids, not engineering approval.</span></div></footer>
-<script src="/field-tools/calculator-language.js?v=1"></script>
+<script src="/field-tools/calculator-language.js?v=2"></script>
 <script>
 const $=id=>document.getElementById(id);
 const SUPABASE_URL='https://kgbrhdjbeosljpwghxte.supabase.co';
@@ -696,7 +699,7 @@ async function refreshAccount(){
   currentIsPro=false;
   const meta=$('accountMeta'),chip=$('proChip'),toggle=$('accountToggle'),out=$('signOutBtn'),upgrade=$('upgradeBtn');
   if(!user){
-    meta.textContent='Not signed in · Free access';
+    meta.textContent=calcT("Not signed in · Free access");
     chip.innerHTML='';
     toggle.style.display='';
     out.style.display='none';
@@ -705,7 +708,7 @@ async function refreshAccount(){
     await Promise.all([renderSaved(),refreshGapList()]);
     return;
   }
-  meta.textContent=user.email+' · Checking subscription…';
+  meta.textContent=user.email+' · '+calcT("Checking subscription\u2026");
   toggle.style.display='none'; out.style.display='';
   // Dodo is the single source of truth for Pro entitlement.
   const {data:dodoSubs}=await sb.from('dodo_subscriptions')
@@ -715,11 +718,11 @@ async function refreshAccount(){
     .limit(1);
   if(dodoSubs&&dodoSubs.length) currentIsPro=true;
   if(currentIsPro){
-    meta.textContent=user.email+' · Pro subscription active';
+    meta.textContent=user.email+' · '+calcT("Pro subscription active");
     chip.innerHTML='<span class="prochip">PRO</span>';
     upgrade.style.display='none';
   }else{
-    meta.textContent=user.email+' · Free access';
+    meta.textContent=user.email+' · '+calcT("Free access");
     chip.innerHTML='';
     upgrade.style.display='';
   }
@@ -732,7 +735,7 @@ function reviewReturnTarget(){
  try{
   const url=new URL(raw,window.location.origin);
   // Return only to the same-origin Pricing page after a subscription sign-in.
-  if(url.origin===window.location.origin&&url.pathname==='/pricing/'&&!url.search&&!url.hash&&!url.username&&!url.password)return '/pricing/';
+  if(url.origin===window.location.origin&&['/pricing/','/es/pricing/','/pt-br/pricing/','/fr/pricing/'].includes(url.pathname)&&!url.search&&!url.hash&&!url.username&&!url.password)return url.pathname;
   const allowed=['documentation','combo','estimate','changeOrder','cableDevice','cctvSurvey','networkRack','fiberOptic','accessControl'];
   if(url.origin===window.location.origin&&url.pathname==='/store/'&&allowed.includes(url.searchParams.get('review'))&&![...url.searchParams.keys()].some(k=>k!=='review'))return url.pathname+url.search;
  }catch(e){}
@@ -745,8 +748,8 @@ function bindPasswordToggle(field, control, label) {
   $(control).addEventListener('click', () => {
     const input = $(field), button = $(control), visible = input.type === 'password';
     input.type = visible ? 'text' : 'password';
-    button.textContent = visible ? 'Hide' : 'Show';
-    button.setAttribute('aria-label', (visible ? 'Hide ' : 'Show ') + label);
+    button.textContent = calcT(visible ? 'Hide' : 'Show');
+    button.setAttribute('aria-label', calcT((visible ? 'Hide ' : 'Show ') + label));
     button.setAttribute('aria-pressed', String(visible));
   });
 }
@@ -779,8 +782,8 @@ function showAuth(mode = 'login') {
   $('forgotPasswordBtn').hidden = signup;
   $('signUpBtn').type = signup ? 'submit' : 'button';
   $('signInBtn').type = signup ? 'button' : 'submit';
-  $('signUpBtn').textContent = signup ? 'Create Account' : 'Create an account';
-  $('signInBtn').textContent = signup ? 'Back to Sign In' : 'Sign In';
+  $('signUpBtn').textContent = signup ? calcT("Create Account") : calcT("Create an account");
+  $('signInBtn').textContent = signup ? calcT("Back to Sign In") : calcT('Sign In');
   $('authMsg').textContent = '';
   $('authPassword').value = '';
   $('signUpPassword').value = '';
@@ -817,18 +820,18 @@ $('resetRequestForm').addEventListener('submit', async event => {
   const button = $('resetRequestSubmit'), email = $('resetRequestEmail').value.trim();
   if (button.disabled || !email) return;
   button.disabled = true;
-  $('resetRequestMsg').textContent = 'Requesting a reset email…';
+  $('resetRequestMsg').textContent = calcT("Requesting a reset email…");
   try {
     const {error} = await sb.auth.resetPasswordForEmail(email, {redirectTo:authOrigin + '/android/recover/'});
-    $('resetRequestMsg').textContent = error ? authError(error, 'Could not request a reset link. Please try again.') :
-      'If this account exists, a reset link has been sent. Check your inbox and spam folder.';
+    $('resetRequestMsg').textContent = error ? authError(error, calcT("Could not request a reset link. Please try again.")) :
+      calcT("If this account exists, a reset link has been sent. Check your inbox and spam folder.");
   } catch {
-    $('resetRequestMsg').textContent = 'Could not request a reset link. Check your connection and try again.';
+    $('resetRequestMsg').textContent = calcT("Could not request a reset link. Check your connection and try again.");
   } finally { button.disabled = false; }
 });
 
 function authError(error, fallback) {
-  return error?.status === 429 ? 'Too many requests. Wait before trying again.' : fallback;
+  return error?.status === 429 ? calcT("Too many requests. Wait before trying again.") : fallback;
 }
 
 $('authForm').addEventListener('submit', async event => {
@@ -839,9 +842,9 @@ $('authForm').addEventListener('submit', async event => {
   const email = $('authEmail').value.trim(), password = field.value;
   if (button.disabled || !email) return;
   const problem = signup ? newPasswordProblem(password) : !password ? 'Enter your password.' : null;
-  if (problem) { $('authMsg').textContent = problem; return; }
+  if (problem) { $('authMsg').textContent = calcT(problem); return; }
   button.disabled = true;
-  $('authMsg').textContent = signup ? 'Creating account…' : 'Signing in…';
+  $('authMsg').textContent = signup ? calcT("Creating account…") : calcT("Signing in…");
   try {
     await credentialPreferences?.prepareSignIn(!signup && $('field-remember-me').checked);
     const {data,error} = signup ? await sb.auth.signUp({email,password,options:{emailRedirectTo:authOrigin + '/field-tools/'}}) :
@@ -852,18 +855,18 @@ $('authForm').addEventListener('submit', async event => {
         await credentialPreferences?.rememberEmail(data.session.user.email, $('field-remember-email').checked);
         if ($('field-save-password').checked) await credentialTools?.saveWithManager(email, password);
       }
-      $('authMsg').textContent = 'Signed in.';
+      $('authMsg').textContent = calcT("Signed in.");
       $('authForm').classList.remove('show');
       const destination = reviewReturnTarget();
       if (destination) window.location.assign(destination);
       else await refreshAccount();
     } else if (signup && !error) {
-      $('authMsg').textContent = 'Check your email to confirm your account, then sign in.';
+      $('authMsg').textContent = calcT("Check your email to confirm your account, then sign in.");
     } else {
-      $('authMsg').textContent = authError(error, signup ? 'Could not create the account. Check your email and password requirements.' :
-        'Could not sign in. Check your email and password.');
+      $('authMsg').textContent = authError(error, signup ? calcT("Could not create the account. Check your email and password requirements.") :
+        calcT("Could not sign in. Check your email and password."));
     }
-  } catch { $('authMsg').textContent = 'Could not make the request. Check your connection and try again.'; }
+  } catch { $('authMsg').textContent = calcT("Could not make the request. Check your connection and try again."); }
   finally {
     credentialPreferences?.cancelSignIn();
     field.value = '';
@@ -886,20 +889,20 @@ $('passwordChangeForm').addEventListener('submit', async event => {
   if (button.disabled || !userId) return;
   const currentPassword = $('currentPassword').value, password = $('nextPassword').value;
   const problem = newPasswordProblem(password);
-  if (problem) { $('accountSecurityMsg').textContent = problem; return; }
+  if (problem) { $('accountSecurityMsg').textContent = calcT(problem); return; }
   button.disabled = true;
-  $('accountSecurityMsg').textContent = 'Updating password…';
+  $('accountSecurityMsg').textContent = calcT("Updating password…");
   try {
     const {data:sessionData,error:sessionError} = await sb.auth.getSession();
     if (sessionError || sessionData.session?.user?.id !== userId) {
-      $('accountSecurityMsg').textContent = 'The account changed. Sign in again to change your password.';
+      $('accountSecurityMsg').textContent = calcT("The account changed. Sign in again to change your password.");
       return;
     }
     const {data,error} = await sb.auth.updateUser({password,current_password:currentPassword});
-    $('accountSecurityMsg').textContent = !error && data.user?.id === userId ? 'Password changed.' :
-      error?.code === 'reauthentication_needed' ? 'Sign out and sign in again before changing your password.' :
-      authError(error, 'Could not change the password. Check your current password and the new password requirements.');
-  } catch { $('accountSecurityMsg').textContent = 'Could not change the password. Check your connection and try again.'; }
+    $('accountSecurityMsg').textContent = !error && data.user?.id === userId ? calcT("Password changed.") :
+      error?.code === 'reauthentication_needed' ? calcT("Sign out and sign in again before changing your password.") :
+      authError(error, calcT("Could not change the password. Check your current password and the new password requirements."));
+  } catch { $('accountSecurityMsg').textContent = calcT("Could not change the password. Check your connection and try again."); }
   finally { button.disabled = false; $('passwordChangeForm').reset(); }
 });
 
@@ -937,8 +940,8 @@ else if (requestedAuthView === 'login' || requestedAuthView === 'signup') {
 
 function refreshWorkspaceProjectLabel(){
   const raw=$('projectName')?$('projectName').value.trim():'';
-  if($('workspaceProjectName'))$('workspaceProjectName').textContent=raw||'No project selected';
-  if($('workspaceProjectHint'))$('workspaceProjectHint').textContent=raw?'Devices, Gaps, saved calculations and reports are tied to this project.':'Choose a project or enter a site name.';
+  if($('workspaceProjectName'))$('workspaceProjectName').textContent=raw||calcT("No project selected");
+  if($('workspaceProjectHint'))$('workspaceProjectHint').textContent=raw?calcT("Devices, Gaps, saved calculations and reports are tied to this project."):calcT("Choose a project or enter a site name.");
   document.querySelectorAll('.workspace-project-choice').forEach(button=>{
     if(button.dataset.projectName===raw)button.setAttribute('aria-current','true');
     else button.removeAttribute('aria-current');
@@ -950,7 +953,7 @@ let workspaceProjectRefresh=0;
 let workspaceOverviewIdentity=null;
 function showWorkspaceOverview(projects, counts=null, message=''){
   const pro=!!(currentUser&&currentIsPro);
-  $('workspacePlan').textContent=pro?'Personal Pro':currentUser?'Free access · local saves':'Free access · sign in for Pro';
+  $('workspacePlan').textContent=pro?'Personal Pro':currentUser?calcT("Free access · local saves"):calcT("Free access · sign in for Pro");
   $('workspaceNewProject').disabled=!pro;
   $('workspaceCountProjects').textContent=projects?String(projects.length):'—';
   $('workspaceCountDevices').textContent=pro&&counts?String(counts.devices):'—';
@@ -960,7 +963,7 @@ function showWorkspaceOverview(projects, counts=null, message=''){
   if(!projects||!projects.length){
     const note=document.createElement('span');
     note.className='note';
-    note.textContent=message||(pro?'No projects yet. Create your first project.':'Saved local projects appear here.');
+    note.textContent=calcT(message)||(pro?calcT("No projects yet. Create your first project."):calcT("Saved local projects appear here."));
     list.append(note);
   }else{
     for(const project of projects){
@@ -970,7 +973,7 @@ function showWorkspaceOverview(projects, counts=null, message=''){
       button.dataset.projectName=project.name;
       button.textContent=project.name;
       const detail=document.createElement('small');
-      detail.textContent=pro?(project.devices+' devices · '+project.gaps+' gaps'):'Saved on this device';
+      detail.textContent=pro?(project.devices+' '+calcT('devices')+' · '+project.gaps+' '+calcT('gaps')):calcT("Saved on this device");
       button.append(detail);
       button.addEventListener('click',()=>{
         $('projectName').value=project.name;
@@ -1217,7 +1220,7 @@ function normalizeMac(value){
   return hex.match(/.{2}/g).join(':');
 }
 function validMac(value){return /^[0-9A-F]{2}(:[0-9A-F]{2}){5}$/.test(normalizeMac(value))}
-const INVALID_MAC_MESSAGE='Invalid MAC address — not saved. Use only 0–9 and A–F (example: 02:11:22:33:44:55). Correct the MAC, or leave it blank if you entered a serial number.';
+const INVALID_MAC_MESSAGE=calcT('Invalid MAC address — not saved. Use only 0–9 and A–F (example: 02:11:22:33:44:55). Correct the MAC, or leave it blank if you entered a serial number.');
 function showInvalidMac(fieldId,statusId){
   const field=$(fieldId),status=$(statusId);
   field.setAttribute('aria-invalid','true');
@@ -1263,11 +1266,11 @@ function loadCaptureDefaults(){
 function refreshCaptureAccess(){
   if(!$('captureAccess'))return;
   if(currentIsPro&&currentUser){
-    $('captureAccess').textContent='Pro active · Cloud device records';
+    $('captureAccess').textContent=calcT("Pro active · Cloud device records");
     $('scanDeviceBtn').disabled=false;
     $('saveDeviceBtn').disabled=false;
   }else{
-    $('captureAccess').textContent=currentUser?'CableMint Pro required':'Sign in with CableMint Pro to capture devices.';
+    $('captureAccess').textContent=currentUser?calcT("CableMint Pro required"):calcT("Sign in with CableMint Pro to capture devices.");
     $('scanDeviceBtn').disabled=true;
     $('saveDeviceBtn').disabled=true;
   }
@@ -1629,7 +1632,7 @@ function renderScanCandidates(codes,ocrTexts){
     const x=items[parseInt(btn.dataset.candidate,10)];
     if(x.type==='mac')$('capMac').value=normalizeMac(x.value);
     else $('capSerial').value=x.value;
-    $('scanStatus').textContent='Candidate selected. Verify the value against the label before saving.';
+    $('scanStatus').textContent=calcT("Candidate selected. Verify the value against the label before saving.");
   }));
 }
 
@@ -1642,13 +1645,13 @@ async function processDevicePhoto(file){
     $('candidateChips').innerHTML='';
     $('capMac').value='';
     $('capSerial').value='';
-    $('scanStatus').textContent='Preparing image…';
+    $('scanStatus').textContent=calcT("Preparing image…");
 
     const base=await fileToCanvas(file);
     const enhanced=enhancedCanvas(base);
     const thresholded=thresholdCanvas(base);
 
-    $('scanStatus').textContent='Scanning barcodes for candidates…';
+    $('scanStatus').textContent=calcT("Scanning barcodes for candidates…");
     let codes=await scanQuaggaRegions(base);
     const nativeCodes=await scanBarcodesFromCanvas(base);
     codes=[...new Set([...codes,...nativeCodes].map(x=>String(x||'').trim()).filter(Boolean))];
@@ -1690,26 +1693,26 @@ async function processDevicePhoto(file){
     renderScanCandidates(codes,ocrTexts);
 
     if(mac){
-      $('scanStatus').textContent='Printed MAC label detected. Verify it against the device, then save.';
+      $('scanStatus').textContent=calcT("Printed MAC label detected. Verify it against the device, then save.");
       $('capMac').focus();
     }else if(serial){
-      $('scanStatus').textContent='Serial detected, but CableMint did not find a high-confidence printed MAC. Check the candidate buttons or rescan closer to the MAC line.';
+      $('scanStatus').textContent=calcT("Serial detected, but CableMint did not find a high-confidence printed MAC. Check the candidate buttons or rescan closer to the MAC line.");
       $('capMac').focus();
     }else if(ocrWorked){
-      $('scanStatus').textContent='No high-confidence printed MAC was found. CableMint will not guess. Check the candidate buttons or rescan with the MAC line filling more of the frame.';
+      $('scanStatus').textContent=calcT("No high-confidence printed MAC was found. CableMint will not guess. Check the candidate buttons or rescan with the MAC line filling more of the frame.");
     }else{
-      $('scanStatus').textContent='Could not read the printed label. CableMint will not guess a MAC from an unrelated barcode.';
+      $('scanStatus').textContent=calcT("Could not read the printed label. CableMint will not guess a MAC from an unrelated barcode.");
     }
   }catch(e){
     console.error('Device label scan failed',e);
-    $('scanStatus').textContent='The scanner hit an error on this image. Please retake the photo and try again.';
+    $('scanStatus').textContent=calcT("The scanner hit an error on this image. Please retake the photo and try again.");
   }finally{
     $('devicePhoto').value='';
     file=null;
   }
 }
 $('scanDeviceBtn').addEventListener('click',()=>{
-  if(!currentUser||!currentIsPro)return alert('Device Capture requires CableMint Pro.');
+  if(!currentUser||!currentIsPro)return alert(calcT("Device Capture requires CableMint Pro."));
   $('devicePhoto').click();
 });
 $('devicePhoto').addEventListener('change',e=>processDevicePhoto(e.target.files&&e.target.files[0]));
@@ -1731,14 +1734,14 @@ function clearPerDeviceFields(advance=false){
 $('clearDeviceBtn').addEventListener('click',()=>clearPerDeviceFields(false));
 $('saveDeviceBtn').addEventListener('click',saveCapturedDevice);
 async function saveCapturedDevice(){
-  if(!currentUser||!currentIsPro)return alert('Device Capture requires CableMint Pro.');
+  if(!currentUser||!currentIsPro)return alert(calcT("Device Capture requires CableMint Pro."));
   const macRaw=$('capMac').value.trim();
   const mac=macRaw?normalizeMac(macRaw):'';
   const serial=$('capSerial').value.trim();
   if(macRaw&&!validMac(mac))return showInvalidMac('capMac','deviceSaveStatus');
-  if(!mac&&!serial)return alert('Scan or enter at least a MAC address or serial number before saving.');
+  if(!mac&&!serial)return alert(calcT("Scan or enter at least a MAC address or serial number before saving."));
   const projectName=localProjectKey($('projectName').value);
-  $('deviceSaveStatus').textContent='Checking for duplicates…';
+  $('deviceSaveStatus').textContent=calcT("Checking for duplicates…");
   try{
     const proj=await ensureCaptureProject();
     if(mac){
@@ -1757,7 +1760,7 @@ async function saveCapturedDevice(){
         return alert('Duplicate serial: '+serial+' is already saved in this project'+(existingSerial.unit_location?' at '+existingSerial.unit_location:'')+'.');
       }
     }
-    $('deviceSaveStatus').textContent='Saving verified device…';
+    $('deviceSaveStatus').textContent=calcT("Saving verified device…");
     const payload={
       project_id:proj.id,user_id:currentUser.id,
       building:$('capBuilding').value.trim(),
@@ -1777,20 +1780,20 @@ async function saveCapturedDevice(){
     };
     const {error}=await sb.from('field_devices').insert(payload);
     if(error){
-      if(error.code==='23505')return alert('That MAC address is already saved in this project.');
+      if(error.code==='23505')return alert(calcT("That MAC address is already saved in this project."));
       throw error;
     }
     await sb.from('field_projects').update({updated_at:new Date().toISOString()}).eq('id',proj.id).eq('user_id',currentUser.id);
     saveCaptureDefaults();
-    $('deviceSaveStatus').textContent='Saved '+(mac||serial)+'. Ready for the next device.';
+    $('deviceSaveStatus').textContent=calcT('Saved {value}. Ready for the next device.').replace('{value}',()=>mac||serial);
     if(typeof gtag==='function')gtag('event','device_capture_save',{device_type:payload.device_type,has_serial:payload.serial_number?'yes':'no'});
     clearPerDeviceFields(true);
     await refreshDeviceList();
     await renderSaved();
   }catch(e){
     console.error(e);
-    $('deviceSaveStatus').textContent='Could not save device.';
-    alert('Could not save the device. Please try again.');
+    $('deviceSaveStatus').textContent=calcT("Could not save device.");
+    alert(calcT("Could not save the device. Please try again."));
   }
 }
 async function currentProjectForDevices(){
@@ -1803,15 +1806,15 @@ async function refreshDeviceList(){
   if(!$('deviceList'))return;
   const requestId=++deviceRefreshSeq;
   if(!currentUser||!currentIsPro){
-    $('deviceList').innerHTML='<span class="note">Device Capture is available with CableMint Pro.</span>';
+    $('deviceList').innerHTML='<span class="note">'+escapeHtml(calcT("Device Capture is available with CableMint Pro."))+'</span>';
     return;
   }
-  $('deviceList').innerHTML='<span class="note">Loading devices…</span>';
+  $('deviceList').innerHTML='<span class="note">'+escapeHtml(calcT("Loading devices…"))+'</span>';
   try{
     const proj=await currentProjectForDevices();
     if(requestId!==deviceRefreshSeq)return;
     if(!proj){
-      $('deviceList').innerHTML='<span class="note">No devices saved for this project yet.</span>';
+      $('deviceList').innerHTML='<span class="note">'+escapeHtml(calcT("No devices saved for this project yet."))+'</span>';
       return;
     }
     const {data,error}=await sb.from('field_devices')
@@ -1823,20 +1826,20 @@ async function refreshDeviceList(){
     if(!data||!data.length){
       currentDeviceRows={};
       closeDeviceEdit();
-      $('deviceList').innerHTML='<span class="note">No devices saved for this project yet.</span>';
+      $('deviceList').innerHTML='<span class="note">'+escapeHtml(calcT("No devices saved for this project yet."))+'</span>';
       return;
     }
     currentDeviceRows=Object.fromEntries(data.map(d=>[d.id,d]));
     $('deviceList').innerHTML=data.map(d=>
-      '<div class="devicerow"><div><strong>'+escapeHtml(d.device_type)+'</strong><br><small>'+escapeHtml([d.building,d.floor_area,d.unit_location].filter(Boolean).join(' · ')||'No location')+'</small></div>'+
+      '<div class="devicerow"><div><strong>'+escapeHtml(d.device_type)+'</strong><br><small>'+escapeHtml([d.building,d.floor_area,d.unit_location].filter(Boolean).join(' · ')||calcT('No location'))+'</small></div>'+
       '<div class="mac">'+escapeHtml(d.mac_address)+'</div>'+
       '<div class="deviceextra"><small>'+escapeHtml([d.manufacturer,d.model,d.serial_number?'S/N '+d.serial_number:''].filter(Boolean).join(' · '))+'</small></div>'+
-      '<div class="devicecontrols"><button class="editdev" type="button" onclick="editCapturedDevice(\''+d.id+'\')">Edit</button><button class="del" type="button" onclick="deleteCapturedDevice(\''+d.id+'\')">Delete</button></div></div>'
+      '<div class="devicecontrols"><button class="editdev" type="button" onclick="editCapturedDevice(\''+d.id+'\')">'+escapeHtml(calcT("Edit"))+'</button><button class="del" type="button" onclick="deleteCapturedDevice(\''+d.id+'\')">'+escapeHtml(calcT("Delete"))+'</button></div></div>'
     ).join('');
   }catch(e){
     if(requestId!==deviceRefreshSeq)return;
     console.error(e);
-    $('deviceList').innerHTML='<span class="note">Could not load captured devices.</span>';
+    $('deviceList').innerHTML='<span class="note">'+escapeHtml(calcT("Could not load captured devices."))+'</span>';
   }
 }
 async function refreshGapList(){
@@ -1844,17 +1847,17 @@ async function refreshGapList(){
   const requestId=++gapRefreshSeq;
   const list=$('gapList'),summary=$('gapSummary');
   if(!currentUser||!currentIsPro){
-    list.innerHTML='<span class="note">Gap / Punch List is available with CableMint Pro.</span>';
+    list.innerHTML='<span class="note">'+escapeHtml(calcT("Gap / Punch List is available with CableMint Pro."))+'</span>';
     summary.textContent='';
     return;
   }
-  list.innerHTML='<span class="note">Loading Gaps…</span>';
+  list.innerHTML='<span class="note">'+escapeHtml(calcT("Loading Gaps…"))+'</span>';
   summary.textContent='';
   try{
     const proj=await currentProjectForDevices();
     if(requestId!==gapRefreshSeq)return;
     if(!proj){
-      list.innerHTML='<span class="note">No Gap / Punch List items saved for this project yet.</span>';
+      list.innerHTML='<span class="note">'+escapeHtml(calcT("No Gap / Punch List items saved for this project yet."))+'</span>';
       return;
     }
     const {data:gaps,error:gErr}=await sb.from('field_gaps')
@@ -1866,10 +1869,10 @@ async function refreshGapList(){
     const all=gaps||[];
     const openCount=all.filter(g=>g.status==='open').length;
     const resolvedCount=all.filter(g=>g.status==='resolved').length;
-    summary.textContent=all.length+' total · '+openCount+' open · '+resolvedCount+' resolved';
+    summary.textContent=all.length+' '+calcT('total')+' · '+openCount+' '+calcT('open')+' · '+resolvedCount+' '+calcT('resolved');
     const visible=currentGapFilter==='all'?all:all.filter(g=>g.status===currentGapFilter);
     if(!visible.length){
-      list.innerHTML='<span class="note">'+(all.length?'No '+escapeHtml(currentGapFilter)+' Gaps for this project.':'No Gap / Punch List items saved for this project yet.')+'</span>';
+      list.innerHTML='<span class="note">'+(all.length?escapeHtml(calcT(currentGapFilter==='open'?'No open Gaps for this project.':'No resolved Gaps for this project.')):'No Gap / Punch List items saved for this project yet.')+'</span>';
       return;
     }
     const ids=visible.map(g=>g.id);
@@ -1887,16 +1890,16 @@ async function refreshGapList(){
     }));
     if(requestId!==gapRefreshSeq)return;
     list.innerHTML=visible.map(g=>{
-      const loc=[g.building,g.floor_area,g.unit_location].filter(Boolean).join(' · ')||'No location';
+      const loc=[g.building,g.floor_area,g.unit_location].filter(Boolean).join(' · ')||calcT('No location');
       const gapFiles=byGap[g.id]||[];
-      const photos=gapFiles.map(file=>signed[file.id]?'<a href="'+escapeHtml(signed[file.id])+'" target="_blank" rel="noopener noreferrer"><img class="gapphoto" src="'+escapeHtml(signed[file.id])+'" alt="Gap photo evidence"></a>':'').join('');
-      const fileNote=!gapFiles.length&&g.photo_count?'<div class="gapfilemsg">Photo evidence is not available in cloud storage yet.</div>':'';
-      return '<div class="gaprow"><div class="gaptop"><div><div class="gaplocation">'+escapeHtml(loc)+'</div><div class="gapmeta">'+escapeHtml(g.category)+' · '+new Date(g.created_at).toLocaleString()+'</div></div><span class="gapstatus '+escapeHtml(g.status)+'">'+escapeHtml(g.status)+'</span></div><div class="gapdesc">'+escapeHtml(g.description)+'</div>'+(photos?'<div class="gapphotos">'+photos+'</div>':'')+fileNote+'</div>';
+      const photos=gapFiles.map(file=>signed[file.id]?'<a href="'+escapeHtml(signed[file.id])+'" target="_blank" rel="noopener noreferrer"><img class="gapphoto" src="'+escapeHtml(signed[file.id])+'" alt="'+escapeHtml(calcT("Gap photo evidence"))+'"></a>':'').join('');
+      const fileNote=!gapFiles.length&&g.photo_count?'<div class="gapfilemsg">'+escapeHtml(calcT("Photo evidence is not available in cloud storage yet."))+'</div>':'';
+      return '<div class="gaprow"><div class="gaptop"><div><div class="gaplocation">'+escapeHtml(loc)+'</div><div class="gapmeta">'+escapeHtml(g.category)+' · '+new Date(g.created_at).toLocaleString()+'</div></div><span class="gapstatus '+escapeHtml(g.status)+'">'+escapeHtml(calcT(g.status==='open'?'Open':g.status==='resolved'?'Resolved':g.status))+'</span></div><div class="gapdesc">'+escapeHtml(g.description)+'</div>'+(photos?'<div class="gapphotos">'+photos+'</div>':'')+fileNote+'</div>';
     }).join('');
   }catch(e){
     if(requestId!==gapRefreshSeq)return;
     console.error(e);
-    list.innerHTML='<span class="note">Could not load Gap / Punch List items.</span>';
+    list.innerHTML='<span class="note">'+escapeHtml(calcT("Could not load Gap / Punch List items."))+'</span>';
     summary.textContent='';
   }
 }
@@ -1948,20 +1951,20 @@ async function saveDeviceEdit(){
   const mac=macRaw?normalizeMacCandidate(macRaw):'';
   const serial=$('editSerial').value.trim();
   if(macRaw&&!mac)return showInvalidMac('editMac','deviceEditStatus');
-  if(!mac&&!serial)return alert('Enter at least a MAC address or serial number.');
+  if(!mac&&!serial)return alert(calcT("Enter at least a MAC address or serial number."));
   const saveBtn=$('saveDeviceEditBtn');
   saveBtn.disabled=true;
-  $('deviceEditStatus').textContent='Saving…';
+  $('deviceEditStatus').textContent=calcT("Saving…");
   try{
     if(mac){
       const {data:dupMac,error:dupMacErr}=await sb.from('field_devices').select('id').eq('project_id',projectId).eq('user_id',currentUser.id).eq('mac_address',mac).neq('id',id).maybeSingle();
       if(dupMacErr)throw dupMacErr;
-      if(dupMac)return alert('That MAC address is already saved in this project.');
+      if(dupMac)return alert(calcT("That MAC address is already saved in this project."));
     }
     if(serial){
       const {data:dupSerial,error:dupSerialErr}=await sb.from('field_devices').select('id').eq('project_id',projectId).eq('user_id',currentUser.id).ilike('serial_number',serial).neq('id',id).maybeSingle();
       if(dupSerialErr)throw dupSerialErr;
-      if(dupSerial)return alert('That serial number is already saved in this project.');
+      if(dupSerial)return alert(calcT("That serial number is already saved in this project."));
     }
     const payload={
       building:$('editBuilding').value.trim(),
@@ -1982,13 +1985,13 @@ async function saveDeviceEdit(){
     const {error}=await sb.from('field_devices').update(payload).eq('id',id).eq('user_id',currentUser.id);
     if(error)throw error;
     await sb.from('field_projects').update({updated_at:new Date().toISOString()}).eq('id',projectId).eq('user_id',currentUser.id);
-    $('deviceEditStatus').textContent='Saved ✓';
+    $('deviceEditStatus').textContent=calcT("Saved ✓");
     await refreshDeviceList();
     await renderSaved();
     setTimeout(closeDeviceEdit,700);
   }catch(e){
     console.error(e);
-    $('deviceEditStatus').textContent='Could not save changes.';
+    $('deviceEditStatus').textContent=calcT("Could not save changes.");
   }finally{
     saveBtn.disabled=false;
   }
@@ -1997,9 +2000,9 @@ $('saveDeviceEditBtn').addEventListener('click',saveDeviceEdit);
 $('cancelDeviceEditBtn').addEventListener('click',closeDeviceEdit);
 async function deleteCapturedDevice(id){
   if(!currentUser||!currentIsPro)return;
-  if(!confirm('Delete this captured device from the project?'))return;
+  if(!confirm(calcT("Delete this captured device from the project?")))return;
   const {error}=await sb.from('field_devices').delete().eq('id',id).eq('user_id',currentUser.id);
-  if(error)return alert('Could not delete device.');
+  if(error)return alert(calcT("Could not delete device."));
   await refreshDeviceList();
   await renderSaved();
 }
@@ -2009,24 +2012,24 @@ async function createCloudProject(event){
   event.preventDefault();
   const status=$('createProjectMsg'),button=$('createProjectBtn'),input=$('newProjectName');
   if(!currentUser||!currentIsPro){
-    status.textContent='Sign in with a CableMint Pro account to create cloud projects.';
+    status.textContent=calcT("Sign in with a CableMint Pro account to create cloud projects.");
     return;
   }
   const projectName=input.value.trim().replace(/\s+/g,' ');
   if(!projectName||projectName.length>60){
-    status.textContent='Enter a project name between 1 and 60 characters.';
+    status.textContent=calcT("Enter a project name between 1 and 60 characters.");
     input.focus();
     return;
   }
   button.disabled=true;
-  status.textContent='Creating project…';
+  status.textContent=calcT("Creating project…");
   try{
     const userId=currentUser.id;
     const {data:existing,error:findError}=await sb.from('field_projects').select('id,name').eq('user_id',userId);
     if(findError)throw findError;
     const matching=(existing||[]).find(p=>p.name.trim().toLocaleLowerCase()===projectName.toLocaleLowerCase());
     if(matching){
-      status.textContent='That project already exists. Select it with Use Project below.';
+      status.textContent=calcT("That project already exists. Select it with Use Project below.");
       return;
     }
     const {data:created,error:createError}=await sb.from('field_projects')
@@ -2038,10 +2041,10 @@ async function createCloudProject(event){
     refreshWorkspaceProjectLabel();
     input.value='';
     await Promise.all([refreshDeviceList(),refreshGapList(),renderSaved()]);
-    status.textContent='Project "'+created.name+'" created and selected. You can now capture devices or create reports.';
+    status.textContent=calcT('Project "{name}" created and selected. You can now capture devices or create reports.').replace('{name}',()=>created.name);
   }catch(error){
     console.error('Could not create project:',error);
-    status.textContent='Could not create project. Check your connection and try again.';
+    status.textContent=calcT("Could not create project. Check your connection and try again.");
   }finally{
     button.disabled=!currentUser||!currentIsPro;
   }
@@ -2059,14 +2062,14 @@ async function renderSaved(){
   }
   $('newProjectName').disabled=!currentUser||!currentIsPro;
   $('createProjectBtn').disabled=!currentUser||!currentIsPro;
-  if(!currentIsPro||!currentUser)$('createProjectMsg').textContent='Sign in with a CableMint Pro account to create projects directly in the cloud.';
+  if(!currentIsPro||!currentUser)$('createProjectMsg').textContent=calcT("Sign in with a CableMint Pro account to create projects directly in the cloud.");
   const summary=$('projectsSummary');
   if(currentIsPro&&currentUser){
-    $('projectsSub').textContent='Pro: unlimited saved projects with cloud sync across your signed-in devices.';
+    $('projectsSub').textContent=calcT("Pro: unlimited saved projects with cloud sync across your signed-in devices.");
     const {data:projects,error:pErr}=await sb.from('field_projects').select('id,name,updated_at').eq('user_id',overviewUser).order('updated_at',{ascending:false});
     if(!overviewValid())return;
-    if(pErr){showWorkspaceOverview(null,null,'Could not load cloud projects.');$('savedList').innerHTML='<span class="note">Could not load cloud projects.</span>';summary.textContent='';return}
-    if(!projects||!projects.length){showWorkspaceOverview([],{devices:0,gaps:0});$('savedList').innerHTML='<span class="note">No projects yet. Enter a name in Create New Project above to get started.</span>';summary.textContent='0 projects';return}
+    if(pErr){showWorkspaceOverview(null,null,'Could not load cloud projects.');$('savedList').innerHTML='<span class="note">'+escapeHtml(calcT("Could not load cloud projects."))+'</span>';summary.textContent='';return}
+    if(!projects||!projects.length){showWorkspaceOverview([],{devices:0,gaps:0});$('savedList').innerHTML='<span class="note">'+escapeHtml(calcT("No projects yet. Enter a name in Create New Project above to get started."))+'</span>';summary.textContent=calcT('0 projects');return}
     const ids=projects.map(p=>p.id);
     let projectData;
     try{
@@ -2087,13 +2090,13 @@ async function renderSaved(){
       if(!overviewValid())return;
       console.error('Could not load project overview:',error);
       showWorkspaceOverview(null,null,'Could not load project totals.');
-      $('savedList').innerHTML='<span class="note">Could not load project records. Please refresh.</span>';
+      $('savedList').innerHTML='<span class="note">'+escapeHtml(calcT("Could not load project records. Please refresh."))+'</span>';
       summary.textContent='';
       return;
     }
     if(!overviewValid())return;
     const [{data:calcs,error:cErr},deviceCountPairs,gapCountPairs]=projectData;
-    if(cErr){showWorkspaceOverview(null,null,'Could not load project records.');$('savedList').innerHTML='<span class="note">Could not load cloud calculations.</span>';summary.textContent='';return}
+    if(cErr){showWorkspaceOverview(null,null,'Could not load project records.');$('savedList').innerHTML='<span class="note">'+escapeHtml(calcT("Could not load cloud calculations."))+'</span>';summary.textContent='';return}
     const byProject={};
     (calcs||[]).forEach(x=>{(byProject[x.project_id]||(byProject[x.project_id]=[])).push(x)});
     const deviceCounts=Object.fromEntries(deviceCountPairs);
@@ -2102,27 +2105,27 @@ async function renderSaved(){
     const totalDevices=Object.values(deviceCounts).reduce((sum,n)=>sum+n,0);
     const totalGaps=Object.values(gapCounts).reduce((sum,n)=>sum+n,0);
     showWorkspaceOverview(projects.map(p=>({name:p.name,devices:deviceCounts[p.id]||0,gaps:gapCounts[p.id]||0})),{devices:totalDevices,gaps:totalGaps});
-    summary.textContent=projects.length+' project'+(projects.length===1?'':'s')+' · '+totalDevices+' device'+(totalDevices===1?'':'s')+' · '+totalGaps+' gap'+(totalGaps===1?'':'s')+' · '+totalCalculations+' saved calculation'+(totalCalculations===1?'':'s');
+    summary.textContent=projects.length+' '+calcT(projects.length===1?'project':'projects')+' · '+totalDevices+' '+calcT(totalDevices===1?'device':'devices')+' · '+totalGaps+' '+calcT(totalGaps===1?'gap':'gaps')+' · '+totalCalculations+' '+calcT(totalCalculations===1?'saved calculation':'saved calculations');
     $('savedList').innerHTML='<div class="projectcards">'+projects.map(p=>{
       const rows=byProject[p.id]||[];
       const deviceCount=deviceCounts[p.id]||0;
       const gapCount=gapCounts[p.id]||0;
       const calcButton=rows.length
-        ? '<button class="calcbtn" type="button" data-count="'+rows.length+'" onclick="toggleProjectCalculations(this,event)">View Calculations ('+rows.length+')</button>'
-        : '<button class="calcbtn" type="button" disabled>No Calculations</button>';
-      return '<details class="projectcard" ontoggle="syncProjectCalcButton(this)"><summary><div><div class="projectname">'+escapeHtml(p.name)+'</div><div class="projectmeta">'+deviceCount+' device'+(deviceCount===1?'':'s')+' · '+gapCount+' gap'+(gapCount===1?'':'s')+' · '+rows.length+' saved calculation'+(rows.length===1?'':'s')+' · Updated '+new Date(p.updated_at).toLocaleString()+'</div></div><div class="projecttools">'+calcButton+'<button type="button" onclick="event.preventDefault();event.stopPropagation();useCloudProject(\''+p.id+'\',\''+escapeJs(p.name)+'\')">Use Project</button><button class="reportbtn" type="button" onclick="event.preventDefault();event.stopPropagation();generateProjectPdf(\''+p.id+'\',\''+escapeJs(p.name)+'\',this)">PDF Report</button></div></summary><div class="projectbody">'+(rows.length?rows.map(x=>'<div class="savedrow"><div><strong>'+escapeHtml(x.tool_name)+'</strong><br><small>'+escapeHtml(x.result_text)+' · '+new Date(x.created_at).toLocaleString()+'</small></div><button class="del" onclick="delCloudSaved(\''+x.id+'\')">Delete</button></div>').join(''):'<span class="note">No saved calculations in this project.</span>')+'</div></details>';
+        ? '<button class="calcbtn" type="button" data-count="'+rows.length+'" onclick="toggleProjectCalculations(this,event)">'+escapeHtml(calcT("View Calculations"))+' ('+rows.length+')</button>'
+        : '<button class="calcbtn" type="button" disabled>'+escapeHtml(calcT("No Calculations"))+'</button>';
+      return '<details class="projectcard" ontoggle="syncProjectCalcButton(this)"><summary><div><div class="projectname">'+escapeHtml(p.name)+'</div><div class="projectmeta">'+deviceCount+' '+calcT(deviceCount===1?'device':'devices')+' · '+gapCount+' '+calcT(gapCount===1?'gap':'gaps')+' · '+rows.length+' '+calcT(rows.length===1?'saved calculation':'saved calculations')+' · '+escapeHtml(calcT('Updated'))+' '+new Date(p.updated_at).toLocaleString()+'</div></div><div class="projecttools">'+calcButton+'<button type="button" onclick="event.preventDefault();event.stopPropagation();useCloudProject(\''+p.id+'\',\''+escapeJs(p.name)+'\')">'+escapeHtml(calcT("Use Project"))+'</button><button class="reportbtn" type="button" onclick="event.preventDefault();event.stopPropagation();generateProjectPdf(\''+p.id+'\',\''+escapeJs(p.name)+'\',this)">'+escapeHtml(calcT("PDF Report"))+'</button></div></summary><div class="projectbody">'+(rows.length?rows.map(x=>'<div class="savedrow"><div><strong>'+escapeHtml(x.tool_name)+'</strong><br><small>'+escapeHtml(x.result_text)+' · '+new Date(x.created_at).toLocaleString()+'</small></div><button class="del" onclick="delCloudSaved(\''+x.id+'\')">'+escapeHtml(calcT("Delete"))+'</button></div>').join(''):'<span class="note">'+escapeHtml(calcT("No saved calculations in this project."))+'</span>')+'</div></details>';
     }).join('')+'</div>';
     return;
   }
 
-  $('projectsSub').textContent='Free: 1 project saved on this device. Upgrade to Pro for unlimited cloud-synced projects.';
+  $('projectsSub').textContent=calcT("Free: 1 project saved on this device. Upgrade to Pro for unlimited cloud-synced projects.");
   const all=JSON.parse(localStorage.getItem('cm_saved')||'[]');
   if(!overviewValid())return;
-  if(!all.length){showWorkspaceOverview([]);$('savedList').innerHTML='<span class="note">No saved project yet.</span>';summary.textContent='0 projects';return}
+  if(!all.length){showWorkspaceOverview([]);$('savedList').innerHTML='<span class="note">'+escapeHtml(calcT("No saved project yet."))+'</span>';summary.textContent=calcT('0 projects');return}
   const projectName=localProjectKey(all[0].project);
   showWorkspaceOverview([{name:projectName}]);
-  summary.textContent='1 project · '+all.length+' saved result'+(all.length===1?'':'s');
-  $('savedList').innerHTML='<div class="projectcards"><details class="projectcard" open ontoggle="syncProjectCalcButton(this)"><summary><div><div class="projectname">'+escapeHtml(projectName)+'</div><div class="projectmeta">'+all.length+' saved result'+(all.length===1?'':'s')+' · Saved locally</div></div><div class="projecttools"><button class="calcbtn" type="button" data-count="'+all.length+'" onclick="toggleProjectCalculations(this,event)">Hide Calculations ('+all.length+')</button><button type="button" onclick="event.preventDefault();event.stopPropagation();useLocalProject(\''+escapeJs(projectName)+'\')">Use Project</button></div></summary><div class="projectbody">'+all.map((x,i)=>'<div class="savedrow"><div><strong>'+escapeHtml(x.name)+'</strong><br><small>'+escapeHtml(x.vals)+' · '+escapeHtml(x.at)+'</small></div><button class="del" onclick="delSaved('+i+')">Delete</button></div>').join('')+'</div></details></div>';
+  summary.textContent='1 '+calcT('project')+' · '+all.length+' '+calcT(all.length===1?'saved result':'saved results');
+  $('savedList').innerHTML='<div class="projectcards"><details class="projectcard" open ontoggle="syncProjectCalcButton(this)"><summary><div><div class="projectname">'+escapeHtml(projectName)+'</div><div class="projectmeta">'+all.length+' '+calcT(all.length===1?'saved result':'saved results')+' · '+escapeHtml(calcT('Saved locally'))+'</div></div><div class="projecttools"><button class="calcbtn" type="button" data-count="'+all.length+'" onclick="toggleProjectCalculations(this,event)">'+escapeHtml(calcT("Hide Calculations"))+' ('+all.length+')</button><button type="button" onclick="event.preventDefault();event.stopPropagation();useLocalProject(\''+escapeJs(projectName)+'\')">'+escapeHtml(calcT("Use Project"))+'</button></div></summary><div class="projectbody">'+all.map((x,i)=>'<div class="savedrow"><div><strong>'+escapeHtml(x.name)+'</strong><br><small>'+escapeHtml(x.vals)+' · '+escapeHtml(x.at)+'</small></div><button class="del" onclick="delSaved('+i+')">'+escapeHtml(calcT("Delete"))+'</button></div>').join('')+'</div></details></div>';
 }
 function escapeHtml(v){return String(v??'').replace(/[&<>"']/g,m=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[m]))}
 function escapeJs(v){return String(v??'').replace(/\\/g,'\\\\').replace(/'/g,"\\'").replace(/\r?\n/g,' ')}
@@ -2138,7 +2141,7 @@ function syncProjectCalcButton(card){
   const button=card.querySelector('.calcbtn[data-count]');
   if(!button)return;
   const count=button.dataset.count||'0';
-  button.textContent=(card.open?'Hide':'View')+' Calculations ('+count+')';
+  button.textContent=calcT(card.open?'Hide Calculations':'View Calculations')+' ('+count+')';
 }
 async function useCloudProject(id,name){
   $('projectName').value=name;
@@ -2192,13 +2195,13 @@ function splitSavedResult(resultText){
   return String(resultText||'').split(' · ').map(x=>x.trim()).filter(Boolean).join('\n');
 }
 async function generateProjectPdf(projectId,projectName,button){
-  if(!currentUser||!currentIsPro)return alert('PDF Project Reports are available with CableMint Pro.');
-  if(!window.jspdf||!window.jspdf.jsPDF)return alert('PDF tools are still loading. Please try again in a moment.');
-  const original=button?button.textContent:'PDF Report';
-  if(button){button.disabled=true;button.textContent='Generating…'}
+  if(!currentUser||!currentIsPro)return alert(calcT("PDF Project Reports are available with CableMint Pro."));
+  if(!window.jspdf||!window.jspdf.jsPDF)return alert(calcT("PDF tools are still loading. Please try again in a moment."));
+  const original=button?button.textContent:calcT("PDF Report");
+  if(button){button.disabled=true;button.textContent=calcT("Generating…")}
   try{
     const calculations=await fetchAllProjectCalculations(projectId);
-    if(!calculations.length)return alert('This project does not have any saved calculations yet.');
+    if(!calculations.length)return alert(calcT("This project does not have any saved calculations yet."));
 
     const {jsPDF}=window.jspdf;
     const doc=new jsPDF({orientation:'portrait',unit:'pt',format:'letter'});
@@ -2272,7 +2275,7 @@ async function generateProjectPdf(projectId,projectName,button){
     if(typeof gtag==='function')gtag('event','pdf_report_generated',{project_id:projectId,calculation_count:calculations.length});
   }catch(e){
     console.error(e);
-    alert('Could not generate the PDF report. Please try again.');
+    alert(calcT("Could not generate the PDF report. Please try again."));
   }finally{
     if(button){button.disabled=false;button.textContent=original}
   }
@@ -2280,7 +2283,7 @@ async function generateProjectPdf(projectId,projectName,button){
 async function delCloudSaved(id){
   if(!currentUser)return;
   const {error}=await sb.from('field_project_calculations').delete().eq('id',id).eq('user_id',currentUser.id);
-  if(error)return alert('Could not delete cloud result.');
+  if(error)return alert(calcT("Could not delete cloud result."));
   // Keep empty projects: newly created projects and projects containing Gaps or reports must survive.
   await renderSaved();
 }

@@ -1,0 +1,297 @@
+{
+  "Company Workspace": {
+    "es": "Espacio Company",
+    "pt-BR": "Espaço Company",
+    "fr": "Espace Company"
+  },
+  "Company Dashboard": {
+    "es": "Panel de Company",
+    "pt-BR": "Painel Company",
+    "fr": "Tableau de bord Company"
+  },
+  "Owner Dashboard": {
+    "es": "Panel del propietario",
+    "pt-BR": "Painel do proprietário",
+    "fr": "Tableau de bord du propriétaire"
+  },
+  "Owner": {
+    "es": "Propietario",
+    "pt-BR": "Proprietário",
+    "fr": "Propriétaire"
+  },
+  "Admin": {
+    "es": "Administrador",
+    "pt-BR": "Administrador",
+    "fr": "Administrateur"
+  },
+  "Technician": {
+    "es": "Técnico",
+    "pt-BR": "Técnico",
+    "fr": "Technicien"
+  },
+  "Team": {
+    "es": "Equipo",
+    "pt-BR": "Equipe",
+    "fr": "Équipe"
+  },
+  "Team members": {
+    "es": "Miembros del equipo",
+    "pt-BR": "Membros da equipe",
+    "fr": "Membres de l’équipe"
+  },
+  "Invite Technician": {
+    "es": "Invitar técnico",
+    "pt-BR": "Convidar técnico",
+    "fr": "Inviter un technicien"
+  },
+  "Invite member": {
+    "es": "Invitar miembro",
+    "pt-BR": "Convidar membro",
+    "fr": "Inviter un membre"
+  },
+  "Pending invitation": {
+    "es": "Invitación pendiente",
+    "pt-BR": "Convite pendente",
+    "fr": "Invitation en attente"
+  },
+  "Field seats": {
+    "es": "Plazas de técnico de campo",
+    "pt-BR": "Vagas de técnico de campo",
+    "fr": "Accès technicien de terrain"
+  },
+  "Available seats": {
+    "es": "Plazas disponibles",
+    "pt-BR": "Vagas disponíveis",
+    "fr": "Accès disponibles"
+  },
+  "Assign project": {
+    "es": "Asignar proyecto",
+    "pt-BR": "Atribuir projeto",
+    "fr": "Attribuer un projet"
+  },
+  "Assigned projects": {
+    "es": "Proyectos asignados",
+    "pt-BR": "Projetos atribuídos",
+    "fr": "Projets attribués"
+  },
+  "Assign technician": {
+    "es": "Asignar técnico",
+    "pt-BR": "Atribuir técnico",
+    "fr": "Attribuer un technicien"
+  },
+  "Device captures": {
+    "es": "Registros de equipos",
+    "pt-BR": "Registros de equipamentos",
+    "fr": "Relevés d’équipements"
+  },
+  "Device details": {
+    "es": "Detalles del equipo",
+    "pt-BR": "Detalhes do equipamento",
+    "fr": "Détails de l’équipement"
+  },
+  "Edit device": {
+    "es": "Editar equipo",
+    "pt-BR": "Editar equipamento",
+    "fr": "Modifier l’équipement"
+  },
+  "Installed-device photo": {
+    "es": "Foto del equipo instalado",
+    "pt-BR": "Foto do equipamento instalado",
+    "fr": "Photo de l’équipement installé"
+  },
+  "Require installed-device photo": {
+    "es": "Exigir foto del equipo instalado",
+    "pt-BR": "Exigir foto do equipamento instalado",
+    "fr": "Exiger une photo de l’équipement installé"
+  },
+  "Photo required": {
+    "es": "Foto obligatoria",
+    "pt-BR": "Foto obrigatória",
+    "fr": "Photo obligatoire"
+  },
+  "Photo optional": {
+    "es": "Foto opcional",
+    "pt-BR": "Foto opcional",
+    "fr": "Photo facultative"
+  },
+  "View photo": {
+    "es": "Ver foto",
+    "pt-BR": "Ver foto",
+    "fr": "Voir la photo"
+  },
+  "No photo available": {
+    "es": "No hay foto disponible",
+    "pt-BR": "Nenhuma foto disponível",
+    "fr": "Aucune photo disponible"
+  },
+  "Private photo evidence": {
+    "es": "Fotos privadas de evidencia",
+    "pt-BR": "Fotos privadas de evidência",
+    "fr": "Photos justificatives privées"
+  },
+  "Project settings": {
+    "es": "Configuración del proyecto",
+    "pt-BR": "Configurações do projeto",
+    "fr": "Paramètres du projet"
+  },
+  "Offline capture": {
+    "es": "Registro sin conexión",
+    "pt-BR": "Registro offline",
+    "fr": "Relevé hors ligne"
+  },
+  "Sync pending": {
+    "es": "Sincronización pendiente",
+    "pt-BR": "Sincronização pendente",
+    "fr": "Synchronisation en attente"
+  },
+  "Not authorized": {
+    "es": "Sin autorización",
+    "pt-BR": "Sem autorização",
+    "fr": "Non autorisé"
+  },
+  "Billing": {
+    "es": "Facturación",
+    "pt-BR": "Cobrança",
+    "fr": "Facturation"
+  },
+  "Company plan": {
+    "es": "Plan Company",
+    "pt-BR": "Plano Company",
+    "fr": "Offre Company"
+  },
+  "Projects": {
+    "es": "Proyectos",
+    "pt-BR": "Projetos",
+    "fr": "Projets"
+  },
+  "Devices": {
+    "es": "Equipos",
+    "pt-BR": "Equipamentos",
+    "fr": "Équipements"
+  },
+  "Gaps": {
+    "es": "Pendientes",
+    "pt-BR": "Pendências",
+    "fr": "Réserves"
+  },
+  "Gaps / Punch List": {
+    "es": "Pendientes / Lista de pendientes",
+    "pt-BR": "Pendências / Lista de pendências",
+    "fr": "Réserves / Liste de réserves"
+  },
+  "Email": {
+    "es": "Correo electrónico",
+    "pt-BR": "E-mail",
+    "fr": "Adresse e-mail"
+  },
+  "Create New Project": {
+    "es": "Crear nuevo proyecto",
+    "pt-BR": "Criar novo projeto",
+    "fr": "Créer un nouveau projet"
+  },
+  "Save Changes": {
+    "es": "Guardar cambios",
+    "pt-BR": "Salvar alterações",
+    "fr": "Enregistrer les modifications"
+  },
+  "Cancel": {
+    "es": "Cancelar",
+    "pt-BR": "Cancelar",
+    "fr": "Annuler"
+  },
+  "Edit": {
+    "es": "Editar",
+    "pt-BR": "Editar",
+    "fr": "Modifier"
+  },
+  "Delete": {
+    "es": "Eliminar",
+    "pt-BR": "Excluir",
+    "fr": "Supprimer"
+  },
+  "Open": {
+    "es": "Abiertos",
+    "pt-BR": "Abertas",
+    "fr": "Ouvertes"
+  },
+  "Resolved": {
+    "es": "Resueltos",
+    "pt-BR": "Resolvidas",
+    "fr": "Levées"
+  },
+  "All": {
+    "es": "Todos",
+    "pt-BR": "Todas",
+    "fr": "Toutes"
+  },
+  "Building": {
+    "es": "Edificio",
+    "pt-BR": "Prédio",
+    "fr": "Bâtiment"
+  },
+  "Floor / Area": {
+    "es": "Piso / Área",
+    "pt-BR": "Andar / Área",
+    "fr": "Étage / Zone"
+  },
+  "Unit / Room / Location": {
+    "es": "Unidad / Sala / Ubicación",
+    "pt-BR": "Unidade / Sala / Local",
+    "fr": "Unité / Local / Emplacement"
+  },
+  "Manufacturer": {
+    "es": "Fabricante",
+    "pt-BR": "Fabricante",
+    "fr": "Fabricant"
+  },
+  "Model": {
+    "es": "Modelo",
+    "pt-BR": "Modelo",
+    "fr": "Modèle"
+  },
+  "MAC Address": {
+    "es": "Dirección MAC",
+    "pt-BR": "Endereço MAC",
+    "fr": "Adresse MAC"
+  },
+  "Serial Number": {
+    "es": "Número de serie",
+    "pt-BR": "Número de série",
+    "fr": "Numéro de série"
+  },
+  "IP Address": {
+    "es": "Dirección IP",
+    "pt-BR": "Endereço IP",
+    "fr": "Adresse IP"
+  },
+  "Device Type": {
+    "es": "Tipo de equipo",
+    "pt-BR": "Tipo de equipamento",
+    "fr": "Type d’équipement"
+  },
+  "Notes": {
+    "es": "Notas",
+    "pt-BR": "Observações",
+    "fr": "Notes"
+  },
+  "Sign Out": {
+    "es": "Cerrar sesión",
+    "pt-BR": "Sair",
+    "fr": "Se déconnecter"
+  },
+  "Loading devices…": {
+    "es": "Cargando equipos…",
+    "pt-BR": "Carregando equipamentos…",
+    "fr": "Chargement des équipements…"
+  },
+  "No project selected": {
+    "es": "Ningún proyecto seleccionado",
+    "pt-BR": "Nenhum projeto selecionado",
+    "fr": "Aucun projet sélectionné"
+  },
+  "No location": {
+    "es": "Sin ubicación",
+    "pt-BR": "Sem local",
+    "fr": "Aucun emplacement"
+  }
+}

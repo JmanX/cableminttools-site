@@ -9,8 +9,8 @@ OUT=Path(sys.argv[2]) if len(sys.argv)>2 else ROOT
 HERE=Path(__file__).resolve().parent
 CAT=json.loads((HERE/'catalog.json').read_text())
 ORIGIN='https://cableminttools.com'
-LOCALES={'en':('','English','Language',''), 'es':('es','Español','Idioma','Inicio, plan Company, Device Capture y calculadoras disponibles en español. Los espacios de trabajo, pagos, otros apartados, documentos legales, capturas y videos pueden seguir en inglés.'), 'pt-BR':('pt-br','Português (Brasil)','Idioma','Página inicial, plano Company, Device Capture e calculadoras em português. Espaços de trabalho, pagamentos, outras páginas, documentos legais, capturas de tela e vídeos podem continuar em inglês.'), 'fr':('fr','Français','Langue','Accueil, offre Company, Device Capture et calculatrices disponibles en français. Les espaces de travail, paiements, autres pages, documents juridiques, captures et vidéos peuvent rester en anglais.')}
-PATHS=['index.html','company-plan/index.html','device-capture/index.html','poe-budget-calculator/index.html','cctv-storage-calculator/index.html']
+LOCALES={'en':('','English','Language',''), 'es':('es','Español','Idioma','Inicio, plan Company, Device Capture calculadoras, precios y espacio personal disponibles en español. El panel Company, pagos, otros apartados, documentos legales, capturas y videos pueden seguir en inglés.'), 'pt-BR':('pt-br','Português (Brasil)','Idioma','Página inicial, plano Company, Device Capture calculadoras, preços e espaço pessoal em português. Painel Company, pagamentos, outras páginas, documentos legais, capturas de tela e vídeos podem continuar em inglês.'), 'fr':('fr','Français','Langue','Accueil, offre Company, Device Capture calculatrices, tarifs et espace personnel disponibles en français. Le tableau de bord Company, paiements, autres pages, documents juridiques, captures et vidéos peuvent rester en anglais.')}
+PATHS=['index.html','company-plan/index.html','device-capture/index.html','poe-budget-calculator/index.html','cctv-storage-calculator/index.html','pricing/index.html']
 def route(page, code):
  suffix=page.removesuffix('index.html')
  prefix=LOCALES[code][0]
@@ -26,7 +26,7 @@ def switch_html(page, code):
   a=html.Element('a',href=route(page,other),hreflang=other,lang=other)
   if other==code:a.set('aria-current','page')
   a.text=name;nav.append(a)
- return html.tostring(nav,encoding='unicode')
+ return html.tostring(nav,encoding='unicode')+'<script src="/site-locale.js?v=1"></script>'
 def head_extra(page):
  return '\n'.join(['<link rel="stylesheet" href="/site-language.css?v=4">']+[f'<link rel="alternate" hreflang="{code}" href="{ORIGIN}{route(page,code)}">' for code in LOCALES]+[f'<link rel="alternate" hreflang="x-default" href="{ORIGIN}{route(page,"en")}">'])
 def adapt_link(value,page,code):
@@ -38,16 +38,16 @@ def adapt_link(value,page,code):
  for target in PATHS:
   if path==route(target,'en') and not parsed.query:
    return u.urlunsplit(('','',route(target,code),parsed.query,parsed.fragment))
- if path=='/field-tools/' and code!='en' and not parsed.query and not parsed.fragment.startswith('workspace'):
-  return u.urlunsplit(('','',path,'lang='+code,parsed.fragment or 'calculators'))
- # Preserve auth and workspace routes; they remain in English in this phase.
- if path=='/field-tools/' and code!='en' and parsed.query.startswith('tool='):
-  return u.urlunsplit(('','',path,parsed.query+'&lang='+code,parsed.fragment))
+ if path=='/field-tools/':
+  q=u.parse_qsl(parsed.query,keep_blank_values=True)
+  q=[(k,v) for k,v in q if k!='lang']+[('lang',code)]
+  return u.urlunsplit(('','',path,u.urlencode(q),parsed.fragment or ('calculators' if not parsed.query else '')))
  return u.urlunsplit(('','',path,parsed.query,parsed.fragment))
 subjects={'es':('Solicitud de demo de CableMint Company','Nombre de la empresa:','Tamaño aproximado del equipo de campo:','Dispositivos utilizados (Android o iPhone):','Horario preferido para la demo:'),'pt-BR':('Solicitação de demonstração do CableMint Company','Nome da empresa:','Tamanho aproximado da equipe de campo:','Dispositivos utilizados (Android ou iPhone):','Horário preferido para a demonstração:'),'fr':('Demande de démonstration CableMint Company','Nom de l’entreprise :','Taille approximative de l’équipe de terrain :','Appareils utilisés (Android ou iPhone) :','Créneau souhaité pour la démo :')}
 for page in PATHS:
  src=(ROOT/page).read_text()
  # Strip only artifacts inserted by this generator, so it is safe to rerun.
+ src=re.sub(r'<script src="/site-locale\.js\?v=\d+"></script>\s*','',src)
  src=re.sub(r'<nav class="cm-languages"[^>]*>.*?</nav>\s*','',src,count=1,flags=re.S)
  src=re.sub(r'<link rel="stylesheet" href="/site-language\.css\?v=\d+">\s*','',src)
  src=re.sub(r'<link rel="alternate" hreflang="(?:en|es|pt-BR|fr|x-default)" href="https://cableminttools\.com/[^"]*">\s*','',src)
@@ -57,7 +57,7 @@ for page in PATHS:
  # Minimal English patch: preserve every existing element and script except asset version.
  en=src.replace('</head>',head_extra(page)+'\n</head>',1)
  en=en.replace('<body>','<body>\n'+switch_html(page,'en'),1)
- en=re.sub(r'/site-account-nav\.js(?:\?v=[^"\']+)?','/site-account-nav.js?v=locale-2',en)
+ en=re.sub(r'/site-account-nav\.js(?:\?v=[^"\']+)?','/site-account-nav.js?v=locale-3',en)
  write(page,en)
  for code in ('es','pt-BR','fr'):
   d=html.fromstring(src);d.set('lang',code);d.set('data-cm-locale',code);d.set('translate','no')
@@ -92,7 +92,7 @@ for page in PATHS:
       sub,*lines=subjects[code];val='mailto:support@cableminttools.com?'+u.urlencode({'subject':sub,'body':'\r\n'.join(lines)+'\r\n'},quote_via=u.quote)
      else:val=adapt_link(val,page,code)
      if a=='src' and val.startswith('/site-account-nav.js'):
-      val='/site-account-nav.js?v=locale-2'
+      val='/site-account-nav.js?v=locale-3'
      el.set(a,val)
    if el.tag=='style' and el.text:
     for key in ('Popular starting point','Best value','New estimating tool','New change-order tool'):
@@ -130,7 +130,13 @@ for page in PATHS:
    if not isinstance(node,str):body.insert(i,node)
   # Put the temporary localization-coverage note in the footer rather than
   # inserting an extra strip between the language links and main navigation.
-  foot=d.xpath('//footer')[0]
+  if page=='pricing/index.html':
+   for script in d.xpath('//script[not(@src)]'):
+    if not script.text:continue
+    script.text=script.text.replace('encodeURIComponent("/pricing/")', 'encodeURIComponent('+json.dumps(route(page,code))+')').replace('/field-tools/?auth=login&return=', '/field-tools/?auth=login&lang='+code+'&return=')
+    for key in ('Please sign in to your CableMint account first. You will be returned here to subscribe.','Unable to start checkout.','Unable to start checkout. Please try again.'):
+     script.text=script.text.replace(json.dumps(key),json.dumps(CAT['field-tools/index.html'][key][code],ensure_ascii=False))
+  foot=(d.xpath('//footer') or d.xpath('//body'))[0]
   note=html.Element('p',{'class':'cm-language-note'})
   note.text=LOCALES[code][3]
   foot.append(note)

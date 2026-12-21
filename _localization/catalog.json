@@ -1898,6 +1898,91 @@
       "es": "Fibra y presupuestos",
       "pt-BR": "Fibra e orçamentos",
       "fr": "Fibre et devis"
+    },
+    "Compare free CableMint Field Tools, Personal Pro from $4.99/month, and Company from $54.99/month for three field technician seats.": {
+      "es": "Compara las herramientas gratuitas de CableMint, Personal Pro desde US$4.99 al mes y Company desde US$54.99 al mes para tres técnicos.",
+      "pt-BR": "Compare as ferramentas gratuitas CableMint, Personal Pro a partir de US$ 4,99 por mês e Company a partir de US$ 54,99 por mês para três técnicos.",
+      "fr": "Comparez les outils gratuits CableMint, Personal Pro dès 4,99 USD/mois et Company dès 54,99 USD/mois pour trois techniciens."
+    },
+    "you@example.com": {
+      "es": "tu@ejemplo.com",
+      "pt-BR": "voce@exemplo.com",
+      "fr": "vous@exemple.com"
+    },
+    "Show password": {
+      "es": "Mostrar contraseña",
+      "pt-BR": "Mostrar senha",
+      "fr": "Afficher le mot de passe"
+    },
+    "Hide password": {
+      "es": "Ocultar contraseña",
+      "pt-BR": "Ocultar senha",
+      "fr": "Masquer le mot de passe"
+    },
+    "Show new password": {
+      "es": "Mostrar nueva contraseña",
+      "pt-BR": "Mostrar nova senha",
+      "fr": "Afficher le nouveau mot de passe"
+    },
+    "Hide new password": {
+      "es": "Ocultar nueva contraseña",
+      "pt-BR": "Ocultar nova senha",
+      "fr": "Masquer le nouveau mot de passe"
+    },
+    "Personal project totals": {
+      "es": "Totales de proyectos personales",
+      "pt-BR": "Totais de projetos pessoais",
+      "fr": "Totaux des projets personnels"
+    },
+    "Project navigation": {
+      "es": "Navegación de proyectos",
+      "pt-BR": "Navegação de projetos",
+      "fr": "Navigation des projets"
+    },
+    "Personal Workspace pages": {
+      "es": "Páginas del espacio personal",
+      "pt-BR": "Páginas do espaço pessoal",
+      "fr": "Pages de l’espace personnel"
+    },
+    "Field Tools sections": {
+      "es": "Secciones de herramientas de campo",
+      "pt-BR": "Seções de ferramentas de campo",
+      "fr": "Sections des outils de terrain"
+    },
+    "Building A": {
+      "es": "Edificio A",
+      "pt-BR": "Prédio A",
+      "fr": "Bâtiment A"
+    },
+    "Floor 1": {
+      "es": "Piso 1",
+      "pt-BR": "Andar 1",
+      "fr": "Étage 1"
+    },
+    "Apartment 101": {
+      "es": "Apartamento 101",
+      "pt-BR": "Apartamento 101",
+      "fr": "Appartement 101"
+    },
+    "Optional": {
+      "es": "Opcional",
+      "pt-BR": "Opcional",
+      "fr": "Facultatif"
+    },
+    "AA:BB:CC:DD:EE:FF": {
+      "es": "AA:BB:CC:DD:EE:FF",
+      "pt-BR": "AA:BB:CC:DD:EE:FF",
+      "fr": "AA:BB:CC:DD:EE:FF"
+    },
+    "Verify before saving": {
+      "es": "Verifica antes de guardar",
+      "pt-BR": "Verifique antes de salvar",
+      "fr": "Vérifiez avant d’enregistrer"
+    },
+    "Example: Building A — Camera Installation": {
+      "es": "Ejemplo: Edificio A — Instalación de cámaras",
+      "pt-BR": "Exemplo: Prédio A — Instalação de câmeras",
+      "fr": "Exemple : Bâtiment A — Installation de caméras"
     }
   },
   "device-capture/index.html": {
@@ -3856,6 +3941,1433 @@
       "es": "Google Play ↗",
       "pt-BR": "Google Play ↗",
       "fr": "Google Play ↗"
+    },
+    "CableMint Account": {
+      "es": "Cuenta CableMint",
+      "pt-BR": "Conta CableMint",
+      "fr": "Compte CableMint"
+    },
+    "Not signed in · Free access": {
+      "es": "Sin iniciar sesión · Acceso gratuito",
+      "pt-BR": "Sem login · Acesso gratuito",
+      "fr": "Non connecté · Accès gratuit"
+    },
+    "Sign In / Create Account": {
+      "es": "Iniciar sesión / Crear cuenta",
+      "pt-BR": "Entrar / Criar conta",
+      "fr": "Connexion / Créer un compte"
+    },
+    "Install App": {
+      "es": "Instalar aplicación",
+      "pt-BR": "Instalar aplicativo",
+      "fr": "Installer l’application"
+    },
+    "Upgrade to Pro": {
+      "es": "Actualizar a Pro",
+      "pt-BR": "Assinar Pro",
+      "fr": "Passer à Pro"
+    },
+    "Company Dashboard": {
+      "es": "Panel de Company",
+      "pt-BR": "Painel Company",
+      "fr": "Tableau de bord Company"
+    },
+    "Account security": {
+      "es": "Seguridad de la cuenta",
+      "pt-BR": "Segurança da conta",
+      "fr": "Sécurité du compte"
+    },
+    "Sign Out": {
+      "es": "Cerrar sesión",
+      "pt-BR": "Sair",
+      "fr": "Se déconnecter"
+    },
+    "Email": {
+      "es": "Correo electrónico",
+      "pt-BR": "E-mail",
+      "fr": "Adresse e-mail"
+    },
+    "Password": {
+      "es": "Contraseña",
+      "pt-BR": "Senha",
+      "fr": "Mot de passe"
+    },
+    "Show": {
+      "es": "Mostrar",
+      "pt-BR": "Mostrar",
+      "fr": "Afficher"
+    },
+    "New password": {
+      "es": "Nueva contraseña",
+      "pt-BR": "Nova senha",
+      "fr": "Nouveau mot de passe"
+    },
+    "Use at least 15 characters and no more than 72 UTF-8 bytes. Spaces and Unicode are allowed.": {
+      "es": "Usa al menos 15 caracteres y como máximo 72 bytes UTF-8. Se permiten espacios y Unicode.",
+      "pt-BR": "Use pelo menos 15 caracteres e no máximo 72 bytes UTF-8. Espaços e Unicode são permitidos.",
+      "fr": "Utilisez au moins 15 caractères et au maximum 72 octets UTF-8. Les espaces et Unicode sont autorisés."
+    },
+    "Sign-in options": {
+      "es": "Opciones de inicio de sesión",
+      "pt-BR": "Opções de login",
+      "fr": "Options de connexion"
+    },
+    "Remember me": {
+      "es": "Recordarme",
+      "pt-BR": "Lembrar de mim",
+      "fr": "Rester connecté"
+    },
+    "Remember email": {
+      "es": "Recordar correo",
+      "pt-BR": "Lembrar e-mail",
+      "fr": "Mémoriser l’e-mail"
+    },
+    "Save password with my browser": {
+      "es": "Guardar contraseña en mi navegador",
+      "pt-BR": "Salvar senha no meu navegador",
+      "fr": "Enregistrer le mot de passe dans mon navigateur"
+    },
+    "Your browser or password manager handles password saving and autofill.": {
+      "es": "Tu navegador o gestor de contraseñas se encarga de guardarlas y completarlas automáticamente.",
+      "pt-BR": "Seu navegador ou gerenciador de senhas cuida do salvamento e preenchimento automático.",
+      "fr": "Votre navigateur ou gestionnaire de mots de passe gère leur enregistrement et remplissage automatique."
+    },
+    "Sign In": {
+      "es": "Iniciar sesión",
+      "pt-BR": "Entrar",
+      "fr": "Se connecter"
+    },
+    "Create Account": {
+      "es": "Crear cuenta",
+      "pt-BR": "Criar conta",
+      "fr": "Créer un compte"
+    },
+    "Forgot password?": {
+      "es": "¿Olvidaste tu contraseña?",
+      "pt-BR": "Esqueceu a senha?",
+      "fr": "Mot de passe oublié ?"
+    },
+    "Use the same email address you use at Dodo checkout so Pro access can be matched automatically.": {
+      "es": "Usa el mismo correo que usas en el pago de Dodo para vincular automáticamente el acceso Pro.",
+      "pt-BR": "Use o mesmo e-mail do pagamento Dodo para vincular automaticamente o acesso Pro.",
+      "fr": "Utilisez la même adresse e-mail que lors du paiement Dodo pour associer automatiquement l’accès Pro."
+    },
+    "Reset your CableMint password": {
+      "es": "Restablecer tu contraseña de CableMint",
+      "pt-BR": "Redefinir sua senha CableMint",
+      "fr": "Réinitialiser votre mot de passe CableMint"
+    },
+    "Enter the email for your CableMint account. We'll email you a secure link to choose a new password.": {
+      "es": "Introduce el correo de tu cuenta CableMint. Te enviaremos un enlace seguro para elegir una nueva contraseña.",
+      "pt-BR": "Informe o e-mail da sua conta CableMint. Enviaremos um link seguro para escolher uma nova senha.",
+      "fr": "Saisissez l’e-mail de votre compte CableMint. Nous vous enverrons un lien sécurisé pour choisir un nouveau mot de passe."
+    },
+    "Account email address": {
+      "es": "Correo electrónico de la cuenta",
+      "pt-BR": "E-mail da conta",
+      "fr": "Adresse e-mail du compte"
+    },
+    "Send reset link": {
+      "es": "Enviar enlace de restablecimiento",
+      "pt-BR": "Enviar link de redefinição",
+      "fr": "Envoyer le lien de réinitialisation"
+    },
+    "Back to Sign In": {
+      "es": "Volver al inicio de sesión",
+      "pt-BR": "Voltar ao login",
+      "fr": "Revenir à la connexion"
+    },
+    "Change password": {
+      "es": "Cambiar contraseña",
+      "pt-BR": "Alterar senha",
+      "fr": "Modifier le mot de passe"
+    },
+    "Current password": {
+      "es": "Contraseña actual",
+      "pt-BR": "Senha atual",
+      "fr": "Mot de passe actuel"
+    },
+    "Personal Workspace": {
+      "es": "Espacio Personal",
+      "pt-BR": "Espaço pessoal",
+      "fr": "Espace personnel"
+    },
+    "Manage your projects, device inventory, field issues and reports.": {
+      "es": "Gestiona proyectos, inventario de equipos, pendientes de campo e informes.",
+      "pt-BR": "Gerencie projetos, inventário de equipamentos, pendências de campo e relatórios.",
+      "fr": "Gérez vos projets, inventaire d’équipements, réserves de terrain et rapports."
+    },
+    "Personal access": {
+      "es": "Acceso personal",
+      "pt-BR": "Acesso pessoal",
+      "fr": "Accès personnel"
+    },
+    "Projects": {
+      "es": "Proyectos",
+      "pt-BR": "Projetos",
+      "fr": "Projets"
+    },
+    "Devices": {
+      "es": "Equipos",
+      "pt-BR": "Equipamentos",
+      "fr": "Équipements"
+    },
+    "Gaps": {
+      "es": "Pendientes",
+      "pt-BR": "Pendências",
+      "fr": "Réserves"
+    },
+    "+ New": {
+      "es": "+ Nuevo",
+      "pt-BR": "+ Novo",
+      "fr": "+ Nouveau"
+    },
+    "Loading your projects…": {
+      "es": "Cargando proyectos…",
+      "pt-BR": "Carregando projetos…",
+      "fr": "Chargement des projets…"
+    },
+    "Selected project": {
+      "es": "Proyecto seleccionado",
+      "pt-BR": "Projeto selecionado",
+      "fr": "Projet sélectionné"
+    },
+    "No project selected": {
+      "es": "Ningún proyecto seleccionado",
+      "pt-BR": "Nenhum projeto selecionado",
+      "fr": "Aucun projet sélectionné"
+    },
+    "Choose a project or enter a site name.": {
+      "es": "Elige un proyecto o introduce el nombre de un sitio.",
+      "pt-BR": "Escolha um projeto ou informe o nome de um local.",
+      "fr": "Choisissez un projet ou saisissez le nom d’un site."
+    },
+    "Projects & Reports": {
+      "es": "Proyectos e informes",
+      "pt-BR": "Projetos e relatórios",
+      "fr": "Projets et rapports"
+    },
+    "Device Inventory": {
+      "es": "Inventario de equipos",
+      "pt-BR": "Inventário de equipamentos",
+      "fr": "Inventaire d’équipements"
+    },
+    "Capture Device": {
+      "es": "Registrar equipo",
+      "pt-BR": "Registrar equipamento",
+      "fr": "Relever un équipement"
+    },
+    "Gaps / Punch List": {
+      "es": "Pendientes / Lista de pendientes",
+      "pt-BR": "Pendências / Lista de pendências",
+      "fr": "Réserves / Liste de réserves"
+    },
+    "PRO · DEVICE CAPTURE": {
+      "es": "PRO · DEVICE CAPTURE",
+      "pt-BR": "PRO · DEVICE CAPTURE",
+      "fr": "PRO · DEVICE CAPTURE"
+    },
+    "Batch Device Capture": {
+      "es": "Registro de equipos por lotes",
+      "pt-BR": "Registro de equipamentos em lote",
+      "fr": "Relevé d’équipements en série"
+    },
+    "Set the job details once, scan each device label, verify the MAC/serial, save, and move straight to the next device.": {
+      "es": "Configura los datos del trabajo una vez, escanea cada etiqueta, verifica MAC y número de serie, guarda y pasa al siguiente equipo.",
+      "pt-BR": "Configure os dados do trabalho uma vez, escaneie cada etiqueta, verifique MAC e número de série, salve e passe ao próximo equipamento.",
+      "fr": "Configurez une fois les données du chantier, scannez chaque étiquette, vérifiez MAC et numéro de série, enregistrez et passez à l’équipement suivant."
+    },
+    "Sign in to use Device Capture.": {
+      "es": "Inicia sesión para usar Device Capture.",
+      "pt-BR": "Entre para usar Device Capture.",
+      "fr": "Connectez-vous pour utiliser Device Capture."
+    },
+    "Building": {
+      "es": "Edificio",
+      "pt-BR": "Prédio",
+      "fr": "Bâtiment"
+    },
+    "Floor / Area": {
+      "es": "Piso / Área",
+      "pt-BR": "Andar / Área",
+      "fr": "Étage / Zone"
+    },
+    "Device Type": {
+      "es": "Tipo de equipo",
+      "pt-BR": "Tipo de equipamento",
+      "fr": "Type d’équipement"
+    },
+    "Access Point": {
+      "es": "Punto de acceso",
+      "pt-BR": "Ponto de acesso",
+      "fr": "Point d’accès"
+    },
+    "Camera": {
+      "es": "Cámara",
+      "pt-BR": "Câmera",
+      "fr": "Caméra"
+    },
+    "Intercom": {
+      "es": "Intercomunicador",
+      "pt-BR": "Interfone",
+      "fr": "Interphone"
+    },
+    "Switch": {
+      "es": "Switch",
+      "pt-BR": "Switch",
+      "fr": "Commutateur"
+    },
+    "Access Control": {
+      "es": "Control de acceso",
+      "pt-BR": "Controle de acesso",
+      "fr": "Contrôle d’accès"
+    },
+    "Reader": {
+      "es": "Lector",
+      "pt-BR": "Leitor",
+      "fr": "Lecteur"
+    },
+    "Controller": {
+      "es": "Controlador",
+      "pt-BR": "Controlador",
+      "fr": "Contrôleur"
+    },
+    "Other": {
+      "es": "Otro",
+      "pt-BR": "Outro",
+      "fr": "Autre"
+    },
+    "Unit / Room / Location": {
+      "es": "Unidad / Sala / Ubicación",
+      "pt-BR": "Unidade / Sala / Local",
+      "fr": "Unité / Local / Emplacement"
+    },
+    "Manufacturer": {
+      "es": "Fabricante",
+      "pt-BR": "Fabricante",
+      "fr": "Fabricant"
+    },
+    "Model": {
+      "es": "Modelo",
+      "pt-BR": "Modelo",
+      "fr": "Modèle"
+    },
+    "Scan device label": {
+      "es": "Escanear etiqueta del equipo",
+      "pt-BR": "Escanear etiqueta do equipamento",
+      "fr": "Scanner l’étiquette de l’équipement"
+    },
+    "📷 Scan MAC / Serial": {
+      "es": "📷 Escanear MAC / Serie",
+      "pt-BR": "📷 Escanear MAC / Série",
+      "fr": "📷 Scanner MAC / Série"
+    },
+    "Fill most of the photo with the device label. CableMint reads printed MAC/S/N text and scans barcodes as supporting candidates.": {
+      "es": "Llena la mayor parte de la foto con la etiqueta. CableMint lee el texto impreso MAC/S/N y escanea códigos de barras como candidatos adicionales.",
+      "pt-BR": "Preencha a maior parte da foto com a etiqueta. CableMint lê o texto impresso MAC/S/N e escaneia códigos de barras como candidatos adicionais.",
+      "fr": "Remplissez la majeure partie de la photo avec l’étiquette. CableMint lit le texte MAC/S/N imprimé et scanne les codes-barres comme candidats supplémentaires."
+    },
+    "Possible label values": {
+      "es": "Posibles valores de la etiqueta",
+      "pt-BR": "Possíveis valores da etiqueta",
+      "fr": "Valeurs possibles de l’étiquette"
+    },
+    "CableMint will only auto-fill a MAC when it is explicitly tied to a printed MAC label. Tap a candidate only if you recognize it.": {
+      "es": "CableMint solo completará una MAC automáticamente si está explícitamente asociada a una etiqueta MAC impresa. Toca un candidato solo si lo reconoces.",
+      "pt-BR": "CableMint só preencherá um MAC automaticamente se estiver explicitamente associado a uma etiqueta MAC impressa. Toque em um candidato somente se reconhecer o valor.",
+      "fr": "CableMint ne remplit automatiquement une adresse MAC que si elle est explicitement associée à une mention MAC imprimée. Sélectionnez un candidat uniquement si vous le reconnaissez."
+    },
+    "Privacy: the photo is processed temporarily on this device to read label data. It is not uploaded or stored by CableMint.": {
+      "es": "Privacidad: la foto se procesa temporalmente en este dispositivo para leer los datos de la etiqueta. CableMint no la sube ni la almacena.",
+      "pt-BR": "Privacidade: a foto é processada temporariamente neste dispositivo para ler os dados da etiqueta. O CableMint não a envia nem a armazena.",
+      "fr": "Confidentialité : la photo est traitée temporairement sur cet appareil pour lire les données de l’étiquette. CableMint ne la téléverse ni ne la stocke."
+    },
+    "MAC Address": {
+      "es": "Dirección MAC",
+      "pt-BR": "Endereço MAC",
+      "fr": "Adresse MAC"
+    },
+    "Use 0–9 and A–F only; leave blank if you have a serial number.": {
+      "es": "Usa solo 0–9 y A–F; deja en blanco si tienes un número de serie.",
+      "pt-BR": "Use somente 0–9 e A–F; deixe em branco se tiver um número de série.",
+      "fr": "Utilisez uniquement 0–9 et A–F ; laissez vide si vous avez un numéro de série."
+    },
+    "Serial Number": {
+      "es": "Número de serie",
+      "pt-BR": "Número de série",
+      "fr": "Numéro de série"
+    },
+    "IP Address": {
+      "es": "Dirección IP",
+      "pt-BR": "Endereço IP",
+      "fr": "Adresse IP"
+    },
+    "(optional)": {
+      "es": "(opcional)",
+      "pt-BR": "(opcional)",
+      "fr": "(facultatif)"
+    },
+    "Switch Port": {
+      "es": "Puerto del switch",
+      "pt-BR": "Porta do switch",
+      "fr": "Port du commutateur"
+    },
+    "VLAN": {
+      "es": "VLAN",
+      "pt-BR": "VLAN",
+      "fr": "VLAN"
+    },
+    "Notes": {
+      "es": "Notas",
+      "pt-BR": "Observações",
+      "fr": "Notes"
+    },
+    "Auto-advance the last number in Unit / Room after each save (101 → 102)": {
+      "es": "Avanza automáticamente el último número de Unidad / Sala después de guardar (101 → 102)",
+      "pt-BR": "Avance automaticamente o último número em Unidade / Sala após salvar (101 → 102)",
+      "fr": "Incrémenter automatiquement le dernier numéro d’unité / local après chaque enregistrement (101 → 102)"
+    },
+    "Save Device & Next": {
+      "es": "Guardar equipo y siguiente",
+      "pt-BR": "Salvar equipamento e próximo",
+      "fr": "Enregistrer et passer au suivant"
+    },
+    "Clear Device Fields": {
+      "es": "Limpiar datos del equipo",
+      "pt-BR": "Limpar campos do equipamento",
+      "fr": "Effacer les champs de l’équipement"
+    },
+    "PRO · SAVED DEVICES": {
+      "es": "PRO · EQUIPOS GUARDADOS",
+      "pt-BR": "PRO · EQUIPAMENTOS SALVOS",
+      "fr": "PRO · ÉQUIPEMENTS ENREGISTRÉS"
+    },
+    "Current Project Devices": {
+      "es": "Equipos del proyecto actual",
+      "pt-BR": "Equipamentos do projeto atual",
+      "fr": "Équipements du projet actuel"
+    },
+    "View, edit, and manage devices in the selected project without opening the capture form.": {
+      "es": "Consulta, edita y gestiona equipos del proyecto elegido sin abrir el formulario de captura.",
+      "pt-BR": "Veja, edite e gerencie equipamentos do projeto selecionado sem abrir o formulário de captura.",
+      "fr": "Consultez, modifiez et gérez les équipements du projet sélectionné sans ouvrir le formulaire de relevé."
+    },
+    "+ Capture Device": {
+      "es": "+ Registrar equipo",
+      "pt-BR": "+ Registrar equipamento",
+      "fr": "+ Relever un équipement"
+    },
+    "Choose or enter a Project / Site Name above to view captured devices.": {
+      "es": "Elige o introduce un nombre de proyecto / sitio para consultar los equipos registrados.",
+      "pt-BR": "Escolha ou informe um nome de projeto / local para ver os equipamentos registrados.",
+      "fr": "Choisissez ou saisissez un nom de projet / site pour consulter les équipements relevés."
+    },
+    "Edit Saved Device": {
+      "es": "Editar equipo guardado",
+      "pt-BR": "Editar equipamento salvo",
+      "fr": "Modifier l’équipement enregistré"
+    },
+    "Save Changes": {
+      "es": "Guardar cambios",
+      "pt-BR": "Salvar alterações",
+      "fr": "Enregistrer les modifications"
+    },
+    "Cancel": {
+      "es": "Cancelar",
+      "pt-BR": "Cancelar",
+      "fr": "Annuler"
+    },
+    "PRO · GAPS / PUNCH LIST": {
+      "es": "PRO · LISTA DE PENDIENTES",
+      "pt-BR": "PRO · LISTA DE PENDÊNCIAS",
+      "fr": "PRO · LISTE DE RÉSERVES"
+    },
+    "Project Gaps": {
+      "es": "Pendientes del proyecto",
+      "pt-BR": "Pendências do projeto",
+      "fr": "Réserves du projet"
+    },
+    "Review field issues captured in the CableMint mobile app, including cloud photo evidence.": {
+      "es": "Revisa pendientes registrados en la aplicación móvil CableMint, incluidas las fotos de evidencia en la nube.",
+      "pt-BR": "Revise pendências registradas no app móvel CableMint, incluindo fotos de evidência na nuvem.",
+      "fr": "Consultez les réserves relevées dans l’application mobile CableMint, y compris les photos justificatives dans le cloud."
+    },
+    "Open": {
+      "es": "Abiertos",
+      "pt-BR": "Abertas",
+      "fr": "Ouvertes"
+    },
+    "Resolved": {
+      "es": "Resueltos",
+      "pt-BR": "Resolvidas",
+      "fr": "Levées"
+    },
+    "All": {
+      "es": "Todos",
+      "pt-BR": "Todas",
+      "fr": "Toutes"
+    },
+    "Choose a project above to view its Gap / Punch List.": {
+      "es": "Elige un proyecto para ver su lista de pendientes.",
+      "pt-BR": "Escolha um projeto para ver sua lista de pendências.",
+      "fr": "Choisissez un projet pour consulter sa liste de réserves."
+    },
+    "Free: 1 project saved on this device. Pro: cloud-synced projects across devices.": {
+      "es": "Gratis: 1 proyecto guardado en este dispositivo. Pro: proyectos sincronizados en la nube entre dispositivos.",
+      "pt-BR": "Grátis: 1 projeto salvo neste dispositivo. Pro: projetos sincronizados na nuvem entre dispositivos.",
+      "fr": "Gratuit : 1 projet enregistré sur cet appareil. Pro : projets synchronisés dans le cloud entre appareils."
+    },
+    "Create New Project": {
+      "es": "Crear nuevo proyecto",
+      "pt-BR": "Criar novo projeto",
+      "fr": "Créer un nouveau projet"
+    },
+    "+ Create Project": {
+      "es": "+ Crear proyecto",
+      "pt-BR": "+ Criar projeto",
+      "fr": "+ Créer un projet"
+    },
+    "Pro projects are saved to the cloud and available in the mobile app.": {
+      "es": "Los proyectos Pro se guardan en la nube y están disponibles en la aplicación móvil.",
+      "pt-BR": "Os projetos Pro são salvos na nuvem e estão disponíveis no app móvel.",
+      "fr": "Les projets Pro sont enregistrés dans le cloud et disponibles dans l’application mobile."
+    },
+    "No saved projects yet.": {
+      "es": "Aún no hay proyectos guardados.",
+      "pt-BR": "Ainda não há projetos salvos.",
+      "fr": "Aucun projet enregistré pour le moment."
+    },
+    "Projects · Devices · Gaps · Reports": {
+      "es": "Proyectos · Equipos · Pendientes · Informes",
+      "pt-BR": "Projetos · Equipamentos · Pendências · Relatórios",
+      "fr": "Projets · Équipements · Réserves · Rapports"
+    },
+    "CableMint Field Tools": {
+      "es": "Herramientas de campo CableMint",
+      "pt-BR": "Ferramentas de campo CableMint",
+      "fr": "Outils de terrain CableMint"
+    },
+    "Main Site": {
+      "es": "Sitio principal",
+      "pt-BR": "Site principal",
+      "fr": "Site principal"
+    },
+    "Checking subscription…": {
+      "es": "Comprobando suscripción…",
+      "pt-BR": "Verificando assinatura…",
+      "fr": "Vérification de l’abonnement…"
+    },
+    "Pro subscription active": {
+      "es": "Suscripción Pro activa",
+      "pt-BR": "Assinatura Pro ativa",
+      "fr": "Abonnement Pro actif"
+    },
+    "Free access": {
+      "es": "Acceso gratuito",
+      "pt-BR": "Acesso gratuito",
+      "fr": "Accès gratuit"
+    },
+    "Hide": {
+      "es": "Ocultar",
+      "pt-BR": "Ocultar",
+      "fr": "Masquer"
+    },
+    "Create an account": {
+      "es": "Crear una cuenta",
+      "pt-BR": "Criar uma conta",
+      "fr": "Créer un compte"
+    },
+    "Requesting a reset email…": {
+      "es": "Solicitando correo de recuperación…",
+      "pt-BR": "Solicitando e-mail de recuperação…",
+      "fr": "Demande d’e-mail de réinitialisation…"
+    },
+    "Could not request a reset link. Please try again.": {
+      "es": "No se pudo solicitar el enlace. Inténtalo de nuevo.",
+      "pt-BR": "Não foi possível solicitar o link. Tente novamente.",
+      "fr": "Impossible de demander le lien. Réessayez."
+    },
+    "If this account exists, a reset link has been sent. Check your inbox and spam folder.": {
+      "es": "Si la cuenta existe, enviamos un enlace. Revisa tu bandeja y correo no deseado.",
+      "pt-BR": "Se a conta existir, um link foi enviado. Confira sua caixa de entrada e spam.",
+      "fr": "Si le compte existe, un lien a été envoyé. Vérifiez votre boîte de réception et vos indésirables."
+    },
+    "Could not request a reset link. Check your connection and try again.": {
+      "es": "No se pudo solicitar el enlace. Revisa tu conexión e inténtalo de nuevo.",
+      "pt-BR": "Não foi possível solicitar o link. Verifique a conexão e tente novamente.",
+      "fr": "Impossible de demander le lien. Vérifiez votre connexion et réessayez."
+    },
+    "Too many requests. Wait before trying again.": {
+      "es": "Demasiadas solicitudes. Espera antes de reintentar.",
+      "pt-BR": "Muitas solicitações. Aguarde antes de tentar novamente.",
+      "fr": "Trop de demandes. Attendez avant de réessayer."
+    },
+    "Enter your password.": {
+      "es": "Introduce tu contraseña.",
+      "pt-BR": "Digite sua senha.",
+      "fr": "Saisissez votre mot de passe."
+    },
+    "Creating account…": {
+      "es": "Creando cuenta…",
+      "pt-BR": "Criando conta…",
+      "fr": "Création du compte…"
+    },
+    "Signing in…": {
+      "es": "Iniciando sesión…",
+      "pt-BR": "Entrando…",
+      "fr": "Connexion…"
+    },
+    "Signed in.": {
+      "es": "Sesión iniciada.",
+      "pt-BR": "Login realizado.",
+      "fr": "Connecté."
+    },
+    "Check your email to confirm your account, then sign in.": {
+      "es": "Revisa tu correo para confirmar tu cuenta e inicia sesión.",
+      "pt-BR": "Confira seu e-mail para confirmar a conta e entre.",
+      "fr": "Vérifiez votre e-mail pour confirmer votre compte, puis connectez-vous."
+    },
+    "Could not create the account. Check your email and password requirements.": {
+      "es": "No se pudo crear la cuenta. Revisa el correo y los requisitos de contraseña.",
+      "pt-BR": "Não foi possível criar a conta. Verifique o e-mail e os requisitos de senha.",
+      "fr": "Impossible de créer le compte. Vérifiez votre adresse e-mail et les exigences du mot de passe."
+    },
+    "Could not sign in. Check your email and password.": {
+      "es": "No se pudo iniciar sesión. Revisa tu correo y contraseña.",
+      "pt-BR": "Não foi possível entrar. Verifique seu e-mail e senha.",
+      "fr": "Connexion impossible. Vérifiez votre e-mail et votre mot de passe."
+    },
+    "Could not make the request. Check your connection and try again.": {
+      "es": "No se pudo realizar la solicitud. Revisa la conexión e inténtalo de nuevo.",
+      "pt-BR": "Não foi possível realizar a solicitação. Verifique a conexão e tente novamente.",
+      "fr": "Demande impossible. Vérifiez votre connexion et réessayez."
+    },
+    "Updating password…": {
+      "es": "Actualizando contraseña…",
+      "pt-BR": "Atualizando senha…",
+      "fr": "Mise à jour du mot de passe…"
+    },
+    "The account changed. Sign in again to change your password.": {
+      "es": "La cuenta cambió. Vuelve a iniciar sesión para cambiar tu contraseña.",
+      "pt-BR": "A conta mudou. Entre novamente para alterar sua senha.",
+      "fr": "Le compte a changé. Reconnectez-vous pour modifier votre mot de passe."
+    },
+    "Password changed.": {
+      "es": "Contraseña cambiada.",
+      "pt-BR": "Senha alterada.",
+      "fr": "Mot de passe modifié."
+    },
+    "Sign out and sign in again before changing your password.": {
+      "es": "Cierra sesión y vuelve a entrar antes de cambiar la contraseña.",
+      "pt-BR": "Saia e entre novamente antes de alterar sua senha.",
+      "fr": "Déconnectez-vous puis reconnectez-vous avant de modifier votre mot de passe."
+    },
+    "Could not change the password. Check your current password and the new password requirements.": {
+      "es": "No se pudo cambiar la contraseña. Revisa la contraseña actual y los requisitos de la nueva.",
+      "pt-BR": "Não foi possível alterar a senha. Verifique a senha atual e os requisitos da nova.",
+      "fr": "Impossible de modifier le mot de passe. Vérifiez le mot de passe actuel et les exigences du nouveau."
+    },
+    "Could not change the password. Check your connection and try again.": {
+      "es": "No se pudo cambiar la contraseña. Revisa tu conexión e inténtalo de nuevo.",
+      "pt-BR": "Não foi possível alterar a senha. Verifique a conexão e tente novamente.",
+      "fr": "Impossible de modifier le mot de passe. Vérifiez votre connexion et réessayez."
+    },
+    "Devices, Gaps, saved calculations and reports are tied to this project.": {
+      "es": "Los equipos, pendientes, cálculos e informes pertenecen a este proyecto.",
+      "pt-BR": "Equipamentos, pendências, cálculos e relatórios pertencem a este projeto.",
+      "fr": "Les équipements, réserves, calculs et rapports sont associés à ce projet."
+    },
+    "Free access · local saves": {
+      "es": "Acceso gratuito · guardado local",
+      "pt-BR": "Acesso gratuito · registros locais",
+      "fr": "Accès gratuit · enregistrements locaux"
+    },
+    "Free access · sign in for Pro": {
+      "es": "Acceso gratuito · inicia sesión para Pro",
+      "pt-BR": "Acesso gratuito · entre para usar Pro",
+      "fr": "Accès gratuit · connectez-vous pour Pro"
+    },
+    "No projects yet. Create your first project.": {
+      "es": "Aún no hay proyectos. Crea el primero.",
+      "pt-BR": "Nenhum projeto ainda. Crie o primeiro.",
+      "fr": "Aucun projet. Créez votre premier projet."
+    },
+    "Saved local projects appear here.": {
+      "es": "Los proyectos locales guardados aparecerán aquí.",
+      "pt-BR": "Os projetos locais salvos aparecerão aqui.",
+      "fr": "Les projets enregistrés localement apparaîtront ici."
+    },
+    "Saved on this device": {
+      "es": "Guardado en este dispositivo",
+      "pt-BR": "Salvo neste dispositivo",
+      "fr": "Enregistré sur cet appareil"
+    },
+    "Pro active · Cloud device records": {
+      "es": "Pro activo · Registros de equipos en la nube",
+      "pt-BR": "Pro ativo · Registros de equipamentos na nuvem",
+      "fr": "Pro actif · Relevés d’équipements dans le cloud"
+    },
+    "CableMint Pro required": {
+      "es": "Se requiere CableMint Pro",
+      "pt-BR": "CableMint Pro necessário",
+      "fr": "CableMint Pro requis"
+    },
+    "Sign in with CableMint Pro to capture devices.": {
+      "es": "Inicia sesión con CableMint Pro para registrar equipos.",
+      "pt-BR": "Entre com CableMint Pro para registrar equipamentos.",
+      "fr": "Connectez-vous avec CableMint Pro pour relever des équipements."
+    },
+    "Candidate selected. Verify the value against the label before saving.": {
+      "es": "Candidato seleccionado. Verifica el valor con la etiqueta antes de guardar.",
+      "pt-BR": "Candidato selecionado. Confira o valor na etiqueta antes de salvar.",
+      "fr": "Valeur sélectionnée. Vérifiez-la sur l’étiquette avant d’enregistrer."
+    },
+    "Preparing image…": {
+      "es": "Preparando imagen…",
+      "pt-BR": "Preparando imagem…",
+      "fr": "Préparation de l’image…"
+    },
+    "Scanning barcodes for candidates…": {
+      "es": "Buscando códigos de barras…",
+      "pt-BR": "Buscando códigos de barras…",
+      "fr": "Recherche de codes-barres…"
+    },
+    "Printed MAC label detected. Verify it against the device, then save.": {
+      "es": "MAC impresa detectada. Verifícala en el equipo y guarda.",
+      "pt-BR": "MAC impressa detectada. Confira no equipamento e salve.",
+      "fr": "Adresse MAC imprimée détectée. Vérifiez-la sur l’équipement puis enregistrez."
+    },
+    "Serial detected, but CableMint did not find a high-confidence printed MAC. Check the candidate buttons or rescan closer to the MAC line.": {
+      "es": "Serie detectada, pero no se identificó una MAC impresa con suficiente confianza. Revisa los candidatos o escanea más cerca de la línea MAC.",
+      "pt-BR": "Série detectada, mas não foi encontrada uma MAC impressa com alta confiança. Verifique os candidatos ou escaneie mais perto da linha MAC.",
+      "fr": "Numéro de série détecté, mais aucune MAC imprimée suffisamment fiable. Vérifiez les valeurs proposées ou scannez de plus près la ligne MAC."
+    },
+    "No high-confidence printed MAC was found. CableMint will not guess. Check the candidate buttons or rescan with the MAC line filling more of the frame.": {
+      "es": "No se encontró una MAC impresa fiable. CableMint no adivinará. Revisa los candidatos o acerca la cámara a la línea MAC.",
+      "pt-BR": "Nenhuma MAC impressa confiável foi encontrada. O CableMint não vai adivinhar. Confira os candidatos ou aproxime a câmera da linha MAC.",
+      "fr": "Aucune MAC imprimée fiable n’a été trouvée. CableMint ne devinera pas. Vérifiez les valeurs proposées ou rapprochez la caméra de la ligne MAC."
+    },
+    "Could not read the printed label. CableMint will not guess a MAC from an unrelated barcode.": {
+      "es": "No se pudo leer la etiqueta impresa. CableMint no adivinará una MAC a partir de otro código de barras.",
+      "pt-BR": "Não foi possível ler a etiqueta impressa. O CableMint não vai adivinhar uma MAC com base em outro código de barras.",
+      "fr": "Impossible de lire l’étiquette imprimée. CableMint ne déduira pas une MAC d’un code-barres sans rapport."
+    },
+    "The scanner hit an error on this image. Please retake the photo and try again.": {
+      "es": "Error al escanear la imagen. Vuelve a tomar la foto e inténtalo de nuevo.",
+      "pt-BR": "Erro ao escanear a imagem. Tire outra foto e tente novamente.",
+      "fr": "Erreur de lecture de l’image. Reprenez la photo et réessayez."
+    },
+    "Device Capture requires CableMint Pro.": {
+      "es": "Device Capture requiere CableMint Pro.",
+      "pt-BR": "Device Capture exige CableMint Pro.",
+      "fr": "Device Capture nécessite CableMint Pro."
+    },
+    "Ready for the next device. Take a clear photo of the label.": {
+      "es": "Listo para el siguiente equipo. Toma una foto clara de la etiqueta.",
+      "pt-BR": "Pronto para o próximo equipamento. Tire uma foto nítida da etiqueta.",
+      "fr": "Prêt pour le prochain équipement. Prenez une photo nette de l’étiquette."
+    },
+    "Scan or enter at least a MAC address or serial number before saving.": {
+      "es": "Escanea o introduce una dirección MAC o número de serie antes de guardar.",
+      "pt-BR": "Escaneie ou digite um endereço MAC ou número de série antes de salvar.",
+      "fr": "Scannez ou saisissez une adresse MAC ou un numéro de série avant d’enregistrer."
+    },
+    "Checking for duplicates…": {
+      "es": "Buscando duplicados…",
+      "pt-BR": "Verificando duplicatas…",
+      "fr": "Recherche de doublons…"
+    },
+    "Saving verified device…": {
+      "es": "Guardando equipo verificado…",
+      "pt-BR": "Salvando equipamento verificado…",
+      "fr": "Enregistrement de l’équipement vérifié…"
+    },
+    "That MAC address is already saved in this project.": {
+      "es": "Esa dirección MAC ya está guardada en este proyecto.",
+      "pt-BR": "Esse endereço MAC já está salvo neste projeto.",
+      "fr": "Cette adresse MAC est déjà enregistrée dans ce projet."
+    },
+    "That serial number is already saved in this project.": {
+      "es": "Ese número de serie ya está guardado en este proyecto.",
+      "pt-BR": "Esse número de série já está salvo neste projeto.",
+      "fr": "Ce numéro de série est déjà enregistré dans ce projet."
+    },
+    "Could not save device.": {
+      "es": "No se pudo guardar el equipo.",
+      "pt-BR": "Não foi possível salvar o equipamento.",
+      "fr": "Impossible d’enregistrer l’équipement."
+    },
+    "Could not save the device. Please try again.": {
+      "es": "No se pudo guardar el equipo. Inténtalo de nuevo.",
+      "pt-BR": "Não foi possível salvar o equipamento. Tente novamente.",
+      "fr": "Impossible d’enregistrer l’équipement. Réessayez."
+    },
+    "Device Capture is available with CableMint Pro.": {
+      "es": "Device Capture está disponible con CableMint Pro.",
+      "pt-BR": "Device Capture está disponível com CableMint Pro.",
+      "fr": "Device Capture est disponible avec CableMint Pro."
+    },
+    "Loading devices…": {
+      "es": "Cargando equipos…",
+      "pt-BR": "Carregando equipamentos…",
+      "fr": "Chargement des équipements…"
+    },
+    "No devices saved for this project yet.": {
+      "es": "Aún no hay equipos guardados en este proyecto.",
+      "pt-BR": "Ainda não há equipamentos salvos neste projeto.",
+      "fr": "Aucun équipement enregistré dans ce projet."
+    },
+    "No location": {
+      "es": "Sin ubicación",
+      "pt-BR": "Sem local",
+      "fr": "Aucun emplacement"
+    },
+    "Edit": {
+      "es": "Editar",
+      "pt-BR": "Editar",
+      "fr": "Modifier"
+    },
+    "Delete": {
+      "es": "Eliminar",
+      "pt-BR": "Excluir",
+      "fr": "Supprimer"
+    },
+    "Could not load captured devices.": {
+      "es": "No se pudieron cargar los equipos.",
+      "pt-BR": "Não foi possível carregar os equipamentos.",
+      "fr": "Impossible de charger les équipements."
+    },
+    "Gap / Punch List is available with CableMint Pro.": {
+      "es": "La lista de pendientes está disponible con CableMint Pro.",
+      "pt-BR": "A lista de pendências está disponível com CableMint Pro.",
+      "fr": "La liste de réserves est disponible avec CableMint Pro."
+    },
+    "Loading Gaps…": {
+      "es": "Cargando pendientes…",
+      "pt-BR": "Carregando pendências…",
+      "fr": "Chargement des réserves…"
+    },
+    "No Gap / Punch List items saved for this project yet.": {
+      "es": "Aún no hay pendientes guardados en este proyecto.",
+      "pt-BR": "Ainda não há pendências salvas neste projeto.",
+      "fr": "Aucune réserve enregistrée dans ce projet."
+    },
+    "Gap photo evidence": {
+      "es": "Foto de evidencia del pendiente",
+      "pt-BR": "Foto de evidência da pendência",
+      "fr": "Photo justificative de la réserve"
+    },
+    "Photo evidence is not available in cloud storage yet.": {
+      "es": "La foto aún no está disponible en la nube.",
+      "pt-BR": "A foto ainda não está disponível na nuvem.",
+      "fr": "La photo n’est pas encore disponible dans le cloud."
+    },
+    "Could not load Gap / Punch List items.": {
+      "es": "No se pudo cargar la lista de pendientes.",
+      "pt-BR": "Não foi possível carregar a lista de pendências.",
+      "fr": "Impossible de charger les réserves."
+    },
+    "Enter at least a MAC address or serial number.": {
+      "es": "Introduce una dirección MAC o un número de serie.",
+      "pt-BR": "Digite um endereço MAC ou número de série.",
+      "fr": "Saisissez une adresse MAC ou un numéro de série."
+    },
+    "Saving…": {
+      "es": "Guardando…",
+      "pt-BR": "Salvando…",
+      "fr": "Enregistrement…"
+    },
+    "Saved ✓": {
+      "es": "Guardado ✓",
+      "pt-BR": "Salvo ✓",
+      "fr": "Enregistré ✓"
+    },
+    "Could not save changes.": {
+      "es": "No se pudieron guardar los cambios.",
+      "pt-BR": "Não foi possível salvar as alterações.",
+      "fr": "Impossible d’enregistrer les modifications."
+    },
+    "Delete this captured device from the project?": {
+      "es": "¿Eliminar este equipo del proyecto?",
+      "pt-BR": "Excluir este equipamento do projeto?",
+      "fr": "Supprimer cet équipement du projet ?"
+    },
+    "Could not delete device.": {
+      "es": "No se pudo eliminar el equipo.",
+      "pt-BR": "Não foi possível excluir o equipamento.",
+      "fr": "Impossible de supprimer l’équipement."
+    },
+    "Sign in with a CableMint Pro account to create cloud projects.": {
+      "es": "Inicia sesión con CableMint Pro para crear proyectos en la nube.",
+      "pt-BR": "Entre com CableMint Pro para criar projetos na nuvem.",
+      "fr": "Connectez-vous avec CableMint Pro pour créer des projets dans le cloud."
+    },
+    "Enter a project name between 1 and 60 characters.": {
+      "es": "Introduce un nombre de proyecto de 1 a 60 caracteres.",
+      "pt-BR": "Digite um nome de projeto de 1 a 60 caracteres.",
+      "fr": "Saisissez un nom de projet de 1 à 60 caractères."
+    },
+    "Creating project…": {
+      "es": "Creando proyecto…",
+      "pt-BR": "Criando projeto…",
+      "fr": "Création du projet…"
+    },
+    "That project already exists. Select it with Use Project below.": {
+      "es": "Ese proyecto ya existe. Selecciónalo con Usar proyecto.",
+      "pt-BR": "Esse projeto já existe. Selecione-o com Usar projeto.",
+      "fr": "Ce projet existe déjà. Sélectionnez-le avec Utiliser le projet."
+    },
+    "Could not create project. Check your connection and try again.": {
+      "es": "No se pudo crear el proyecto. Revisa la conexión e inténtalo de nuevo.",
+      "pt-BR": "Não foi possível criar o projeto. Verifique sua conexão e tente novamente.",
+      "fr": "Impossible de créer le projet. Vérifiez votre connexion et réessayez."
+    },
+    "Sign in with a CableMint Pro account to create projects directly in the cloud.": {
+      "es": "Inicia sesión con CableMint Pro para crear proyectos en la nube.",
+      "pt-BR": "Entre com CableMint Pro para criar projetos na nuvem.",
+      "fr": "Connectez-vous avec CableMint Pro pour créer des projets dans le cloud."
+    },
+    "Pro: unlimited saved projects with cloud sync across your signed-in devices.": {
+      "es": "Pro: proyectos ilimitados con sincronización entre tus dispositivos.",
+      "pt-BR": "Pro: projetos ilimitados com sincronização entre seus dispositivos.",
+      "fr": "Pro : projets illimités synchronisés entre vos appareils connectés."
+    },
+    "Could not load cloud projects.": {
+      "es": "No se pudieron cargar los proyectos en la nube.",
+      "pt-BR": "Não foi possível carregar os projetos na nuvem.",
+      "fr": "Impossible de charger les projets dans le cloud."
+    },
+    "No projects yet. Enter a name in Create New Project above to get started.": {
+      "es": "Aún no hay proyectos. Introduce un nombre en Crear nuevo proyecto.",
+      "pt-BR": "Nenhum projeto ainda. Digite um nome em Criar novo projeto.",
+      "fr": "Aucun projet. Saisissez un nom dans Créer un nouveau projet."
+    },
+    "0 projects": {
+      "es": "0 proyectos",
+      "pt-BR": "0 projetos",
+      "fr": "0 projet"
+    },
+    "Could not load project records. Please refresh.": {
+      "es": "No se pudieron cargar los registros. Actualiza la página.",
+      "pt-BR": "Não foi possível carregar os registros. Atualize a página.",
+      "fr": "Impossible de charger les relevés. Actualisez la page."
+    },
+    "Could not load project records.": {
+      "es": "No se pudieron cargar los registros.",
+      "pt-BR": "Não foi possível carregar os registros.",
+      "fr": "Impossible de charger les relevés."
+    },
+    "Could not load cloud calculations.": {
+      "es": "No se pudieron cargar los cálculos en la nube.",
+      "pt-BR": "Não foi possível carregar os cálculos na nuvem.",
+      "fr": "Impossible de charger les calculs dans le cloud."
+    },
+    "View Calculations": {
+      "es": "Ver cálculos",
+      "pt-BR": "Ver cálculos",
+      "fr": "Afficher les calculs"
+    },
+    "Hide Calculations": {
+      "es": "Ocultar cálculos",
+      "pt-BR": "Ocultar cálculos",
+      "fr": "Masquer les calculs"
+    },
+    "No Calculations": {
+      "es": "Sin cálculos",
+      "pt-BR": "Sem cálculos",
+      "fr": "Aucun calcul"
+    },
+    "Use Project": {
+      "es": "Usar proyecto",
+      "pt-BR": "Usar projeto",
+      "fr": "Utiliser le projet"
+    },
+    "PDF Report": {
+      "es": "Informe PDF",
+      "pt-BR": "Relatório PDF",
+      "fr": "Rapport PDF"
+    },
+    "No saved calculations in this project.": {
+      "es": "No hay cálculos guardados en este proyecto.",
+      "pt-BR": "Não há cálculos salvos neste projeto.",
+      "fr": "Aucun calcul enregistré dans ce projet."
+    },
+    "Free: 1 project saved on this device. Upgrade to Pro for unlimited cloud-synced projects.": {
+      "es": "Gratis: 1 proyecto guardado en este dispositivo. Pasa a Pro para proyectos ilimitados en la nube.",
+      "pt-BR": "Grátis: 1 projeto salvo neste dispositivo. Assine Pro para projetos ilimitados na nuvem.",
+      "fr": "Gratuit : 1 projet enregistré sur cet appareil. Passez à Pro pour des projets illimités dans le cloud."
+    },
+    "No saved project yet.": {
+      "es": "Aún no hay proyectos guardados.",
+      "pt-BR": "Ainda não há projeto salvo.",
+      "fr": "Aucun projet enregistré."
+    },
+    "Saved locally": {
+      "es": "Guardado localmente",
+      "pt-BR": "Salvo localmente",
+      "fr": "Enregistré localement"
+    },
+    "PDF Project Reports are available with CableMint Pro.": {
+      "es": "Los informes PDF están disponibles con CableMint Pro.",
+      "pt-BR": "Relatórios PDF estão disponíveis com CableMint Pro.",
+      "fr": "Les rapports PDF sont disponibles avec CableMint Pro."
+    },
+    "PDF tools are still loading. Please try again in a moment.": {
+      "es": "Las herramientas PDF aún están cargando. Inténtalo en un momento.",
+      "pt-BR": "As ferramentas PDF ainda estão carregando. Tente novamente em instantes.",
+      "fr": "Les outils PDF sont en cours de chargement. Réessayez dans un instant."
+    },
+    "Generating…": {
+      "es": "Generando…",
+      "pt-BR": "Gerando…",
+      "fr": "Génération…"
+    },
+    "This project does not have any saved calculations yet.": {
+      "es": "Este proyecto aún no tiene cálculos guardados.",
+      "pt-BR": "Este projeto ainda não tem cálculos salvos.",
+      "fr": "Ce projet ne contient aucun calcul enregistré."
+    },
+    "Could not generate the PDF report. Please try again.": {
+      "es": "No se pudo generar el informe PDF. Inténtalo de nuevo.",
+      "pt-BR": "Não foi possível gerar o relatório PDF. Tente novamente.",
+      "fr": "Impossible de générer le rapport PDF. Réessayez."
+    },
+    "Could not delete cloud result.": {
+      "es": "No se pudo eliminar el resultado en la nube.",
+      "pt-BR": "Não foi possível excluir o resultado na nuvem.",
+      "fr": "Impossible de supprimer le résultat dans le cloud."
+    },
+    "Please sign in to your CableMint account first. You will be returned here to subscribe.": {
+      "es": "Inicia sesión en tu cuenta CableMint. Volverás aquí para suscribirte.",
+      "pt-BR": "Entre na sua conta CableMint. Você voltará aqui para assinar.",
+      "fr": "Connectez-vous à votre compte CableMint. Vous reviendrez ici pour vous abonner."
+    },
+    "Unable to start checkout.": {
+      "es": "No se pudo iniciar el pago.",
+      "pt-BR": "Não foi possível iniciar o pagamento.",
+      "fr": "Impossible d’ouvrir le paiement."
+    },
+    "Unable to start checkout. Please try again.": {
+      "es": "No se pudo iniciar el pago. Inténtalo de nuevo.",
+      "pt-BR": "Não foi possível iniciar o pagamento. Tente novamente.",
+      "fr": "Impossible d’ouvrir le paiement. Réessayez."
+    },
+    "Could not load project totals.": {
+      "es": "No se pudieron cargar los totales.",
+      "pt-BR": "Não foi possível carregar os totais.",
+      "fr": "Impossible de charger les totaux."
+    },
+    "Invalid MAC address — not saved. Use only 0–9 and A–F (example: 02:11:22:33:44:55). Correct the MAC, or leave it blank if you entered a serial number.": {
+      "es": "Dirección MAC inválida; no se guardó. Usa solo 0–9 y A–F (ejemplo: 02:11:22:33:44:55). Corrige la MAC o déjala en blanco si introdujiste un número de serie.",
+      "pt-BR": "Endereço MAC inválido; não foi salvo. Use apenas 0–9 e A–F (exemplo: 02:11:22:33:44:55). Corrija a MAC ou deixe em branco se informou um número de série.",
+      "fr": "Adresse MAC invalide ; non enregistrée. Utilisez uniquement 0–9 et A–F (exemple : 02:11:22:33:44:55). Corrigez la MAC ou laissez le champ vide si vous avez saisi un numéro de série."
+    },
+    "project": {
+      "es": "proyecto",
+      "pt-BR": "projeto",
+      "fr": "projet"
+    },
+    "projects": {
+      "es": "proyectos",
+      "pt-BR": "projetos",
+      "fr": "projets"
+    },
+    "device": {
+      "es": "equipo",
+      "pt-BR": "equipamento",
+      "fr": "équipement"
+    },
+    "devices": {
+      "es": "equipos",
+      "pt-BR": "equipamentos",
+      "fr": "équipements"
+    },
+    "gap": {
+      "es": "pendiente",
+      "pt-BR": "pendência",
+      "fr": "réserve"
+    },
+    "gaps": {
+      "es": "pendientes",
+      "pt-BR": "pendências",
+      "fr": "réserves"
+    },
+    "saved calculation": {
+      "es": "cálculo guardado",
+      "pt-BR": "cálculo salvo",
+      "fr": "calcul enregistré"
+    },
+    "saved calculations": {
+      "es": "cálculos guardados",
+      "pt-BR": "cálculos salvos",
+      "fr": "calculs enregistrés"
+    },
+    "saved result": {
+      "es": "resultado guardado",
+      "pt-BR": "resultado salvo",
+      "fr": "résultat enregistré"
+    },
+    "saved results": {
+      "es": "resultados guardados",
+      "pt-BR": "resultados salvos",
+      "fr": "résultats enregistrés"
+    },
+    "total": {
+      "es": "en total",
+      "pt-BR": "no total",
+      "fr": "au total"
+    },
+    "open": {
+      "es": "abiertos",
+      "pt-BR": "abertas",
+      "fr": "ouvertes"
+    },
+    "resolved": {
+      "es": "resueltos",
+      "pt-BR": "resolvidas",
+      "fr": "levées"
+    },
+    "Updated": {
+      "es": "Actualizado",
+      "pt-BR": "Atualizado",
+      "fr": "Mis à jour"
+    },
+    "No open Gaps for this project.": {
+      "es": "No hay pendientes abiertos en este proyecto.",
+      "pt-BR": "Não há pendências abertas neste projeto.",
+      "fr": "Aucune réserve ouverte dans ce projet."
+    },
+    "No resolved Gaps for this project.": {
+      "es": "No hay pendientes resueltos en este proyecto.",
+      "pt-BR": "Não há pendências resolvidas neste projeto.",
+      "fr": "Aucune réserve levée dans ce projet."
+    },
+    "Project \"{name}\" created and selected. You can now capture devices or create reports.": {
+      "es": "Proyecto \"{name}\" creado y seleccionado. Ya puedes registrar equipos o crear informes.",
+      "pt-BR": "Projeto \"{name}\" criado e selecionado. Agora você pode registrar equipamentos ou criar relatórios.",
+      "fr": "Projet « {name} » créé et sélectionné. Vous pouvez maintenant relever des équipements ou créer des rapports."
+    },
+    "Saved {value}. Ready for the next device.": {
+      "es": "{value} guardado. Listo para el siguiente equipo.",
+      "pt-BR": "{value} salvo. Pronto para o próximo equipamento.",
+      "fr": "{value} enregistré. Prêt pour le prochain équipement."
+    }
+  },
+  "pricing/index.html": {
+    "CableMint Plans & Pricing | Personal Pro and Company": {
+      "es": "Planes y precios de CableMint | Personal Pro y Company",
+      "pt-BR": "Planos e preços CableMint | Personal Pro e Company",
+      "fr": "Offres et tarifs CableMint | Personal Pro et Company"
+    },
+    "CableMint Tools": {
+      "es": "CableMint Tools",
+      "pt-BR": "CableMint Tools",
+      "fr": "CableMint Tools"
+    },
+    "Home": {
+      "es": "Inicio",
+      "pt-BR": "Início",
+      "fr": "Accueil"
+    },
+    "Device Capture": {
+      "es": "Device Capture",
+      "pt-BR": "Device Capture",
+      "fr": "Device Capture"
+    },
+    "Company Plan": {
+      "es": "Plan Company",
+      "pt-BR": "Plano Company",
+      "fr": "Offre Company"
+    },
+    "Pricing": {
+      "es": "Precios",
+      "pt-BR": "Preços",
+      "fr": "Tarifs"
+    },
+    "Field Tools": {
+      "es": "Herramientas de campo",
+      "pt-BR": "Ferramentas de campo",
+      "fr": "Outils de terrain"
+    },
+    "Shop": {
+      "es": "Tienda",
+      "pt-BR": "Loja",
+      "fr": "Boutique"
+    },
+    "Log In": {
+      "es": "Iniciar sesión",
+      "pt-BR": "Entrar",
+      "fr": "Connexion"
+    },
+    "Choose the right CableMint plan": {
+      "es": "Elige el plan CableMint adecuado",
+      "pt-BR": "Escolha o plano CableMint ideal",
+      "fr": "Choisissez l’offre CableMint adaptée"
+    },
+    "Free field calculators,": {
+      "es": "Calculadoras de campo gratuitas,",
+      "pt-BR": "Calculadoras de campo grátis,",
+      "fr": "Calculatrices de terrain gratuites,"
+    },
+    "Android Device Capture": {
+      "es": "Device Capture para Android",
+      "pt-BR": "Device Capture para Android",
+      "fr": "Device Capture sur Android"
+    },
+    "for individual technicians, or a shared Company workspace for installation businesses.": {
+      "es": "para técnicos individuales o un espacio Company compartido para empresas de instalación.",
+      "pt-BR": "para técnicos individuais ou um espaço Company compartilhado para empresas de instalação.",
+      "fr": "pour les techniciens indépendants, ou un espace Company partagé pour les entreprises d’installation."
+    },
+    "Digital software only:": {
+      "es": "Solo software digital:",
+      "pt-BR": "Apenas software digital:",
+      "fr": "Logiciel numérique uniquement :"
+    },
+    "Paid plans are online software subscriptions. No physical product is included or shipped. Prices are in USD before applicable tax.": {
+      "es": "Los planes de pago son suscripciones de software en línea. No incluyen ni envían productos físicos. Los precios están en USD antes de impuestos aplicables.",
+      "pt-BR": "Os planos pagos são assinaturas de software online. Nenhum produto físico está incluído ou é enviado. Os preços são em USD antes dos impostos aplicáveis.",
+      "fr": "Les offres payantes sont des abonnements logiciels en ligne. Aucun produit physique n’est inclus ni expédié. Les prix sont en USD hors taxes applicables."
+    },
+    "Free": {
+      "es": "Gratis",
+      "pt-BR": "Grátis",
+      "fr": "Gratuit"
+    },
+    "$0": {
+      "es": "US$0",
+      "pt-BR": "US$ 0",
+      "fr": "0 USD"
+    },
+    "Current field calculators": {
+      "es": "Calculadoras de campo actuales",
+      "pt-BR": "Calculadoras de campo atuais",
+      "fr": "Calculatrices de terrain actuelles"
+    },
+    "Local saved results": {
+      "es": "Resultados guardados localmente",
+      "pt-BR": "Resultados salvos localmente",
+      "fr": "Résultats enregistrés localement"
+    },
+    "Installable PWA access": {
+      "es": "Acceso a PWA instalable",
+      "pt-BR": "Acesso a PWA instalável",
+      "fr": "Accès PWA installable"
+    },
+    "No account required": {
+      "es": "No requiere cuenta",
+      "pt-BR": "Não requer conta",
+      "fr": "Aucun compte requis"
+    },
+    "Android Device Capture is not part of the Free tier.": {
+      "es": "Device Capture para Android no está incluido en el plan gratuito.",
+      "pt-BR": "Device Capture para Android não faz parte do plano gratuito.",
+      "fr": "Device Capture sur Android n’est pas inclus dans l’offre gratuite."
+    },
+    "Open Free Tools": {
+      "es": "Abrir herramientas gratuitas",
+      "pt-BR": "Abrir ferramentas grátis",
+      "fr": "Ouvrir les outils gratuits"
+    },
+    "Personal Pro": {
+      "es": "Personal Pro",
+      "pt-BR": "Personal Pro",
+      "fr": "Personal Pro"
+    },
+    "$4.99/month": {
+      "es": "US$4.99/mes",
+      "pt-BR": "US$ 4,99/mês",
+      "fr": "4,99 USD/mois"
+    },
+    "or $39/year": {
+      "es": "o US$39/año",
+      "pt-BR": "ou US$ 39/ano",
+      "fr": "ou 39 USD/an"
+    },
+    "Android Device Capture:": {
+      "es": "Device Capture para Android:",
+      "pt-BR": "Device Capture para Android:",
+      "fr": "Device Capture sur Android :"
+    },
+    "scan device labels, verify MAC addresses and serial numbers, and save project/location records": {
+      "es": "escanea etiquetas, verifica direcciones MAC y números de serie, y guarda registros por proyecto y ubicación",
+      "pt-BR": "escaneie etiquetas, verifique endereços MAC e números de série e salve registros por projeto e local",
+      "fr": "scannez les étiquettes, vérifiez les adresses MAC et numéros de série, et enregistrez les relevés par projet et emplacement"
+    },
+    "Unlimited saved projects": {
+      "es": "Proyectos guardados ilimitados",
+      "pt-BR": "Projetos salvos ilimitados",
+      "fr": "Projets enregistrés illimités"
+    },
+    "PDF job reports": {
+      "es": "Informes de trabajo en PDF",
+      "pt-BR": "Relatórios de trabalho em PDF",
+      "fr": "Rapports de chantier PDF"
+    },
+    "Company branding": {
+      "es": "Marca de tu empresa",
+      "pt-BR": "Marca da sua empresa",
+      "fr": "Identité visuelle de votre entreprise"
+    },
+    "Cloud sync across devices": {
+      "es": "Sincronización en la nube entre dispositivos",
+      "pt-BR": "Sincronização na nuvem entre dispositivos",
+      "fr": "Synchronisation cloud entre appareils"
+    },
+    "Advanced productivity features": {
+      "es": "Funciones avanzadas de productividad",
+      "pt-BR": "Recursos avançados de produtividade",
+      "fr": "Fonctionnalités avancées de productivité"
+    },
+    "Choose Monthly — $4.99": {
+      "es": "Elegir mensual — US$4.99",
+      "pt-BR": "Escolher mensal — US$ 4,99",
+      "fr": "Choisir mensuel — 4,99 USD"
+    },
+    "Choose Annual — $39": {
+      "es": "Elegir anual — US$39",
+      "pt-BR": "Escolher anual — US$ 39",
+      "fr": "Choisir annuel — 39 USD"
+    },
+    "$54.99": {
+      "es": "US$54.99",
+      "pt-BR": "US$ 54,99",
+      "fr": "54,99 USD"
+    },
+    "/month": {
+      "es": "/mes",
+      "pt-BR": "/mês",
+      "fr": "/mois"
+    },
+    "3 field technician seats included": {
+      "es": "3 plazas de técnico de campo incluidas",
+      "pt-BR": "3 vagas de técnico de campo incluídas",
+      "fr": "3 accès techniciens de terrain inclus"
+    },
+    "Shared Company workspace": {
+      "es": "Espacio de trabajo Company compartido",
+      "pt-BR": "Espaço de trabalho Company compartilhado",
+      "fr": "Espace de travail Company partagé"
+    },
+    "Assign projects to technicians": {
+      "es": "Asigna proyectos a técnicos",
+      "pt-BR": "Atribua projetos a técnicos",
+      "fr": "Attribuez les projets aux techniciens"
+    },
+    "Device capture, punch lists and private evidence photos": {
+      "es": "Registro de equipos, listas de pendientes y fotos de evidencia privadas",
+      "pt-BR": "Registro de equipamentos, listas de pendências e fotos de evidências privadas",
+      "fr": "Relevés d’équipements, listes de réserves et photos justificatives privées"
+    },
+    "Offline capture and sync": {
+      "es": "Registro sin conexión y sincronización",
+      "pt-BR": "Registro offline e sincronização",
+      "fr": "Relevés hors ligne et synchronisation"
+    },
+    "Additional field seats: $7.99/month each": {
+      "es": "Plazas adicionales: US$7.99/mes cada una",
+      "pt-BR": "Vagas adicionais: US$ 7,99/mês cada",
+      "fr": "Accès supplémentaires : 7,99 USD/mois chacun"
+    },
+    "Owner/admin management does not consume a field seat": {
+      "es": "La gestión del propietario o administrador no consume una plaza de campo",
+      "pt-BR": "A gestão pelo proprietário ou administrador não consome uma vaga de campo",
+      "fr": "La gestion par le propriétaire ou l’administrateur ne consomme pas d’accès technicien"
+    },
+    "Up to 50 field seats. Company enrollment is currently assisted.": {
+      "es": "Hasta 50 plazas de campo. La inscripción a Company es actualmente asistida.",
+      "pt-BR": "Até 50 vagas de campo. A adesão ao Company é assistida atualmente.",
+      "fr": "Jusqu’à 50 accès techniciens. L’inscription à Company est actuellement accompagnée."
+    },
+    "Explore Company Plan →": {
+      "es": "Conoce el plan Company →",
+      "pt-BR": "Conheça o plano Company →",
+      "fr": "Découvrir l’offre Company →"
+    },
+    "Coming soon to the": {
+      "es": "Próximamente en",
+      "pt-BR": "Em breve na",
+      "fr": "Bientôt sur l’"
+    },
+    "App Store": {
+      "es": "App Store",
+      "pt-BR": "App Store",
+      "fr": "App Store"
+    },
+    "Legal & customer information": {
+      "es": "Información legal y para clientes",
+      "pt-BR": "Informações legais e para clientes",
+      "fr": "Informations juridiques et clients"
+    },
+    "Terms of Service": {
+      "es": "Términos de servicio",
+      "pt-BR": "Termos de serviço",
+      "fr": "Conditions d’utilisation"
+    },
+    "Privacy Policy": {
+      "es": "Política de privacidad",
+      "pt-BR": "Política de privacidade",
+      "fr": "Politique de confidentialité"
+    },
+    "Refund Policy": {
+      "es": "Política de reembolso",
+      "pt-BR": "Política de reembolso",
+      "fr": "Politique de remboursement"
+    },
+    "Customer Support": {
+      "es": "Atención al cliente",
+      "pt-BR": "Suporte ao cliente",
+      "fr": "Assistance client"
+    },
+    "By subscribing, you agree to the Terms of Service. Please review our Privacy Policy and Refund Policy before checkout.": {
+      "es": "Al suscribirte, aceptas los Términos de servicio. Revisa nuestra Política de privacidad y Política de reembolso antes de pagar.",
+      "pt-BR": "Ao assinar, você aceita os Termos de serviço. Consulte nossa Política de privacidade e Política de reembolso antes de pagar.",
+      "fr": "En vous abonnant, vous acceptez les Conditions d’utilisation. Consultez notre Politique de confidentialité et notre Politique de remboursement avant le paiement."
+    },
+    "Personal Pro:": {
+      "es": "Personal Pro :",
+      "pt-BR": "Personal Pro :",
+      "fr": "Personal Pro :"
+    },
+    "Create a CableMint account or sign in, choose a Personal Pro plan, then install": {
+      "es": "Crea una cuenta CableMint o inicia sesión, elige un plan Personal Pro y después instala",
+      "pt-BR": "Crie uma conta CableMint ou entre, escolha um plano Personal Pro e depois instale",
+      "fr": "Créez un compte CableMint ou connectez-vous, choisissez une offre Personal Pro, puis installez"
+    },
+    "Device Capture from Google Play": {
+      "es": "Device Capture desde Google Play",
+      "pt-BR": "Device Capture pelo Google Play",
+      "fr": "Device Capture depuis Google Play"
+    },
+    "and sign in with the same account. Personal Pro subscriptions are processed securely through Dodo Payments.": {
+      "es": "e inicia sesión con la misma cuenta. Las suscripciones Personal Pro se procesan de forma segura mediante Dodo Payments.",
+      "pt-BR": "e entre com a mesma conta. As assinaturas Personal Pro são processadas com segurança pelo Dodo Payments.",
+      "fr": "et connectez-vous avec le même compte. Les abonnements Personal Pro sont traités de manière sécurisée via Dodo Payments."
+    },
+    "Company:": {
+      "es": "Company:",
+      "pt-BR": "Company:",
+      "fr": "Company :"
+    },
+    "Explore Company and get started": {
+      "es": "Explora Company y comienza",
+      "pt-BR": "Explore Company e comece",
+      "fr": "Découvrez Company et commencez"
+    },
+    ". Already enrolled?": {
+      "es": ". ¿Ya estás inscrito?",
+      "pt-BR": ". Já aderiu?",
+      "fr": ". Déjà inscrit ?"
+    },
+    "Manage Company billing": {
+      "es": "Gestionar facturación Company",
+      "pt-BR": "Gerenciar cobrança Company",
+      "fr": "Gérer la facturation Company"
+    },
+    ".": {
+      "es": ".",
+      "pt-BR": ".",
+      "fr": "."
     }
   }
 }
