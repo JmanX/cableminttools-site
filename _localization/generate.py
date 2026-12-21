@@ -95,12 +95,23 @@ for page in PATHS:
   head=d.find('head');head.append(html.Element('meta',name='google',content='notranslate'))
   for node in html.fragments_fromstring(head_extra(page)):
    if not isinstance(node,str):head.append(node)
-  # Preserve the exact original hero art and translated accessible heading.
-  # Never replace the CableMint banner with a different layout for a locale.
-  # The asset contains English text; localized artwork can be added separately.
+  # Use the matching translated panoramic artwork; keep the original layout,
+  # accessible heading and English banner unchanged.
   if page=='index.html':
    hero=d.xpath('//header[@id="top"]')[0]
-   assert hero.find('img').get('src')=='/hero-v6.png'
+   img=hero.find('img')
+   assert img.get('src')=='/hero-v6.png'
+   asset='/hero-v6-'+LOCALES[code][0]+'.webp'
+   img.set('src',asset)
+   img.set('width','1946')
+   img.set('height','808')
+   img.set('alt',{
+    'es':'CableMint Tools: planifica, documenta e instala con confianza. Herramientas digitales para profesionales de baja tensión y TI.',
+    'pt-BR':'CableMint Tools: planeje, documente e instale com confiança. Ferramentas digitais para profissionais de baixa tensão e TI.',
+    'fr':'CableMint Tools : planifiez, documentez et déployez en confiance. Outils numériques pour les professionnels des courants faibles et de l’informatique.'
+   }[code])
+   for meta in d.xpath('//meta[@property="og:image" or @name="twitter:image"]'):
+    meta.set('content',ORIGIN+asset)
   body=d.find('body')
   for i,node in enumerate(html.fragments_fromstring(switch_html(page,code))):
    if not isinstance(node,str):body.insert(i,node)
@@ -109,6 +120,8 @@ for page in PATHS:
   foot=d.xpath('//footer')[0]
   note=html.Element('p',{'class':'cm-language-note'})
   note.text=LOCALES[code][3]
+  if page=='index.html':
+   note.text=note.text.replace('texto de las imágenes','otros recursos gráficos').replace('texto das imagens','outros recursos gráficos').replace('textes des images','autres ressources graphiques')
   foot.append(note)
   localized=html.tostring(d,encoding='unicode',doctype='<!DOCTYPE html>',method='html')
   write(route(page,code).lstrip('/')+'index.html',localized)
