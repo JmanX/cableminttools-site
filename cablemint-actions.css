@@ -1,11 +1,12 @@
 /* CableMint action palette. Apply to explicit interactive controls, not status
    indicators, product graphics, native store badges or destructive actions. */
 :root {
-  --cm-action: #1c5743;
-  --cm-action-hover: #164735;
-  --cm-action-soft: #e8f3ed;
-  --cm-action-line: #b6cfc0;
-  --cm-action-white: #fff;
+  --cm-action: #29b381;
+  --cm-action-hover: #21a879;
+  --cm-action-soft: #e0f4ea;
+  --cm-forest: #1c5743;
+  --cm-action-line: #1c5743;
+  --cm-action-text: #0b3024;
 }
 /* Filled primary actions and selected items. */
 .cm-theme-home :is(.cmnav-signup,.bookquickcta,.pitchprimary,.btn.primary,.dc-actions .dc-main,.cm-company-strip .cm-company-btn:not(.cm-company-play),.shopbtn,.signupbtn,.booknav),
@@ -21,7 +22,7 @@
 .cm-theme-field :is(.acctprimary,.installbtn,button.primary,.viewbtn[data-view].active,.workspaceactions button.primarywork,.workspace-project-choice[aria-current=true],.workspace-new-project,.projecttools .reportbtn,.deviceactions .scan,.deviceactions .save,.deviceeditactions .saveedit,.gapfilter.active,.recoveryactions .confirm,.deviceviewactions button,.createprojectform button,.footcta a,#workspaceMode .projecttools .reportbtn,#workspaceMode .deviceviewactions button,#calculatorsMode .tab.active,#calculatorsMode .actions .primary,#calculatorsMode .cm-result-offer a,#authForm #signInBtn[type=submit],#authForm #signUpBtn[type=submit]) {
   background:var(--cm-action);
   border-color:var(--cm-action);
-  color:var(--cm-action-white);
+  color:var(--cm-action-text);
 }
 .cm-theme-home :is(.cmnav-signup,.bookquickcta,.pitchprimary,.btn.primary,.dc-actions .dc-main,.cm-company-strip .cm-company-btn:not(.cm-company-play),.shopbtn,.signupbtn,.booknav):hover,
 .cm-theme-company-plan :is(.btn.primary,.cm-public-nav .cm-login):hover,
@@ -35,7 +36,7 @@
 .cm-theme-field :is(.acctprimary,.installbtn,button.primary,.viewbtn[data-view].active,.workspaceactions button.primarywork,.workspace-project-choice[aria-current=true],.workspace-new-project,.projecttools .reportbtn,.deviceactions .scan,.deviceactions .save,.deviceeditactions .saveedit,.gapfilter.active,.recoveryactions .confirm,.deviceviewactions button,.createprojectform button,.footcta a,#workspaceMode .projecttools .reportbtn,#workspaceMode .deviceviewactions button,#calculatorsMode .tab.active,#calculatorsMode .actions .primary,#calculatorsMode .cm-result-offer a,#authForm #signInBtn[type=submit],#authForm #signUpBtn[type=submit]):hover:not(:disabled) {
   background:var(--cm-action-hover);
   border-color:var(--cm-action-hover);
-  color:var(--cm-action-white);
+  color:var(--cm-action-text);
 }
 /* Outlined secondary actions, preserving the distinction from primary actions. */
 .cm-theme-home :is(.cmnav-login,.cmnav-personal,.cmnav-menu summary,.pitchsecondary,.cm-company-strip .cm-company-play,.dc-actions .dc-alt,.fieldbtn),
@@ -47,7 +48,7 @@
 .cm-theme-android :is(.btn.secondary,.button.secondary),
 .cm-theme-field :is(.acctsecondary,button.secondary,.projecttools button:not(.reportbtn),.pinbtn,.candidatechip,.editdev,.deviceeditactions .canceledit,.gapfilter:not(.active),.recoveryactions .cancel,#calculatorsMode .actions .secondary,#calculatorsMode .pinbtn,#calculatorsMode .quicklink,#authForm #signInBtn[type=button],#authForm #signUpBtn[type=button]) {
   background:#fff;
-  color:var(--cm-action);
+  color:var(--cm-forest);
   border:1px solid var(--cm-action-line);
 }
 .cm-theme-home :is(.cmnav-login,.cmnav-personal,.cmnav-menu summary,.pitchsecondary,.cm-company-strip .cm-company-play,.dc-actions .dc-alt,.fieldbtn):hover,
@@ -59,17 +60,17 @@
 .cm-theme-android :is(.btn.secondary,.button.secondary):hover,
 .cm-theme-field :is(.acctsecondary,button.secondary,.projecttools button:not(.reportbtn),.pinbtn,.candidatechip,.editdev,.deviceeditactions .canceledit,.gapfilter:not(.active),.recoveryactions .cancel,#calculatorsMode .actions .secondary,#calculatorsMode .pinbtn,#calculatorsMode .quicklink,#authForm #signInBtn[type=button],#authForm #signUpBtn[type=button]):hover:not(:disabled) {
   background:var(--cm-action-soft);
-  color:var(--cm-action);
-  border-color:var(--cm-action);
+  color:var(--cm-forest);
+  border-color:var(--cm-forest);
 }
 /* Keep buttons against dark hero backgrounds distinguishable. */
 .cm-theme-company-plan .cta .btn.primary,.cm-theme-store .hero-primary {
-  background:var(--cm-action);color:#fff;border:1px solid var(--cm-action-line);
+  background:var(--cm-action);color:var(--cm-action-text);border:1px solid var(--cm-action);
 }
-.cm-theme-company-plan .cta .btn.primary:hover,.cm-theme-store .hero-primary:hover {background:var(--cm-action-hover);border-color:#fff;color:#fff}
-.cm-theme-company-plan .cta .btn.secondary,.cm-theme-store .hero-secondary {background:transparent;color:#fff;border:1px solid var(--cm-action-line)}
+.cm-theme-company-plan .cta .btn.primary:hover,.cm-theme-store .hero-primary:hover {background:var(--cm-action-hover);border-color:var(--cm-action-hover);color:var(--cm-action-text)}
+.cm-theme-company-plan .cta .btn.secondary,.cm-theme-store .hero-secondary {background:transparent;color:#fff;border:1px solid #b6cfc0}
 .cm-theme-company-plan .cta .btn.secondary:hover,.cm-theme-store .hero-secondary:hover {background:#ffffff12;border-color:#fff;color:#fff}
-.cm-theme-home .cmnav-links a:hover,.cm-theme-home .cmnav-panel a:hover {background:var(--cm-action-soft);color:var(--cm-action)}
+.cm-theme-home .cmnav-links a:hover,.cm-theme-home .cmnav-panel a:hover {background:var(--cm-action-soft);color:var(--cm-forest)}
 .cm-theme-home .cmnav-links a:after {background:var(--cm-action)}
 /* Never compress the header's center links into the brand or account actions.
    Mid-size desktops show the site links on their own row; smaller screens use
@@ -112,7 +113,7 @@
 .cm-theme-field :is(.accountleft,.accountactions,.createprojectform .field,.projectline .field,.workspace-current>div,.devicecontrols,.gaprow,.savedrow>div) {min-width:0;overflow-wrap:anywhere}
 .cm-theme-field :is(.accountactions,.deviceactions,.deviceeditactions,.deviceviewactions,.projecttools,.gapfilters,.gaptop) {flex-wrap:wrap}
 .cm-theme-field :is(.accountactions button,.accountactions a,.createprojectform button,.deviceactions button,.deviceeditactions button,.projecttools button,.gapfilters button) {max-width:100%;white-space:normal;overflow-wrap:anywhere}
-.cm-theme-field .workspace-project-choice[aria-current=true] {color:#fff}
+.cm-theme-field .workspace-project-choice[aria-current=true] {color:var(--cm-action-text)}
 .cm-theme-field .workspace-new-project:disabled {opacity:.55}
 @media(max-width:480px){
   .cm-theme-field .accountactions>a,.cm-theme-field .accountactions>button {flex:1 1 120px}
@@ -125,8 +126,8 @@
   .cm-theme-home .cmnav[data-workspaces=both] .cmnav-links {display:flex}
   .cm-theme-home .cmnav[data-workspaces=both] .cmnav-menu {display:none}
 }
-.cm-theme-field .workspaceactions button[aria-pressed=true] {background:var(--cm-action);border-color:var(--cm-action);color:#fff}
-.cm-theme-field .workspaceactions button[aria-pressed=true]:hover {background:var(--cm-action-hover);border-color:var(--cm-action-hover);color:#fff}
+.cm-theme-field .workspaceactions button[aria-pressed=true] {background:var(--cm-action);border-color:var(--cm-action);color:var(--cm-action-text)}
+.cm-theme-field .workspaceactions button[aria-pressed=true]:hover {background:var(--cm-action-hover);border-color:var(--cm-action-hover);color:var(--cm-action-text)}
 
 /* Keep two account workspaces readable at narrow tablet sizes and wrap store
    filters on phones instead of hiding categories in a horizontal strip. */
@@ -142,3 +143,10 @@
   .cm-theme-store .filters {flex-wrap:wrap;overflow:visible}
   .cm-theme-store .filter {white-space:normal;max-width:100%}
 }
+
+/* Mint-first brand accents without altering layout, status meanings or artwork. */
+.cm-theme-home .cmnav-panel-personal {color:var(--cm-forest)!important}
+.cm-theme-field :is(.workspace-plan,.calculator-free,.workspaceactions) {background:var(--cm-action-soft)}
+.cm-theme-field #calculatorsMode .result .metric:first-child {background:var(--cm-action-soft)}
+.cm-theme-field #calculatorsMode .quicklink {background:var(--cm-action-soft);color:var(--cm-forest);border-color:var(--cm-action-line)}
+.cm-theme-field #calculatorsMode .quicklink:hover {background:#c9eddc}

@@ -1,7 +1,7 @@
-const CACHE = 'cablemint-field-tools-v30-responsive-actions';
+const CACHE = 'cablemint-field-tools-v31-mint-first-actions';
 const staticFiles = new Set([
   './', './index.html', './password-controls.js', './credential-preferences.js', './manifest.webmanifest', '../logo.png',
-  '/vendor/supabase-2.120.0.js', '/company-access.js', '/cablemint-actions.css?v=20261221-2',
+  '/vendor/supabase-2.120.0.js', '/company-access.js', '/cablemint-actions.css?v=20261221-mint-1',
   'https://cdn.jsdelivr.net/npm/jspdf@2.5.1/dist/jspdf.umd.min.js',
   'https://cdn.jsdelivr.net/npm/jspdf-autotable@3.8.4/dist/jspdf.plugin.autotable.min.js',
 ].map(path => new URL(path, self.location.href).href));
