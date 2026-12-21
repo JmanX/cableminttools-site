@@ -9,7 +9,7 @@ OUT=Path(sys.argv[2]) if len(sys.argv)>2 else ROOT
 HERE=Path(__file__).resolve().parent
 CAT=json.loads((HERE/'catalog.json').read_text())
 ORIGIN='https://cableminttools.com'
-LOCALES={'en':('','English','Language',''), 'es':('es','Español','Idioma','Inicio y plan Company disponibles en español. Otros apartados, espacios de trabajo, documentos legales y videos siguen en inglés.'), 'pt-BR':('pt-br','Português (Brasil)','Idioma','Página inicial e plano Company em português. Outras páginas, espaços de trabalho, documentos legais e vídeos ainda estão em inglês.'), 'fr':('fr','Français','Langue','Accueil et offre Company disponibles en français. Les autres pages, espaces de travail, documents juridiques et vidéos restent en anglais.')}
+LOCALES={'en':('','English','Language',''), 'es':('es','Español','Idioma','Inicio y plan Company disponibles en español. Otros apartados, espacios de trabajo, documentos legales, texto de las imágenes y videos siguen en inglés.'), 'pt-BR':('pt-br','Português (Brasil)','Idioma','Página inicial e plano Company em português. Outras páginas, espaços de trabalho, documentos legais, texto das imagens e vídeos ainda estão em inglês.'), 'fr':('fr','Français','Langue','Accueil et offre Company disponibles en français. Les autres pages, espaces de travail, documents juridiques, textes des images et vidéos restent en anglais.')}
 PATHS=['index.html','company-plan/index.html']
 def route(page, code):
  suffix=page.removesuffix('index.html')
@@ -26,12 +26,9 @@ def switch_html(page, code):
   a=html.Element('a',href=route(page,other),hreflang=other,lang=other)
   if other==code:a.set('aria-current','page')
   a.text=name;nav.append(a)
- bar=html.tostring(nav,encoding='unicode')
- if note:
-  p=html.Element('p',{'class':'cm-language-note'});p.text=note;bar+=html.tostring(p,encoding='unicode')
- return bar
+ return html.tostring(nav,encoding='unicode')
 def head_extra(page):
- return '\n'.join(['<link rel="stylesheet" href="/site-language.css?v=3">']+[f'<link rel="alternate" hreflang="{code}" href="{ORIGIN}{route(page,code)}">' for code in LOCALES]+[f'<link rel="alternate" hreflang="x-default" href="{ORIGIN}{route(page,"en")}">'])
+ return '\n'.join(['<link rel="stylesheet" href="/site-language.css?v=4">']+[f'<link rel="alternate" hreflang="{code}" href="{ORIGIN}{route(page,code)}">' for code in LOCALES]+[f'<link rel="alternate" hreflang="x-default" href="{ORIGIN}{route(page,"en")}">'])
 def adapt_link(value,page,code):
  if not value or value.startswith(('#','mailto:','tel:','javascript:','data:')):return value
  absolute=u.urljoin(ORIGIN+route(page,'en'),value)
@@ -47,7 +44,7 @@ for page in PATHS:
  src=(ROOT/page).read_text()
  # Strip only artifacts inserted by this generator, so it is safe to rerun.
  src=re.sub(r'<nav class="cm-languages"[^>]*>.*?</nav>\s*','',src,count=1,flags=re.S)
- src=re.sub(r'<link rel="stylesheet" href="/site-language\.css\?v=[123]">\s*','',src)
+ src=re.sub(r'<link rel="stylesheet" href="/site-language\.css\?v=\d+">\s*','',src)
  src=re.sub(r'<link rel="alternate" hreflang="(?:en|es|pt-BR|fr|x-default)" href="https://cableminttools\.com/[^"]*">\s*','',src)
  doc=html.fromstring(src)
  strings=list(dict.fromkeys(' '.join(t.split()) for t in doc.xpath('//text()[not(ancestor::script or ancestor::style or ancestor::svg)]') if t.strip()))
@@ -98,19 +95,20 @@ for page in PATHS:
   head=d.find('head');head.append(html.Element('meta',name='google',content='notranslate'))
   for node in html.fragments_fromstring(head_extra(page)):
    if not isinstance(node,str):head.append(node)
-  # English banner is baked into the artwork. For localized home pages use a
-  # real translated heading, logo and description instead of an English image.
+  # Preserve the exact original hero art and translated accessible heading.
+  # Never replace the CableMint banner with a different layout for a locale.
+  # The asset contains English text; localized artwork can be added separately.
   if page=='index.html':
-   hero=d.xpath('//header[@id="top"]')[0];h1=hero.find('h1')
-   h1.attrib.pop('class',None)
-   image=hero.find('img');hero.remove(h1);hero.remove(image)
-   hero.set('class','hero cm-localized-hero-wrap')
-   grid=html.Element('div',{'class':'cm-localized-hero'})
-   copy=html.Element('div');copy.append(h1)
-   p=html.Element('p');p.text=d.xpath('//meta[@property="og:description"]')[0].get('content');copy.append(p)
-   grid.append(copy);grid.append(html.Element('img',src='/logo.png',alt='CableMint Tools',width='180',height='140'));hero.append(grid)
+   hero=d.xpath('//header[@id="top"]')[0]
+   assert hero.find('img').get('src')=='/hero-v6.png'
   body=d.find('body')
   for i,node in enumerate(html.fragments_fromstring(switch_html(page,code))):
    if not isinstance(node,str):body.insert(i,node)
+  # Put the temporary localization-coverage note in the footer rather than
+  # inserting an extra strip between the language links and main navigation.
+  foot=d.xpath('//footer')[0]
+  note=html.Element('p',{'class':'cm-language-note'})
+  note.text=LOCALES[code][3]
+  foot.append(note)
   localized=html.tostring(d,encoding='unicode',doctype='<!DOCTYPE html>',method='html')
   write(route(page,code).lstrip('/')+'index.html',localized)
