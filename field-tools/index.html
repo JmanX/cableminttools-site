@@ -26,6 +26,7 @@
 <script src="/vendor/supabase-2.120.0.js" integrity="sha384-52qrr4g2otI6DO3GY9aVkrMvpcIQmZsUFXzMF3SqV/x7cWDxfdXmNBaNj1lio1MV" crossorigin="anonymous"></script>
 <script src="./password-controls.js"></script>
 <script src="/field-tools/credential-preferences.js"></script>
+<script src="/company-access.js"></script>
 <script src="https://cdn.jsdelivr.net/npm/jspdf@2.5.1/dist/jspdf.umd.min.js"></script>
 <script src="https://cdn.jsdelivr.net/npm/jspdf-autotable@3.8.4/dist/jspdf.plugin.autotable.min.js"></script>
 <script async src="https://www.googletagmanager.com/gtag/js?id=G-R5K0LXZLD9"></script>
@@ -411,12 +412,33 @@ let deviceRefreshSeq=0;
 let gapRefreshSeq=0;
 let currentDeviceRows={};
 let currentGapFilter='open';
+let companyLinkSeq=0;
+function hideCompanyDashboard(){
+  ++companyLinkSeq;
+  $('companyDashboardLink').hidden=true;
+  window.CableMintCompanyAccess?.reset();
+}
+async function refreshCompanyDashboard(user){
+  const seq=++companyLinkSeq;
+  const link=$('companyDashboardLink');
+  link.hidden=true;
+  if(!user || !window.CableMintCompanyAccess) return;
+  try{
+    const {data:{session}, error}=await sb.auth.getSession();
+    if(seq!==companyLinkSeq || error || session?.user?.id!==user.id) return;
+    const allowed=await window.CableMintCompanyAccess.hasCompany(session);
+    if(seq===companyLinkSeq && currentUser?.id===user.id) link.hidden=allowed!==true;
+  }catch{/* Keep the link hidden if membership cannot be verified. */}
+}
+window.addEventListener('focus',()=>void refreshCompanyDashboard(currentUser));
+window.addEventListener('pageshow',()=>void refreshCompanyDashboard(currentUser));
+document.addEventListener('visibilitychange',()=>{if(!document.hidden)void refreshCompanyDashboard(currentUser);});
 
 async function refreshAccount(){
   const {data:{user}}=await sb.auth.getUser();
   currentUser=user||null;
   $('accountSecurityBtn').hidden=!user;
-  $('companyDashboardLink').hidden=!user;
+  void refreshCompanyDashboard(user);
   if(user)$('authForm').classList.remove('show');
   currentIsPro=false;
   const meta=$('accountMeta'),chip=$('proChip'),toggle=$('accountToggle'),out=$('signOutBtn'),upgrade=$('upgradeBtn');
@@ -635,13 +657,14 @@ function clearPasswords() {
   $('accountSecurity').hidden = true;
 }
 $('signOutBtn').addEventListener('click', async () => {
+  hideCompanyDashboard();
   clearPasswords();
   await sb.auth.signOut();
   await refreshAccount();
 });
 window.addEventListener('pagehide', clearPasswords);
 sb.auth.onAuthStateChange(event => setTimeout(() => {
-  if (event === 'SIGNED_OUT') clearPasswords();
+  if (event === 'SIGNED_OUT') { hideCompanyDashboard(); clearPasswords(); }
   void refreshAccount();
 }, 0));
 void refreshAccount();

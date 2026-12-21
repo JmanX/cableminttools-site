@@ -14,7 +14,7 @@
   try {
     auth = sdk.createClient(URL, KEY, {auth: {storage: preferences.create(URL).storage, autoRefreshToken: false, detectSessionInUrl: false}});
   } catch { return; }
-  function setSignedIn(signed) {
+  function setSignedIn(signed, companyAccess = false) {
     for (const link of loginLinks) {
       link.textContent = signed ? 'My Account' : original.get(link).text;
       link.setAttribute('href', signed ? '/field-tools/' : original.get(link).href);
@@ -22,7 +22,7 @@
     for (const link of signupLinks) {
       const companyAction = link.dataset.cmAccount === 'company-action';
       link.replaceChildren();
-      if (signed && companyAction) {
+      if (signed && companyAccess && companyAction) {
         const full = document.createElement('span');
         full.className = 'cmnav-company-label-full';
         full.textContent = 'Company Dashboard';
@@ -33,26 +33,34 @@
         link.setAttribute('aria-label','Company Dashboard');
         link.setAttribute('href','/company/workspace/');
       } else {
-        link.textContent = signed ? 'Open Field Tools' : original.get(link).text;
+        link.textContent = signed ? (companyAction ? 'Field Tools' : 'Open Field Tools') : original.get(link).text;
         link.removeAttribute('aria-label');
         link.setAttribute('href',signed ? '/field-tools/' : original.get(link).href);
       }
     }
-    companyLinks.forEach(link => { link.hidden = !signed; });
+    companyLinks.forEach(link => { link.hidden = !(signed && companyAccess); });
   }
   let request = 0;
   const update = async () => {
     const seq = ++request;
     try {
       const {data:{session}, error} = await auth.auth.getSession();
-      if (seq === request) setSignedIn(!error && !!session?.user);
+      if (seq !== request) return;
+      const signed = !error && !!session?.user;
+      setSignedIn(signed, false);
+      if (!signed) {
+        window.CableMintCompanyAccess?.reset();
+        return;
+      }
+      const allowed = await window.CableMintCompanyAccess?.hasCompany(session);
+      if (seq === request) setSignedIn(true, allowed === true);
     } catch {
       if (seq === request) setSignedIn(false);
     }
   };
   void update();
   auth.auth.onAuthStateChange((event) => {
-    if (event === 'SIGNED_OUT') { ++request; setSignedIn(false); }
+    if (event === 'SIGNED_OUT') { ++request; window.CableMintCompanyAccess?.reset(); setSignedIn(false); }
     else setTimeout(update,0);
   });
   window.addEventListener('pageshow',update);
