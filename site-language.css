@@ -5,15 +5,15 @@
 .cm-languages a:hover{background:#e0f4ea}
 .cm-languages a:focus-visible{outline:2px solid #1c5743;outline-offset:2px}
 .cm-language-note{margin:0;padding:7px 16px;background:#fff;color:#42594e;text-align:center;font-size:12px;line-height:1.5;border-bottom:1px solid #d5e8df}
-html:not([lang="en"]) .cmnav-links{display:none}
-html:not([lang="en"]) .cmnav-menu{display:block}
-html:not([lang="en"]) .cmnav-inner{justify-content:space-between}
-html:not([lang="en"]) .cmnav-actions{min-width:0;flex-wrap:wrap;justify-content:flex-end}
-html:not([lang="en"]) .cmnav-actions a{white-space:normal;text-align:center}
-html:not([lang="en"]) .featured:before{white-space:normal;max-width:100%;text-align:center}
-html:not([lang="en"]) .bookquickcta,html:not([lang="en"]) .pitchactions a{white-space:normal;max-width:100%;text-align:center}
-html:not([lang="en"]) .cmnav-panel{max-width:calc(100vw - 30px)}
-html:not([lang="en"]) .cmnav-company-label-full{overflow-wrap:anywhere}
+html[data-cm-locale] .cmnav-links{display:none}
+html[data-cm-locale] .cmnav-menu{display:block}
+html[data-cm-locale] .cmnav-inner{justify-content:space-between}
+html[data-cm-locale] .cmnav-actions{min-width:0;flex-wrap:wrap;justify-content:flex-end}
+html[data-cm-locale] .cmnav-actions a{white-space:normal;text-align:center}
+html[data-cm-locale] .featured:before{white-space:normal;max-width:100%;text-align:center}
+html[data-cm-locale] .bookquickcta,html[data-cm-locale] .pitchactions a{white-space:normal;max-width:100%;text-align:center}
+html[data-cm-locale] .cmnav-panel{max-width:calc(100vw - 30px)}
+html[data-cm-locale] .cmnav-company-label-full{overflow-wrap:anywhere}
 .cm-localized-hero{display:grid;align-items:center;grid-template-columns:minmax(0,1fr) minmax(0,280px);gap:28px;width:min(1180px,92%);margin:auto;padding:clamp(25px,5vw,62px) 0}
 .cm-localized-hero h1{font-size:clamp(28px,4.5vw,50px);line-height:1.1;letter-spacing:-.025em;color:#0b3024;margin:0;max-width:900px}
 .cm-localized-hero img{max-width:180px!important;max-height:140px;object-fit:contain;margin:auto}
@@ -22,13 +22,17 @@ header.cm-localized-hero-wrap{background:linear-gradient(120deg,#e0f4ea,#fff 85%
 @media(max-width:650px){
  .cm-languages{justify-content:center;gap:3px;padding:4px 8px}
  .cm-languages a{padding:3px 7px}
- html:not([lang="en"]) .cmnav-inner{flex-wrap:wrap;padding:7px 0;gap:6px}
- html:not([lang="en"]) .cmnav-actions{flex:1 1 auto}
- html:not([lang="en"]) .cmnav[data-workspaces="both"] .cmnav-actions{flex:1 1 100%;display:flex;flex-wrap:wrap}
+ html[data-cm-locale] .cmnav-inner{flex-wrap:wrap;padding:7px 0;gap:6px}
+ html[data-cm-locale] .cmnav-actions{flex:1 1 auto}
+ html[data-cm-locale] .cmnav[data-workspaces="both"] .cmnav-actions{flex:1 1 100%;display:flex;flex-wrap:wrap}
  .cm-localized-hero{grid-template-columns:1fr;gap:10px}
  .cm-localized-hero img{display:none!important}
 }
 @media(max-width:390px){
- html:not([lang="en"]) .cmnav-actions{flex:1 1 100%}
- html:not([lang="en"]) .cmnav-brand{flex:1}
+ html[data-cm-locale] .cmnav-actions{flex:1 1 100%}
+ html[data-cm-locale] .cmnav-brand{flex:1}
 }
+
+html[data-cm-locale] .price-card{min-width:0;overflow-wrap:anywhere}
+html[data-cm-locale] .cm-public-nav .cm-links{min-width:0}
+html[data-cm-locale] .cm-store-badges{max-width:100%;min-width:0}

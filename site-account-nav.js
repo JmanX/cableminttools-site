@@ -7,7 +7,7 @@
   const URL = 'https://kgbrhdjbeosljpwghxte.supabase.co';
   const KEY = 'sb_publishable_N8a6FEiRxjl1kz_k798nTQ_CsPpLo0y';
   const localeLabels = {"es":{"My Account":"Mi cuenta","Company Dashboard":"Panel de Company","Company":"Company","Dashboard":"Panel","Personal Workspace":"Espacio Personal","Personal":"Personal","Field Tools":"Herramientas de campo","Open Field Tools":"Abrir herramientas de campo"},"pt-BR":{"My Account":"Minha conta","Company Dashboard":"Painel Company","Company":"Company","Dashboard":"Painel","Personal Workspace":"Espaço pessoal","Personal":"Pessoal","Field Tools":"Ferramentas de campo","Open Field Tools":"Abrir ferramentas de campo"},"fr":{"My Account":"Mon compte","Company Dashboard":"Tableau de bord Company","Company":"Company","Dashboard":"Tableau de bord","Personal Workspace":"Espace personnel","Personal":"Personnel","Field Tools":"Outils de terrain","Open Field Tools":"Ouvrir les outils de terrain"}};
-  const tr = text => localeLabels[document.documentElement.lang]?.[text] || text;
+  const tr = text => localeLabels[document.documentElement.dataset?.cmLocale || document.documentElement.lang]?.[text] || text;
   const loginLinks = Array.from(document.querySelectorAll('a[href="/field-tools/?auth=login"]'));
   const signupLinks = Array.from(document.querySelectorAll('a[href="/field-tools/?auth=signup"]'));
   const companyLinks = Array.from(document.querySelectorAll('[data-cm-company-link]'));

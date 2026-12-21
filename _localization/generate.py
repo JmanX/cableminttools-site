@@ -31,7 +31,7 @@ def switch_html(page, code):
   p=html.Element('p',{'class':'cm-language-note'});p.text=note;bar+=html.tostring(p,encoding='unicode')
  return bar
 def head_extra(page):
- return '\n'.join(['<link rel="stylesheet" href="/site-language.css?v=1">']+[f'<link rel="alternate" hreflang="{code}" href="{ORIGIN}{route(page,code)}">' for code in LOCALES]+[f'<link rel="alternate" hreflang="x-default" href="{ORIGIN}{route(page,"en")}">'])
+ return '\n'.join(['<link rel="stylesheet" href="/site-language.css?v=2">']+[f'<link rel="alternate" hreflang="{code}" href="{ORIGIN}{route(page,code)}">' for code in LOCALES]+[f'<link rel="alternate" hreflang="x-default" href="{ORIGIN}{route(page,"en")}">'])
 def adapt_link(value,page,code):
  if not value or value.startswith(('#','mailto:','tel:','javascript:','data:')):return value
  absolute=u.urljoin(ORIGIN+route(page,'en'),value)
@@ -47,7 +47,7 @@ for page in PATHS:
  src=(ROOT/page).read_text()
  # Strip only artifacts inserted by this generator, so it is safe to rerun.
  src=re.sub(r'<nav class="cm-languages"[^>]*>.*?</nav>\s*','',src,count=1,flags=re.S)
- src=re.sub(r'<link rel="stylesheet" href="/site-language\.css\?v=1">\s*','',src)
+ src=re.sub(r'<link rel="stylesheet" href="/site-language\.css\?v=[12]">\s*','',src)
  src=re.sub(r'<link rel="alternate" hreflang="(?:en|es|pt-BR|fr|x-default)" href="https://cableminttools\.com/[^"]*">\s*','',src)
  doc=html.fromstring(src)
  strings=list(dict.fromkeys(' '.join(t.split()) for t in doc.xpath('//text()[not(ancestor::script or ancestor::style or ancestor::svg)]') if t.strip()))
@@ -55,10 +55,10 @@ for page in PATHS:
  # Minimal English patch: preserve every existing element and script except asset version.
  en=src.replace('</head>',head_extra(page)+'\n</head>',1)
  en=en.replace('<body>','<body>\n'+switch_html(page,'en'),1)
- en=re.sub(r'/site-account-nav\.js(?:\?v=[^"\']+)?','/site-account-nav.js?v=locale-1',en)
+ en=re.sub(r'/site-account-nav\.js(?:\?v=[^"\']+)?','/site-account-nav.js?v=locale-2',en)
  write(page,en)
  for code in ('es','pt-BR','fr'):
-  d=html.fromstring(src);d.set('lang',code)
+  d=html.fromstring(src);d.set('lang',code);d.set('data-cm-locale',code);d.set('translate','no')
   for t in d.xpath('//text()[not(ancestor::script or ancestor::style or ancestor::svg)]'):
    key=' '.join(t.split())
    if not key:continue
@@ -90,12 +90,12 @@ for page in PATHS:
       sub,*lines=subjects[code];val='mailto:support@cableminttools.com?'+u.urlencode({'subject':sub,'body':'\r\n'.join(lines)+'\r\n'},quote_via=u.quote)
      else:val=adapt_link(val,page,code)
      if a=='src' and val.startswith('/site-account-nav.js'):
-      val='/site-account-nav.js?v=locale-1'
+      val='/site-account-nav.js?v=locale-2'
      el.set(a,val)
    if el.tag=='style' and el.text:
     for key in ('Popular starting point','Best value','New estimating tool','New change-order tool'):
      el.text=el.text.replace('content:"'+key+'"','content:"'+CAT['attributes'][key][code]+'"')
-  head=d.find('head')
+  head=d.find('head');head.append(html.Element('meta',name='google',content='notranslate'))
   for node in html.fragments_fromstring(head_extra(page)):
    if not isinstance(node,str):head.append(node)
   # English banner is baked into the artwork. For localized home pages use a
