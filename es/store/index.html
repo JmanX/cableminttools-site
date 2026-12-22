@@ -146,7 +146,29 @@ html.cm-theme-store[data-cm-locale] .ribbon{max-width:90%}
 <link rel="alternate" hreflang="es" href="https://cableminttools.com/es/store/">
 <link rel="alternate" hreflang="pt-BR" href="https://cableminttools.com/pt-br/store/">
 <link rel="alternate" hreflang="fr" href="https://cableminttools.com/fr/store/">
-<link rel="alternate" hreflang="x-default" href="https://cableminttools.com/store/"></head>
+<link rel="alternate" hreflang="x-default" href="https://cableminttools.com/store/"><style id="cm-store-responsive-fix">
+/* Keep product badges separate from the artwork caption at every width. */
+.cm-theme-store .ribbon{top:145px;transform:translateY(-50%);line-height:1.2}
+@media(max-width:580px){
+ .cm-theme-store .ribbon{top:128px}
+ .cm-theme-store .site-header .nav{flex-wrap:nowrap;gap:8px;min-height:64px}
+ .cm-theme-store .site-header .brand{flex:1 1 auto;min-width:0;gap:7px;line-height:1.2}
+ .cm-theme-store .site-header .brand img{width:32px;height:32px;flex:none}
+ .cm-theme-store .site-header .brand span{min-width:0;white-space:normal}
+ .cm-theme-store .site-header .nav-right{flex:0 1 auto;min-width:0;max-width:46%;padding-bottom:0;justify-content:flex-end}
+ .cm-theme-store .site-header .nav-shop{white-space:normal;text-align:center;padding:8px 10px;line-height:1.25}
+}
+@media(max-width:480px){
+ .cm-theme-store .product-card .card-actions{display:grid;grid-template-columns:minmax(0,1fr);gap:9px;align-items:stretch;justify-content:stretch}
+ .cm-theme-store .product-card .card-actions .buy-direct{width:100%;white-space:normal;overflow-wrap:normal}
+ .cm-theme-store .product-card .card-actions .etsy-alt{justify-self:center;text-align:center}
+ .cm-theme-store .cm-reviews{padding:16px 12px}
+ .cm-theme-store .cm-review-form{padding:12px;min-width:0}
+ .cm-theme-store .cm-review-form fieldset{min-width:0;max-width:100%;margin:0}
+ .cm-theme-store .cm-review-form :is(input,select,textarea){min-width:0;max-width:100%}
+}
+</style>
+</head>
 <body>
 <nav class="cm-languages" aria-label="Idioma"><a href="/store/" hreflang="en" lang="en">English</a><a href="/es/store/" hreflang="es" lang="es" aria-current="page">Español</a><a href="/pt-br/store/" hreflang="pt-BR" lang="pt-BR">Português (Brasil)</a><a href="/fr/store/" hreflang="fr" lang="fr">Français</a></nav><script src="/site-locale.js?v=1"></script><a class="skip" href="#catalog">Ir a los productos</a>
 <header class="site-header"><nav class="wrap nav" aria-label="Navegación principal">
