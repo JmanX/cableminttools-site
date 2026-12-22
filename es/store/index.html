@@ -158,10 +158,12 @@ html.cm-theme-store[data-cm-locale] .ribbon{max-width:90%}
  .cm-theme-store .site-header .nav-right{flex:0 1 auto;min-width:0;max-width:46%;padding-bottom:0;justify-content:flex-end}
  .cm-theme-store .site-header .nav-shop{white-space:normal;text-align:center;padding:8px 10px;line-height:1.25}
 }
-@media(max-width:480px){
+@media(max-width:480px),(min-width:581px) and (max-width:820px){
  .cm-theme-store .product-card .card-actions{display:grid;grid-template-columns:minmax(0,1fr);gap:9px;align-items:stretch;justify-content:stretch}
  .cm-theme-store .product-card .card-actions .buy-direct{width:100%;white-space:normal;overflow-wrap:normal}
  .cm-theme-store .product-card .card-actions .etsy-alt{justify-self:center;text-align:center}
+}
+@media(max-width:480px){
  .cm-theme-store .cm-reviews{padding:16px 12px}
  .cm-theme-store .cm-review-form{padding:12px;min-width:0}
  .cm-theme-store .cm-review-form fieldset{min-width:0;max-width:100%;margin:0}
