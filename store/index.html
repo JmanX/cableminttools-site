@@ -149,6 +149,10 @@ html.cm-theme-store[data-cm-locale] .ribbon{max-width:90%}
 <link rel="alternate" hreflang="x-default" href="https://cableminttools.com/store/">
 <style id="cm-store-responsive-fix">
 /* Keep product badges separate from the artwork caption at every width. */
+/* Anchored products and reviews must clear the sticky header even when its navigation wraps. */
+.cm-theme-store .catalog{scroll-margin-top:90px}
+@media(min-width:581px) and (max-width:1280px){.cm-theme-store :is(.catalog,.product-card,.cm-reviews){scroll-margin-top:168px}}
+
 .cm-theme-store .ribbon{top:145px;transform:translateY(-50%);line-height:1.2}
 @media(max-width:580px){
  .cm-theme-store .ribbon{top:128px}
