@@ -1983,6 +1983,86 @@
       "es": "Ejemplo: Edificio A — Instalación de cámaras",
       "pt-BR": "Exemplo: Prédio A — Instalação de câmeras",
       "fr": "Exemple : Bâtiment A — Installation de caméras"
+    },
+    "Illustration of a field project workflow from estimating to handoff": {
+      "es": "Ilustración del flujo de trabajo de un proyecto, desde el presupuesto hasta la entrega",
+      "pt-BR": "Ilustração do fluxo de trabalho de um projeto, do orçamento à entrega",
+      "fr": "Illustration des étapes d’un projet, du devis à la livraison"
+    },
+    "Search CableMint products": {
+      "es": "Buscar productos CableMint",
+      "pt-BR": "Buscar produtos CableMint",
+      "fr": "Rechercher des produits CableMint"
+    },
+    "Search field tools...": {
+      "es": "Buscar herramientas de campo...",
+      "pt-BR": "Buscar ferramentas de campo...",
+      "fr": "Rechercher des outils de terrain…"
+    },
+    "Filter digital products": {
+      "es": "Filtrar productos digitales",
+      "pt-BR": "Filtrar produtos digitais",
+      "fr": "Filtrer les produits numériques"
+    },
+    "View Complete Field Documentation System on Etsy": {
+      "es": "Ver Sistema completo de documentación de campo en Etsy",
+      "pt-BR": "Ver Sistema completo de documentação de campo no Etsy",
+      "fr": "Voir Système complet de documentation de terrain sur Etsy"
+    },
+    "View Estimating + Change Order Bundle on Etsy": {
+      "es": "Ver Paquete de presupuestos y órdenes de cambio en Etsy",
+      "pt-BR": "Ver Pacote de orçamentos e aditivos no Etsy",
+      "fr": "Voir Lot devis et travaux modificatifs sur Etsy"
+    },
+    "View Low Voltage Estimate + Profit Calculator on Etsy": {
+      "es": "Ver Calculadora de presupuestos y ganancias de baja tensión en Etsy",
+      "pt-BR": "Ver Calculadora de orçamento e lucro de baixa tensão no Etsy",
+      "fr": "Voir Calculatrice de devis et de bénéfice courants faibles sur Etsy"
+    },
+    "View Change Order Tracker + Cost Calculator on Etsy": {
+      "es": "Ver Seguimiento de órdenes de cambio y calculadora de costos en Etsy",
+      "pt-BR": "Ver Controle de aditivos e calculadora de custos no Etsy",
+      "fr": "Voir Suivi des travaux modificatifs et calculatrice de coûts sur Etsy"
+    },
+    "View Low Voltage Cable + Device Tracker Bundle on Etsy": {
+      "es": "Ver Paquete de seguimiento de cables y equipos de baja tensión en Etsy",
+      "pt-BR": "Ver Pacote de controle de cabos e equipamentos de baixa tensão no Etsy",
+      "fr": "Voir Lot de suivi des câbles et équipements courants faibles sur Etsy"
+    },
+    "View CCTV Site Survey Kit on Etsy": {
+      "es": "Ver Kit de inspección de sitio CCTV en Etsy",
+      "pt-BR": "Ver Kit de vistoria técnica de CFTV no Etsy",
+      "fr": "Voir Kit de relevé de site vidéosurveillance sur Etsy"
+    },
+    "View Network Rack Documentation Kit on Etsy": {
+      "es": "Ver Kit de documentación de racks de red en Etsy",
+      "pt-BR": "Ver Kit de documentação de racks de rede no Etsy",
+      "fr": "Voir Kit de documentation des baies réseau sur Etsy"
+    },
+    "View Fiber Optic Documentation Kit on Etsy": {
+      "es": "Ver Kit de documentación de fibra óptica en Etsy",
+      "pt-BR": "Ver Kit de documentação de fibra óptica no Etsy",
+      "fr": "Voir Kit de documentation fibre optique sur Etsy"
+    },
+    "View Access Control Door Checklist + Tracker on Etsy": {
+      "es": "Ver Lista de verificación y seguimiento de puertas de control de acceso en Etsy",
+      "pt-BR": "Ver Checklist e controle de portas de controle de acesso no Etsy",
+      "fr": "Voir Liste de contrôle et suivi des portes de contrôle d’accès sur Etsy"
+    },
+    "Shop editable Excel workbooks for low-voltage estimating, change orders, CCTV, cable tracking, fiber, networking and access control. Instant digital downloads from CableMint Tools.": {
+      "es": "Compra libros Excel editables para presupuestos de baja tensión, órdenes de cambio, CCTV, registro de cables, fibra, redes y control de acceso. Descargas digitales inmediatas de CableMint Tools.",
+      "pt-BR": "Compre pastas de trabalho Excel editáveis para orçamentos de baixa tensão, aditivos, CFTV, controle de cabos, fibra, redes e controle de acesso. Downloads digitais imediatos da CableMint Tools.",
+      "fr": "Achetez des classeurs Excel modifiables pour les devis courants faibles, les travaux modificatifs, la vidéosurveillance, les câbles, la fibre, les réseaux et le contrôle d’accès. Téléchargements numériques instantanés CableMint Tools."
+    },
+    "CableMint Tools | Digital Downloads for the Field": {
+      "es": "CableMint Tools | Descargas digitales para el trabajo de campo",
+      "pt-BR": "CableMint Tools | Downloads digitais para trabalho em campo",
+      "fr": "CableMint Tools | Téléchargements numériques pour le terrain"
+    },
+    "Nine practical Excel tools for estimating, documenting and handing off low-voltage projects. Shop digital downloads directly or on Etsy.": {
+      "es": "Nueve herramientas Excel prácticas para presupuestar, documentar y entregar proyectos de baja tensión. Compra descargas digitales directamente o en Etsy.",
+      "pt-BR": "Nove ferramentas Excel práticas para orçar, documentar e entregar projetos de baixa tensão. Compre downloads digitais diretamente ou pelo Etsy.",
+      "fr": "Neuf outils Excel pratiques pour chiffrer, documenter et livrer les projets courants faibles. Achetez vos téléchargements directement ou sur Etsy."
     }
   },
   "device-capture/index.html": {
@@ -5368,6 +5448,1265 @@
       "es": ".",
       "pt-BR": ".",
       "fr": "."
+    }
+  },
+  "store/index.html": {
+    "Shop Low-Voltage Excel Tools & Field Documentation | CableMint Tools": {
+      "es": "Herramientas Excel de baja tensión y documentación de campo | CableMint Tools",
+      "pt-BR": "Ferramentas Excel de baixa tensão e documentação de campo | CableMint Tools",
+      "fr": "Outils Excel courants faibles et documentation de terrain | CableMint Tools"
+    },
+    "Skip to products": {
+      "es": "Ir a los productos",
+      "pt-BR": "Ir para os produtos",
+      "fr": "Aller aux produits"
+    },
+    "CableMint Tools": {
+      "es": "CableMint Tools",
+      "pt-BR": "CableMint Tools",
+      "fr": "CableMint Tools"
+    },
+    "Home": {
+      "es": "Inicio",
+      "pt-BR": "Início",
+      "fr": "Accueil"
+    },
+    "Free Calculators": {
+      "es": "Calculadoras gratis",
+      "pt-BR": "Calculadoras grátis",
+      "fr": "Calculatrices gratuites"
+    },
+    "Field Tools": {
+      "es": "Herramientas de campo",
+      "pt-BR": "Ferramentas de campo",
+      "fr": "Outils de terrain"
+    },
+    "Device Capture": {
+      "es": "Device Capture",
+      "pt-BR": "Device Capture",
+      "fr": "Device Capture"
+    },
+    "Company Plan": {
+      "es": "Plan Company",
+      "pt-BR": "Plano Company",
+      "fr": "Offre Company"
+    },
+    "Pricing": {
+      "es": "Precios",
+      "pt-BR": "Preços",
+      "fr": "Tarifs"
+    },
+    "Shop Downloads": {
+      "es": "Tienda de descargas",
+      "pt-BR": "Loja de arquivos",
+      "fr": "Boutique numérique"
+    },
+    "CableMint / Digital Field Tools": {
+      "es": "CableMint / Herramientas digitales de campo",
+      "pt-BR": "CableMint / Ferramentas digitais de campo",
+      "fr": "CableMint / Outils numériques de terrain"
+    },
+    "Less paperwork.": {
+      "es": "Menos papeleo.",
+      "pt-BR": "Menos papelada.",
+      "fr": "Moins de paperasse."
+    },
+    "More work done.": {
+      "es": "Más trabajo hecho.",
+      "pt-BR": "Mais trabalho feito.",
+      "fr": "Plus de travail accompli."
+    },
+    "Professional Excel tools to estimate the job, document the install, and hand off a cleaner project. Built for low-voltage techs and contractors who live in the field.": {
+      "es": "Herramientas profesionales de Excel para presupuestar, documentar la instalación y entregar un proyecto mejor organizado. Diseñadas para técnicos y contratistas de baja tensión que trabajan en campo.",
+      "pt-BR": "Ferramentas profissionais em Excel para orçar, documentar a instalação e entregar um projeto mais organizado. Feitas para técnicos e instaladores de baixa tensão que trabalham em campo.",
+      "fr": "Des outils Excel professionnels pour chiffrer les travaux, documenter l’installation et livrer un projet mieux organisé. Conçus pour les techniciens et entreprises de courants faibles sur le terrain."
+    },
+    "Explore all 9 tools": {
+      "es": "Explora las 9 herramientas",
+      "pt-BR": "Conheça as 9 ferramentas",
+      "fr": "Découvrir les 9 outils"
+    },
+    "↗": {
+      "es": "↗",
+      "pt-BR": "↗",
+      "fr": "↗"
+    },
+    "Try free calculators": {
+      "es": "Prueba las calculadoras gratis",
+      "pt-BR": "Experimente as calculadoras gratuitas",
+      "fr": "Essayer les calculatrices gratuites"
+    },
+    "→": {
+      "es": "→",
+      "pt-BR": "→",
+      "fr": "→"
+    },
+    "One-time purchase": {
+      "es": "Pago único",
+      "pt-BR": "Compra única",
+      "fr": "Achat unique"
+    },
+    "Editable Excel files": {
+      "es": "Archivos Excel editables",
+      "pt-BR": "Arquivos Excel editáveis",
+      "fr": "Fichiers Excel modifiables"
+    },
+    "Digital ZIP delivery": {
+      "es": "Entrega digital en ZIP",
+      "pt-BR": "Entrega digital em ZIP",
+      "fr": "Livraison numérique en ZIP"
+    },
+    "Illustrative project workflow": {
+      "es": "Ejemplo de flujo de trabajo de campo",
+      "pt-BR": "Exemplo de fluxo de trabalho em campo",
+      "fr": "Exemple de déroulement d’un projet"
+    },
+    "CABLEMINT / FIELD WORKFLOW": {
+      "es": "CABLEMINT / TRABAJO DE CAMPO",
+      "pt-BR": "CABLEMINT / TRABALHO EM CAMPO",
+      "fr": "CABLEMINT / TRAVAIL DE TERRAIN"
+    },
+    "PROJECT TOOLBOX": {
+      "es": "HERRAMIENTAS DEL PROYECTO",
+      "pt-BR": "FERRAMENTAS DO PROJETO",
+      "fr": "OUTILS DU PROJET"
+    },
+    "One site. One book.": {
+      "es": "Un sitio. Un libro.",
+      "pt-BR": "Um local. Um livro.",
+      "fr": "Un site. Un carnet."
+    },
+    "Organized": {
+      "es": "Organizado",
+      "pt-BR": "Organizado",
+      "fr": "Organisé"
+    },
+    "01": {
+      "es": "01",
+      "pt-BR": "01",
+      "fr": "01"
+    },
+    "Estimate the scope": {
+      "es": "Presupuesta el alcance",
+      "pt-BR": "Orce o escopo",
+      "fr": "Chiffrer les travaux"
+    },
+    "Labor · Materials · Margin": {
+      "es": "Mano de obra · Materiales · Margen",
+      "pt-BR": "Mão de obra · Materiais · Margem",
+      "fr": "Main-d’œuvre · Matériaux · Marge"
+    },
+    "PLAN ✓": {
+      "es": "PLANIFICA ✓",
+      "pt-BR": "PLANEJE ✓",
+      "fr": "PLANIFIER ✓"
+    },
+    "02": {
+      "es": "02",
+      "pt-BR": "02",
+      "fr": "02"
+    },
+    "Track the installation": {
+      "es": "Registra la instalación",
+      "pt-BR": "Registre a instalação",
+      "fr": "Suivre l’installation"
+    },
+    "Cables · Devices · Changes": {
+      "es": "Cables · Equipos · Cambios",
+      "pt-BR": "Cabos · Equipamentos · Alterações",
+      "fr": "Câbles · Équipements · Modifications"
+    },
+    "RECORD ✓": {
+      "es": "REGISTRA ✓",
+      "pt-BR": "REGISTRE ✓",
+      "fr": "NOTER ✓"
+    },
+    "03": {
+      "es": "03",
+      "pt-BR": "03",
+      "fr": "03"
+    },
+    "Document the handoff": {
+      "es": "Documenta la entrega",
+      "pt-BR": "Documente a entrega",
+      "fr": "Documenter la livraison"
+    },
+    "Testing · Punch List · Closeout": {
+      "es": "Pruebas · Lista de pendientes · Cierre",
+      "pt-BR": "Testes · Lista de pendências · Encerramento",
+      "fr": "Tests · Liste de réserves · Clôture"
+    },
+    "DELIVER ✓": {
+      "es": "ENTREGA ✓",
+      "pt-BR": "ENTREGUE ✓",
+      "fr": "LIVRER ✓"
+    },
+    "MADE FOR REAL FIELD WORK": {
+      "es": "HECHO PARA EL TRABAJO DE CAMPO",
+      "pt-BR": "FEITO PARA O TRABALHO EM CAMPO",
+      "fr": "CONÇU POUR LE TERRAIN"
+    },
+    "CM / TOOLS": {
+      "es": "CM / HERRAMIENTAS",
+      "pt-BR": "CM / FERRAMENTAS",
+      "fr": "CM / OUTILS"
+    },
+    "THE FIELD, ORGANIZED. ✓": {
+      "es": "TU TRABAJO, ORGANIZADO. ✓",
+      "pt-BR": "SEU TRABALHO, ORGANIZADO. ✓",
+      "fr": "VOTRE TERRAIN, ORGANISÉ. ✓"
+    },
+    "Editable .xlsx workbooks": {
+      "es": "Libros .xlsx editables",
+      "pt-BR": "Pastas de trabalho .xlsx editáveis",
+      "fr": "Classeurs .xlsx modifiables"
+    },
+    "Real worksheets, not flat PDFs": {
+      "es": "Hojas de cálculo reales, no PDF estáticos",
+      "pt-BR": "Planilhas reais, não PDFs estáticos",
+      "fr": "De vraies feuilles de calcul, pas des PDF figés"
+    },
+    "Instant digital delivery": {
+      "es": "Entrega digital inmediata",
+      "pt-BR": "Entrega digital imediata",
+      "fr": "Livraison numérique immédiate"
+    },
+    "Download ZIP files after purchase": {
+      "es": "Descarga los archivos ZIP tras la compra",
+      "pt-BR": "Baixe os arquivos ZIP após a compra",
+      "fr": "Téléchargez les fichiers ZIP après l’achat"
+    },
+    "Shop your way": {
+      "es": "Compra como prefieras",
+      "pt-BR": "Compre como preferir",
+      "fr": "Achetez à votre façon"
+    },
+    "Direct checkout or Etsy": {
+      "es": "Compra directa o por Etsy",
+      "pt-BR": "Compra direta ou pelo Etsy",
+      "fr": "Achat direct ou sur Etsy"
+    },
+    "Some direct checkouts may be unavailable. Etsy purchase links remain available on every product.": {
+      "es": "Es posible que algunas compras directas no estén disponibles. Los enlaces de compra en Etsy siguen disponibles para todos los productos.",
+      "pt-BR": "Algumas compras diretas podem estar indisponíveis. Os links de compra pelo Etsy continuam disponíveis em todos os produtos.",
+      "fr": "Certains achats directs peuvent être indisponibles. Les liens d’achat Etsy restent disponibles pour tous les produits."
+    },
+    "BUILT FOR TECHNICIANS. READY FOR THE FIELD.": {
+      "es": "DISEÑADO PARA TÉCNICOS. LISTO PARA EL CAMPO.",
+      "pt-BR": "FEITO PARA TÉCNICOS. PRONTO PARA O CAMPO.",
+      "fr": "CONÇU POUR LES TECHNICIENS. PRÊT POUR LE TERRAIN."
+    },
+    "Find your next field tool.": {
+      "es": "Encuentra tu próxima herramienta de campo.",
+      "pt-BR": "Encontre sua próxima ferramenta de campo.",
+      "fr": "Trouvez votre prochain outil de terrain."
+    },
+    "From your first quote to final closeout, find the workbook that fits your job. All prices are one-time purchases.": {
+      "es": "Desde el primer presupuesto hasta el cierre final, encuentra el libro adecuado para tu trabajo. Todos los precios corresponden a pagos únicos.",
+      "pt-BR": "Do primeiro orçamento ao encerramento, encontre a pasta de trabalho ideal. Todos os preços correspondem a compras únicas.",
+      "fr": "Du premier devis à la clôture du chantier, trouvez le classeur adapté à vos travaux. Tous les prix correspondent à des achats uniques."
+    },
+    "All tools": {
+      "es": "Todas las herramientas",
+      "pt-BR": "Todas as ferramentas",
+      "fr": "Tous les outils"
+    },
+    "9": {
+      "es": "9",
+      "pt-BR": "9",
+      "fr": "9"
+    },
+    "Estimating": {
+      "es": "Presupuestos",
+      "pt-BR": "Orçamentos",
+      "fr": "Devis"
+    },
+    "3": {
+      "es": "3",
+      "pt-BR": "3",
+      "fr": "3"
+    },
+    "Field documentation": {
+      "es": "Documentación de campo",
+      "pt-BR": "Documentação de campo",
+      "fr": "Documentation de terrain"
+    },
+    "6": {
+      "es": "6",
+      "pt-BR": "6",
+      "fr": "6"
+    },
+    "Bundles": {
+      "es": "Paquetes",
+      "pt-BR": "Pacotes",
+      "fr": "Lots"
+    },
+    "Showing all 9 tools": {
+      "es": "Mostrando las 9 herramientas",
+      "pt-BR": "Exibindo as 9 ferramentas",
+      "fr": "Les 9 outils sont affichés"
+    },
+    "CM / 01": {
+      "es": "CM / 01",
+      "pt-BR": "CM / 01",
+      "fr": "CM / 01"
+    },
+    "FIELD SERIES": {
+      "es": "SERIE DE CAMPO",
+      "pt-BR": "SÉRIE DE CAMPO",
+      "fr": "SÉRIE TERRAIN"
+    },
+    "THE FULL FIELD SYSTEM": {
+      "es": "SISTEMA COMPLETO DE CAMPO",
+      "pt-BR": "SISTEMA COMPLETO DE CAMPO",
+      "fr": "SYSTÈME TERRAIN COMPLET"
+    },
+    "DOCUMENTATION": {
+      "es": "DOCUMENTACIÓN",
+      "pt-BR": "DOCUMENTAÇÃO",
+      "fr": "DOCUMENTATION"
+    },
+    "7 Excel workbooks": {
+      "es": "7 libros Excel",
+      "pt-BR": "7 pastas de trabalho Excel",
+      "fr": "7 classeurs Excel"
+    },
+    "Complete Field Documentation System": {
+      "es": "Sistema completo de documentación de campo",
+      "pt-BR": "Sistema completo de documentação de campo",
+      "fr": "Système complet de documentation de terrain"
+    },
+    "Seven editable Excel workbooks in one ZIP: a complete 10-tab project documentation system, five specialized field documentation tools, and a bonus sample closeout portfolio. The same collection is available on Etsy.": {
+      "es": "Siete libros Excel editables en un ZIP: un sistema completo de documentación de proyectos de 10 pestañas, cinco herramientas especializadas y una carpeta de ejemplo para el cierre del proyecto. La misma colección está disponible en Etsy.",
+      "pt-BR": "Sete pastas de trabalho Excel editáveis em um ZIP: um sistema completo de documentação de projetos com 10 abas, cinco ferramentas especializadas e um portfólio de exemplo para encerramento. A mesma coleção está disponível no Etsy.",
+      "fr": "Sept classeurs Excel modifiables dans un ZIP : un système complet de documentation de projet à 10 onglets, cinq outils spécialisés et un dossier de clôture type en bonus. La même collection est disponible sur Etsy."
+    },
+    "Master Field Documentation System (10 tabs)": {
+      "es": "Sistema maestro de documentación de campo (10 pestañas)",
+      "pt-BR": "Sistema principal de documentação de campo (10 abas)",
+      "fr": "Système principal de documentation de terrain (10 onglets)"
+    },
+    "Cable + Device Tracker, CCTV Survey, Network Rack": {
+      "es": "Registro de cables y equipos, inspección CCTV, rack de red",
+      "pt-BR": "Controle de cabos e equipamentos, vistoria CFTV, rack de rede",
+      "fr": "Suivi des câbles et équipements, relevé CCTV, baie réseau"
+    },
+    "Fiber Optic Kit, Access Control Tracker, bonus sample closeout portfolio": {
+      "es": "Kit de fibra óptica, registro de control de acceso y carpeta de cierre de ejemplo",
+      "pt-BR": "Kit de fibra óptica, controle de acesso e portfólio de encerramento de exemplo",
+      "fr": "Kit fibre optique, suivi du contrôle d’accès et dossier de clôture type"
+    },
+    "$79.99": {
+      "es": "$79.99",
+      "pt-BR": "$79.99",
+      "fr": "$79.99"
+    },
+    "View on Etsy": {
+      "es": "Ver en Etsy",
+      "pt-BR": "Ver no Etsy",
+      "fr": "Voir sur Etsy"
+    },
+    "Prefer Etsy?": {
+      "es": "¿Prefieres Etsy?",
+      "pt-BR": "Prefere Etsy?",
+      "fr": "Vous préférez Etsy ?"
+    },
+    "COMPLETE TOOLKIT": {
+      "es": "KIT COMPLETO",
+      "pt-BR": "KIT COMPLETO",
+      "fr": "KIT COMPLET"
+    },
+    "CM / 02": {
+      "es": "CM / 02",
+      "pt-BR": "CM / 02",
+      "fr": "CM / 02"
+    },
+    "QUOTE · TRACK · FINISH": {
+      "es": "PRESUPUESTA · REGISTRA · ENTREGA",
+      "pt-BR": "ORCE · REGISTRE · ENTREGUE",
+      "fr": "DEVIS · SUIVI · LIVRAISON"
+    },
+    "ESTIMATING": {
+      "es": "PRESUPUESTOS",
+      "pt-BR": "ORÇAMENTOS",
+      "fr": "DEVIS"
+    },
+    "2 Excel workbooks": {
+      "es": "2 libros Excel",
+      "pt-BR": "2 pastas de trabalho Excel",
+      "fr": "2 classeurs Excel"
+    },
+    "Estimating + Change Order Bundle": {
+      "es": "Paquete de presupuestos y órdenes de cambio",
+      "pt-BR": "Pacote de orçamentos e aditivos",
+      "fr": "Lot devis et travaux modificatifs"
+    },
+    "Get the estimator and change order tracker together, so you can price the original job and manage added scope separately.": {
+      "es": "Obtén la calculadora de presupuestos y el registro de órdenes de cambio juntos, para cotizar el trabajo original y gestionar por separado el alcance adicional.",
+      "pt-BR": "Tenha o calculador de orçamentos e o controle de aditivos juntos para precificar o serviço original e gerenciar o escopo adicional separadamente.",
+      "fr": "Associez le calculateur de devis et le suivi des travaux modificatifs pour chiffrer le chantier initial et gérer séparément les travaux supplémentaires."
+    },
+    "Estimate + Profit Calculator workbook": {
+      "es": "Libro de presupuestos y cálculo de ganancias",
+      "pt-BR": "Pasta de trabalho de orçamento e lucro",
+      "fr": "Classeur de devis et calcul de bénéfice"
+    },
+    "Change Order Tracker workbook": {
+      "es": "Libro de seguimiento de órdenes de cambio",
+      "pt-BR": "Pasta de trabalho de controle de aditivos",
+      "fr": "Classeur de suivi des travaux modificatifs"
+    },
+    "Both complete Excel workbooks in one download": {
+      "es": "Ambos libros Excel completos en una descarga",
+      "pt-BR": "As duas pastas Excel completas em um download",
+      "fr": "Les deux classeurs Excel complets en un téléchargement"
+    },
+    "$59.99": {
+      "es": "$59.99",
+      "pt-BR": "$59.99",
+      "fr": "$59.99"
+    },
+    "SAVE $9.99": {
+      "es": "AHORRA $9.99",
+      "pt-BR": "ECONOMIZE $9.99",
+      "fr": "ÉCONOMISEZ $9.99"
+    },
+    "CM / 03": {
+      "es": "CM / 03",
+      "pt-BR": "CM / 03",
+      "fr": "CM / 03"
+    },
+    "QUOTES & MARGINS": {
+      "es": "PRESUPUESTOS Y MÁRGENES",
+      "pt-BR": "ORÇAMENTOS E MARGENS",
+      "fr": "DEVIS ET MARGES"
+    },
+    "10 worksheets": {
+      "es": "10 hojas de cálculo",
+      "pt-BR": "10 planilhas",
+      "fr": "10 feuilles de calcul"
+    },
+    "Low Voltage Estimate + Profit Calculator": {
+      "es": "Calculadora de presupuestos y ganancias de baja tensión",
+      "pt-BR": "Calculadora de orçamento e lucro de baixa tensão",
+      "fr": "Calculatrice de devis et de bénéfice courants faibles"
+    },
+    "Build contractor quotes while keeping labor, materials, overhead, contingency, and estimated profit visible to your team.": {
+      "es": "Prepara presupuestos de contratista con los costos de mano de obra, materiales, gastos generales, contingencias y ganancias estimadas visibles para tu equipo.",
+      "pt-BR": "Elabore orçamentos de instalações mantendo mão de obra, materiais, despesas gerais, contingências e lucro estimado visíveis para sua equipe.",
+      "fr": "Préparez des devis en gardant visibles pour votre équipe la main-d’œuvre, les matériaux, les frais généraux, les imprévus et le bénéfice estimé."
+    },
+    "Estimate builder and labor/material references": {
+      "es": "Generador de presupuestos y referencias de mano de obra/materiales",
+      "pt-BR": "Montagem de orçamentos e referências de mão de obra/materiais",
+      "fr": "Élaboration des devis et références main-d’œuvre/matériaux"
+    },
+    "Customer quote summary and detail": {
+      "es": "Resumen y detalle de la cotización para el cliente",
+      "pt-BR": "Resumo e detalhamento do orçamento para o cliente",
+      "fr": "Récapitulatif et détail du devis client"
+    },
+    "Internal pricing dashboard and bid checklist": {
+      "es": "Panel interno de precios y lista de verificación de ofertas",
+      "pt-BR": "Painel interno de preços e checklist de propostas",
+      "fr": "Tableau de bord interne des prix et liste de contrôle des offres"
+    },
+    "$39.99": {
+      "es": "$39.99",
+      "pt-BR": "$39.99",
+      "fr": "$39.99"
+    },
+    "CM / 04": {
+      "es": "CM / 04",
+      "pt-BR": "CM / 04",
+      "fr": "CM / 04"
+    },
+    "SCOPE UNDER CONTROL": {
+      "es": "ALCANCE BAJO CONTROL",
+      "pt-BR": "ESCOPO SOB CONTROLE",
+      "fr": "TRAVAUX SOUS CONTRÔLE"
+    },
+    "Change Order Tracker + Cost Calculator": {
+      "es": "Seguimiento de órdenes de cambio y calculadora de costos",
+      "pt-BR": "Controle de aditivos e calculadora de custos",
+      "fr": "Suivi des travaux modificatifs et calculatrice de coûts"
+    },
+    "Track additional scope from pricing through authorization, schedule impact, invoicing, and payment.": {
+      "es": "Da seguimiento al alcance adicional desde la cotización y autorización hasta el impacto en el cronograma, la facturación y el pago.",
+      "pt-BR": "Acompanhe o escopo adicional desde a precificação e autorização até o impacto no cronograma, faturamento e pagamento.",
+      "fr": "Suivez les travaux supplémentaires du chiffrage à l’autorisation, aux délais, à la facturation et au paiement."
+    },
+    "Cost builder and change order log": {
+      "es": "Calculadora de costos y registro de órdenes de cambio",
+      "pt-BR": "Calculadora de custos e registro de aditivos",
+      "fr": "Calcul des coûts et registre des travaux modificatifs"
+    },
+    "Approval, schedule and billing trackers": {
+      "es": "Seguimiento de aprobaciones, cronograma y facturación",
+      "pt-BR": "Controle de aprovações, cronograma e faturamento",
+      "fr": "Suivi des validations, du planning et de la facturation"
+    },
+    "Customer-ready summary and financial dashboard": {
+      "es": "Resumen listo para el cliente y panel financiero",
+      "pt-BR": "Resumo pronto para o cliente e painel financeiro",
+      "fr": "Synthèse pour le client et tableau de bord financier"
+    },
+    "$29.99": {
+      "es": "$29.99",
+      "pt-BR": "$29.99",
+      "fr": "$29.99"
+    },
+    "CM / 05": {
+      "es": "CM / 05",
+      "pt-BR": "CM / 05",
+      "fr": "CM / 05"
+    },
+    "CABLES & DEVICES": {
+      "es": "CABLES Y EQUIPOS",
+      "pt-BR": "CABOS E EQUIPAMENTOS",
+      "fr": "CÂBLES ET ÉQUIPEMENTS"
+    },
+    "FIELD RECORDS": {
+      "es": "REGISTROS DE CAMPO",
+      "pt-BR": "REGISTROS DE CAMPO",
+      "fr": "RELEVÉS DE TERRAIN"
+    },
+    "7 worksheets": {
+      "es": "7 hojas de cálculo",
+      "pt-BR": "7 planilhas",
+      "fr": "7 feuilles de calcul"
+    },
+    "Low Voltage Cable + Device Tracker Bundle": {
+      "es": "Paquete de seguimiento de cables y equipos de baja tensión",
+      "pt-BR": "Pacote de controle de cabos e equipamentos de baixa tensão",
+      "fr": "Lot de suivi des câbles et équipements courants faibles"
+    },
+    "Keep cable runs, device details, patch-panel ports, and field documentation together in one editable Excel workbook.": {
+      "es": "Reúne tendidos de cable, datos de equipos, puertos de paneles de parcheo y documentación de campo en un libro Excel editable.",
+      "pt-BR": "Reúna rotas de cabos, dados dos equipamentos, portas de patch panels e documentação de campo em uma pasta Excel editável.",
+      "fr": "Regroupez les liaisons de câbles, les informations sur les équipements, les ports des panneaux de brassage et les relevés de terrain dans un classeur Excel modifiable."
+    },
+    "Cable run labels, endpoints, and installation records": {
+      "es": "Etiquetas de cables, puntos de conexión y registros de instalación",
+      "pt-BR": "Etiquetas de cabos, pontos de conexão e registros de instalação",
+      "fr": "Étiquettes de câbles, extrémités et relevés d’installation"
+    },
+    "Device/IP details, patch-panel schedules, and equipment inventory": {
+      "es": "Datos de equipos/IP, listados de paneles de parcheo e inventario de equipos",
+      "pt-BR": "Dados de equipamentos/IP, mapas de patch panels e inventário de equipamentos",
+      "fr": "Informations équipements/IP, tableaux de brassage et inventaire"
+    },
+    "Materials tracker, punch list, and built-in instructions": {
+      "es": "Registro de materiales, lista de pendientes e instrucciones",
+      "pt-BR": "Controle de materiais, lista de pendências e instruções incluídas",
+      "fr": "Suivi des matériaux, liste de réserves et instructions intégrées"
+    },
+    "$12.99": {
+      "es": "$12.99",
+      "pt-BR": "$12.99",
+      "fr": "$12.99"
+    },
+    "CM / 06": {
+      "es": "CM / 06",
+      "pt-BR": "CM / 06",
+      "fr": "CM / 06"
+    },
+    "CAMERA PLANNING": {
+      "es": "PLANIFICACIÓN DE CÁMARAS",
+      "pt-BR": "PLANEJAMENTO DE CÂMERAS",
+      "fr": "PLANIFICATION DES CAMÉRAS"
+    },
+    "SITE SURVEYS": {
+      "es": "INSPECCIONES DE SITIO",
+      "pt-BR": "VISTORIAS TÉCNICAS",
+      "fr": "RELEVÉS DE SITE"
+    },
+    "9 worksheets": {
+      "es": "9 hojas de cálculo",
+      "pt-BR": "9 planilhas",
+      "fr": "9 feuilles de calcul"
+    },
+    "CCTV Site Survey Kit": {
+      "es": "Kit de inspección de sitio CCTV",
+      "pt-BR": "Kit de vistoria técnica de CFTV",
+      "fr": "Kit de relevé de site vidéosurveillance"
+    },
+    "Plan security camera installations and organize survey findings in an editable Excel workbook for low-voltage teams.": {
+      "es": "Planifica instalaciones de cámaras de seguridad y organiza los resultados de la inspección en un libro Excel editable para equipos de baja tensión.",
+      "pt-BR": "Planeje instalações de câmeras de segurança e organize os resultados da vistoria em uma pasta Excel editável para equipes de baixa tensão.",
+      "fr": "Planifiez les installations de caméras de sécurité et organisez les relevés dans un classeur Excel modifiable pour les équipes courants faibles."
+    },
+    "Site details, camera schedules, placement and coverage plans": {
+      "es": "Datos del sitio, listados de cámaras y planes de ubicación y cobertura",
+      "pt-BR": "Dados do local, listas de câmeras e planos de posicionamento e cobertura",
+      "fr": "Données du site, listes de caméras, plans d’implantation et de couverture"
+    },
+    "Network, PoE, storage and cable-route planning": {
+      "es": "Planificación de red, PoE, almacenamiento y rutas de cables",
+      "pt-BR": "Planejamento de rede, PoE, armazenamento e rotas de cabos",
+      "fr": "Planification du réseau, du PoE, du stockage et des cheminements de câbles"
+    },
+    "Materials and project handoff documentation": {
+      "es": "Materiales y documentación de entrega del proyecto",
+      "pt-BR": "Materiais e documentação de entrega do projeto",
+      "fr": "Matériaux et documentation de livraison du projet"
+    },
+    "$16.99": {
+      "es": "$16.99",
+      "pt-BR": "$16.99",
+      "fr": "$16.99"
+    },
+    "CM / 07": {
+      "es": "CM / 07",
+      "pt-BR": "CM / 07",
+      "fr": "CM / 07"
+    },
+    "RACK & PORT MAPS": {
+      "es": "MAPAS DE RACKS Y PUERTOS",
+      "pt-BR": "MAPAS DE RACKS E PORTAS",
+      "fr": "PLANS DE BAIES ET PORTS"
+    },
+    "NETWORKING": {
+      "es": "REDES",
+      "pt-BR": "REDES",
+      "fr": "RÉSEAUX"
+    },
+    "Network Rack Documentation Kit": {
+      "es": "Kit de documentación de racks de red",
+      "pt-BR": "Kit de documentação de racks de rede",
+      "fr": "Kit de documentation des baies réseau"
+    },
+    "Document rack equipment, patch panels, switch ports, IP addressing, power, and cable labels in one editable Excel workbook.": {
+      "es": "Documenta equipos en racks, paneles de parcheo, puertos de switches, direccionamiento IP, alimentación y etiquetas de cables en un libro Excel editable.",
+      "pt-BR": "Documente equipamentos em racks, patch panels, portas de switches, endereçamento IP, alimentação e etiquetas de cabos em uma pasta Excel editável.",
+      "fr": "Documentez les équipements en baie, les panneaux de brassage, les ports des commutateurs, l’adressage IP, l’alimentation et les étiquettes de câbles dans un classeur Excel modifiable."
+    },
+    "Rack overview and equipment elevation": {
+      "es": "Vista general del rack y elevación de equipos",
+      "pt-BR": "Visão geral do rack e posição dos equipamentos",
+      "fr": "Vue d’ensemble de la baie et plan d’implantation des équipements"
+    },
+    "Patch-panel, switch-port, device and IP schedules": {
+      "es": "Listados de paneles de parcheo, puertos de switches, equipos e IP",
+      "pt-BR": "Mapas de patch panels, portas de switches, equipamentos e IP",
+      "fr": "Tableaux de brassage, ports de commutateurs, équipements et IP"
+    },
+    "Power/UPS planning, cable labels, and punch list": {
+      "es": "Planificación de alimentación/UPS, etiquetas de cables y pendientes",
+      "pt-BR": "Planejamento de energia/nobreak, etiquetas de cabos e lista de pendências",
+      "fr": "Planification de l’alimentation/onduleur, étiquettes de câbles et liste de réserves"
+    },
+    "CM / 08": {
+      "es": "CM / 08",
+      "pt-BR": "CM / 08",
+      "fr": "CM / 08"
+    },
+    "FIBER & TEST RESULTS": {
+      "es": "FIBRA Y RESULTADOS DE PRUEBAS",
+      "pt-BR": "FIBRA E RESULTADOS DE TESTES",
+      "fr": "FIBRE ET RÉSULTATS DES TESTS"
+    },
+    "FIBER OPTICS": {
+      "es": "FIBRA ÓPTICA",
+      "pt-BR": "FIBRA ÓPTICA",
+      "fr": "FIBRE OPTIQUE"
+    },
+    "Fiber Optic Documentation Kit": {
+      "es": "Kit de documentación de fibra óptica",
+      "pt-BR": "Kit de documentação de fibra óptica",
+      "fr": "Kit de documentation fibre optique"
+    },
+    "Document fiber cable runs, strand assignments, splices, panel ports, test results, and project handoff in one editable Excel workbook.": {
+      "es": "Documenta tendidos de fibra, asignaciones de hilos, empalmes, puertos de paneles, resultados de pruebas y entrega del proyecto en un libro Excel editable.",
+      "pt-BR": "Documente rotas de fibra, atribuições de fibras, fusões, portas dos painéis, resultados de testes e entrega do projeto em uma pasta Excel editável.",
+      "fr": "Documentez les liaisons fibre, l’affectation des brins, les épissures, les ports des panneaux, les résultats des tests et la livraison du projet dans un classeur Excel modifiable."
+    },
+    "Fiber cable register, strand tracking and splice schedules": {
+      "es": "Registro de cables de fibra, seguimiento de hilos y listados de empalmes",
+      "pt-BR": "Registro de cabos ópticos, controle de fibras e listas de emendas",
+      "fr": "Registre des câbles optiques, suivi des brins et tableaux d’épissures"
+    },
+    "Panel and port maps, OTDR test log and loss budget": {
+      "es": "Mapas de paneles y puertos, registro de pruebas OTDR y presupuesto de pérdidas",
+      "pt-BR": "Mapas de painéis e portas, registro de testes OTDR e orçamento de perdas",
+      "fr": "Plans des panneaux et ports, relevés OTDR et budget optique"
+    },
+    "Materials, punch list and closeout checklist": {
+      "es": "Materiales, lista de pendientes y lista de verificación de cierre",
+      "pt-BR": "Materiais, lista de pendências e checklist de encerramento",
+      "fr": "Matériaux, liste de réserves et liste de contrôle de clôture"
+    },
+    "$17.99": {
+      "es": "$17.99",
+      "pt-BR": "$17.99",
+      "fr": "$17.99"
+    },
+    "CM / 09": {
+      "es": "CM / 09",
+      "pt-BR": "CM / 09",
+      "fr": "CM / 09"
+    },
+    "DOOR & DEVICE RECORDS": {
+      "es": "REGISTROS DE PUERTAS Y EQUIPOS",
+      "pt-BR": "REGISTROS DE PORTAS E EQUIPAMENTOS",
+      "fr": "RELEVÉS DE PORTES ET ÉQUIPEMENTS"
+    },
+    "ACCESS CONTROL": {
+      "es": "CONTROL DE ACCESO",
+      "pt-BR": "CONTROLE DE ACESSO",
+      "fr": "CONTRÔLE D’ACCÈS"
+    },
+    "Access Control Door Checklist + Tracker": {
+      "es": "Lista de verificación y seguimiento de puertas de control de acceso",
+      "pt-BR": "Checklist e controle de portas de controle de acesso",
+      "fr": "Liste de contrôle et suivi des portes de contrôle d’accès"
+    },
+    "Document access-control door installations, wiring, commissioning, and project handoff in one editable Excel workbook.": {
+      "es": "Documenta instalaciones de control de acceso en puertas, cableado, puesta en servicio y entrega del proyecto en un libro Excel editable.",
+      "pt-BR": "Documente instalações de controle de acesso em portas, cabeamento, comissionamento e entrega do projeto em uma pasta Excel editável.",
+      "fr": "Documentez les installations de contrôle d’accès aux portes, le câblage, la mise en service et la livraison du projet dans un classeur Excel modifiable."
+    },
+    "Door schedules, readers, locks, REX and DPS device details": {
+      "es": "Listados de puertas, lectores, cerraduras y dispositivos REX y DPS",
+      "pt-BR": "Listas de portas, leitores, fechaduras e dispositivos REX e DPS",
+      "fr": "Listes de portes, lecteurs, serrures et dispositifs REX et DPS"
+    },
+    "Controller I/O wiring, cabling, power and programming records": {
+      "es": "Registros de cableado de E/S del controlador, alimentación y programación",
+      "pt-BR": "Registros de cabeamento de E/S do controlador, alimentação e programação",
+      "fr": "Relevés de câblage des E/S du contrôleur, alimentation et programmation"
+    },
+    "Testing, punch list and final handoff checklists": {
+      "es": "Pruebas, lista de pendientes y listas de verificación de entrega final",
+      "pt-BR": "Testes, lista de pendências e checklists de entrega final",
+      "fr": "Tests, liste de réserves et listes de contrôle de livraison finale"
+    },
+    "$15.99": {
+      "es": "$15.99",
+      "pt-BR": "$15.99",
+      "fr": "$15.99"
+    },
+    "No matching tools found.": {
+      "es": "No se encontraron herramientas.",
+      "pt-BR": "Nenhuma ferramenta encontrada.",
+      "fr": "Aucun outil correspondant."
+    },
+    "Try another keyword or view the full CableMint collection.": {
+      "es": "Prueba otra palabra clave o consulta toda la colección CableMint.",
+      "pt-BR": "Tente outra palavra-chave ou veja toda a coleção CableMint.",
+      "fr": "Essayez un autre mot-clé ou consultez toute la collection CableMint."
+    },
+    "Show all tools": {
+      "es": "Mostrar todas las herramientas",
+      "pt-BR": "Mostrar todas as ferramentas",
+      "fr": "Afficher tous les outils"
+    },
+    "SIMPLE FROM START TO FINISH": {
+      "es": "SENCILLO DE PRINCIPIO A FIN",
+      "pt-BR": "SIMPLES DO INÍCIO AO FIM",
+      "fr": "SIMPLE DU DÉBUT À LA FIN"
+    },
+    "Digital tools.": {
+      "es": "Herramientas digitales.",
+      "pt-BR": "Ferramentas digitais.",
+      "fr": "Des outils numériques."
+    },
+    "No complicated setup.": {
+      "es": "Sin configuraciones complicadas.",
+      "pt-BR": "Sem configuração complicada.",
+      "fr": "Sans configuration complexe."
+    },
+    "Purchase the workbook you need, download the ZIP, and use your own project information. No CableMint account is required for these one-time digital downloads.": {
+      "es": "Compra el libro que necesites, descarga el ZIP y utiliza los datos de tu propio proyecto. No necesitas una cuenta CableMint para estas descargas de pago único.",
+      "pt-BR": "Compre a pasta de trabalho de que precisa, baixe o ZIP e use os dados do seu projeto. Não é necessário ter uma conta CableMint para estes downloads de compra única.",
+      "fr": "Achetez le classeur dont vous avez besoin, téléchargez le ZIP et utilisez les données de votre projet. Aucun compte CableMint n’est requis pour ces achats numériques uniques."
+    },
+    "Pick your tool": {
+      "es": "Elige tu herramienta",
+      "pt-BR": "Escolha sua ferramenta",
+      "fr": "Choisissez votre outil"
+    },
+    "Choose an individual workbook or a multi-workbook bundle.": {
+      "es": "Elige un libro individual o un paquete de varios libros.",
+      "pt-BR": "Escolha uma pasta de trabalho individual ou um pacote com várias.",
+      "fr": "Choisissez un classeur individuel ou un lot de plusieurs classeurs."
+    },
+    "Check out securely": {
+      "es": "Paga de forma segura",
+      "pt-BR": "Pague com segurança",
+      "fr": "Payez en toute sécurité"
+    },
+    "Buy directly through Dodo Payments, or choose Etsy.": {
+      "es": "Compra directamente mediante Dodo Payments o elige Etsy.",
+      "pt-BR": "Compre diretamente pelo Dodo Payments ou escolha o Etsy.",
+      "fr": "Achetez directement via Dodo Payments ou choisissez Etsy."
+    },
+    "Download and put it to work": {
+      "es": "Descarga y empieza a trabajar",
+      "pt-BR": "Baixe e comece a trabalhar",
+      "fr": "Téléchargez et commencez à travailler"
+    },
+    "Extract the ZIP, read the README, and open the Excel workbook.": {
+      "es": "Extrae el ZIP, lee el archivo README y abre el libro Excel.",
+      "pt-BR": "Extraia o ZIP, leia o arquivo README e abra a pasta de trabalho Excel.",
+      "fr": "Extrayez le ZIP, lisez le fichier README et ouvrez le classeur Excel."
+    },
+    "Quick questions": {
+      "es": "Preguntas frecuentes",
+      "pt-BR": "Perguntas frequentes",
+      "fr": "Questions fréquentes"
+    },
+    "What exactly do I receive?": {
+      "es": "¿Qué recibo exactamente?",
+      "pt-BR": "O que recebo exatamente?",
+      "fr": "Que vais-je recevoir exactement ?"
+    },
+    "A digital ZIP download containing editable Excel (.xlsx) workbook(s) and setup instructions. No physical item is shipped.": {
+      "es": "Una descarga digital ZIP con uno o más libros Excel (.xlsx) editables e instrucciones de uso. No se envía ningún artículo físico.",
+      "pt-BR": "Um download digital ZIP contendo uma ou mais pastas de trabalho Excel (.xlsx) editáveis e instruções de uso. Nenhum item físico será enviado.",
+      "fr": "Un téléchargement ZIP contenant un ou plusieurs classeurs Excel (.xlsx) modifiables et des instructions. Aucun article physique n’est expédié."
+    },
+    "Do I need a subscription?": {
+      "es": "¿Necesito una suscripción?",
+      "pt-BR": "Preciso de uma assinatura?",
+      "fr": "Un abonnement est-il nécessaire ?"
+    },
+    "No. These nine downloads are one-time purchases, separate from CableMint Field Tools Pro subscriptions.": {
+      "es": "No. Estas nueve descargas son compras únicas, independientes de las suscripciones a CableMint Field Tools Pro.",
+      "pt-BR": "Não. Estes nove downloads são compras únicas, separadas das assinaturas do CableMint Field Tools Pro.",
+      "fr": "Non. Ces neuf téléchargements sont des achats uniques, distincts des abonnements à CableMint Field Tools Pro."
+    },
+    "Can I use Google Sheets?": {
+      "es": "¿Puedo usar Google Sheets?",
+      "pt-BR": "Posso usar o Google Sheets?",
+      "fr": "Puis-je utiliser Google Sheets ?"
+    },
+    "These files are delivered as Excel workbooks. If you import them into Google Sheets, please check formulas and layout because conversion may change workbook behavior.": {
+      "es": "Estos archivos se entregan como libros Excel. Si los importas a Google Sheets, verifica las fórmulas y el diseño, ya que la conversión puede cambiar su funcionamiento.",
+      "pt-BR": "Os arquivos são entregues como pastas de trabalho Excel. Se você importar para o Google Sheets, verifique as fórmulas e o layout, pois a conversão pode alterar o funcionamento.",
+      "fr": "Les fichiers sont fournis sous forme de classeurs Excel. Si vous les importez dans Google Sheets, vérifiez les formules et la mise en page, car la conversion peut modifier leur fonctionnement."
+    },
+    "Can I buy through Etsy instead?": {
+      "es": "¿Puedo comprar por Etsy?",
+      "pt-BR": "Posso comprar pelo Etsy?",
+      "fr": "Puis-je acheter sur Etsy ?"
+    },
+    "Yes. Every product includes a “Prefer Etsy?” link as an alternative to direct checkout.": {
+      "es": "Sí. Cada producto incluye un enlace a Etsy como alternativa a la compra directa.",
+      "pt-BR": "Sim. Cada produto inclui um link para o Etsy como alternativa à compra direta.",
+      "fr": "Oui. Chaque produit propose un lien Etsy comme alternative à l’achat direct."
+    },
+    "Where can I get help?": {
+      "es": "¿Dónde puedo recibir ayuda?",
+      "pt-BR": "Onde posso obter ajuda?",
+      "fr": "Où puis-je obtenir de l’aide ?"
+    },
+    "Visit": {
+      "es": "Visita",
+      "pt-BR": "Acesse",
+      "fr": "Consultez"
+    },
+    "CableMint Support": {
+      "es": "Soporte de CableMint",
+      "pt-BR": "Suporte CableMint",
+      "fr": "L’assistance CableMint"
+    },
+    "for download or product assistance. See our": {
+      "es": "para ayuda con descargas o productos. Consulta nuestra",
+      "pt-BR": "para obter ajuda com downloads ou produtos. Consulte nossa",
+      "fr": "pour toute aide concernant les téléchargements ou les produits. Consultez notre"
+    },
+    "refund policy": {
+      "es": "política de reembolsos",
+      "pt-BR": "política de reembolso",
+      "fr": "politique de remboursement"
+    },
+    "and": {
+      "es": "y nuestros",
+      "pt-BR": "e nossos",
+      "fr": "et nos"
+    },
+    "terms": {
+      "es": "términos",
+      "pt-BR": "termos",
+      "fr": "conditions"
+    },
+    ".": {
+      "es": ".",
+      "pt-BR": ".",
+      "fr": "."
+    },
+    "Practical tools for low-voltage, security, and network professionals. One site. One book.": {
+      "es": "Herramientas prácticas para profesionales de baja tensión, seguridad y redes. Un sitio. Un libro.",
+      "pt-BR": "Ferramentas práticas para profissionais de baixa tensão, segurança e redes. Um local. Um livro.",
+      "fr": "Outils pratiques pour les professionnels des courants faibles, de la sécurité et des réseaux. Un site. Un carnet."
+    },
+    "Support": {
+      "es": "Soporte",
+      "pt-BR": "Suporte",
+      "fr": "Assistance"
+    },
+    "Terms": {
+      "es": "Términos",
+      "pt-BR": "Termos",
+      "fr": "Conditions"
+    },
+    "Privacy": {
+      "es": "Privacidad",
+      "pt-BR": "Privacidade",
+      "fr": "Confidentialité"
+    },
+    "Refunds": {
+      "es": "Reembolsos",
+      "pt-BR": "Reembolsos",
+      "fr": "Remboursements"
+    }
+  },
+  "store-dynamic": {
+    "Customer reviews": {
+      "es": "Reseñas de clientes",
+      "pt-BR": "Avaliações de clientes",
+      "fr": "Avis des clients"
+    },
+    "Reviews from verified direct purchases. Your name can be hidden.": {
+      "es": "Reseñas de compras directas verificadas. Puedes ocultar tu nombre.",
+      "pt-BR": "Avaliações de compras diretas verificadas. Você pode ocultar seu nome.",
+      "fr": "Avis provenant d’achats directs vérifiés. Vous pouvez masquer votre nom."
+    },
+    "CableMint account or checkout email": {
+      "es": "Correo de tu cuenta CableMint o de compra",
+      "pt-BR": "E-mail da conta CableMint ou da compra",
+      "fr": "Adresse e-mail du compte CableMint ou de l’achat"
+    },
+    "Password (for existing CableMint accounts)": {
+      "es": "Contraseña (para cuentas CableMint existentes)",
+      "pt-BR": "Senha (para contas CableMint existentes)",
+      "fr": "Mot de passe (pour les comptes CableMint existants)"
+    },
+    "Your CableMint password": {
+      "es": "Tu contraseña de CableMint",
+      "pt-BR": "Sua senha da CableMint",
+      "fr": "Votre mot de passe CableMint"
+    },
+    "Sign in with my CableMint account": {
+      "es": "Iniciar sesión con mi cuenta CableMint",
+      "pt-BR": "Entrar com minha conta CableMint",
+      "fr": "Me connecter avec mon compte CableMint"
+    },
+    "Or email me a sign-in link": {
+      "es": "O enviarme un enlace de inicio de sesión por correo",
+      "pt-BR": "Ou enviar um link de acesso por e-mail",
+      "fr": "Ou m’envoyer un lien de connexion par e-mail"
+    },
+    "Already have a CableMint account?": {
+      "es": "¿Ya tienes una cuenta CableMint?",
+      "pt-BR": "Já tem uma conta CableMint?",
+      "fr": "Vous avez déjà un compte CableMint ?"
+    },
+    "Sign in to your account": {
+      "es": "Inicia sesión en tu cuenta",
+      "pt-BR": "Entre na sua conta",
+      "fr": "Connectez-vous à votre compte"
+    },
+    ". Otherwise, use the email link above. Use the same email as your Dodo checkout.": {
+      "es": ". De lo contrario, usa el enlace por correo de arriba. Usa el mismo correo que usaste para comprar mediante Dodo.",
+      "pt-BR": ". Caso contrário, use o link de e-mail acima. Use o mesmo e-mail utilizado na compra pelo Dodo.",
+      "fr": ". Sinon, utilisez le lien par e-mail ci-dessus. Utilisez la même adresse que lors de l’achat via Dodo."
+    },
+    "Sign out": {
+      "es": "Cerrar sesión",
+      "pt-BR": "Sair",
+      "fr": "Se déconnecter"
+    },
+    "Your rating": {
+      "es": "Tu valoración",
+      "pt-BR": "Sua avaliação",
+      "fr": "Votre note"
+    },
+    "Choose stars": {
+      "es": "Elige las estrellas",
+      "pt-BR": "Escolha as estrelas",
+      "fr": "Choisissez une note"
+    },
+    "★★★★★ — 5 stars": {
+      "es": "★★★★★ — 5 estrellas",
+      "pt-BR": "★★★★★ — 5 estrelas",
+      "fr": "★★★★★ — 5 étoiles"
+    },
+    "★★★★☆ — 4 stars": {
+      "es": "★★★★☆ — 4 estrellas",
+      "pt-BR": "★★★★☆ — 4 estrelas",
+      "fr": "★★★★☆ — 4 étoiles"
+    },
+    "★★★☆☆ — 3 stars": {
+      "es": "★★★☆☆ — 3 estrellas",
+      "pt-BR": "★★★☆☆ — 3 estrelas",
+      "fr": "★★★☆☆ — 3 étoiles"
+    },
+    "★★☆☆☆ — 2 stars": {
+      "es": "★★☆☆☆ — 2 estrellas",
+      "pt-BR": "★★☆☆☆ — 2 estrelas",
+      "fr": "★★☆☆☆ — 2 étoiles"
+    },
+    "★☆☆☆☆ — 1 star": {
+      "es": "★☆☆☆☆ — 1 estrella",
+      "pt-BR": "★☆☆☆☆ — 1 estrela",
+      "fr": "★☆☆☆☆ — 1 étoile"
+    },
+    "Post anonymously (show “Anonymous” instead of my name)": {
+      "es": "Publicar de forma anónima (mostrar «Anónimo» en lugar de mi nombre)",
+      "pt-BR": "Publicar anonimamente (exibir “Anônimo” em vez do meu nome)",
+      "fr": "Publier anonymement (afficher « Anonyme » à la place de mon nom)"
+    },
+    "Public display name": {
+      "es": "Nombre público",
+      "pt-BR": "Nome público",
+      "fr": "Nom affiché publiquement"
+    },
+    "Your name": {
+      "es": "Tu nombre",
+      "pt-BR": "Seu nome",
+      "fr": "Votre nom"
+    },
+    "Written review (optional)": {
+      "es": "Reseña escrita (opcional)",
+      "pt-BR": "Avaliação por escrito (opcional)",
+      "fr": "Avis écrit (facultatif)"
+    },
+    "How did this tool work for you?": {
+      "es": "¿Qué tal te funcionó esta herramienta?",
+      "pt-BR": "Como essa ferramenta funcionou para você?",
+      "fr": "Comment cet outil vous a-t-il été utile ?"
+    },
+    "Submit review": {
+      "es": "Enviar reseña",
+      "pt-BR": "Enviar avaliação",
+      "fr": "Publier l’avis"
+    },
+    "Bought before reviews were added? Verify your purchase": {
+      "es": "¿Compraste antes de que se añadieran las reseñas? Verifica tu compra",
+      "pt-BR": "Comprou antes da inclusão das avaliações? Verifique sua compra",
+      "fr": "Vous avez acheté avant l’ajout des avis ? Vérifiez votre achat"
+    },
+    "If your purchase does not appear as verified, enter the payment ID from your Dodo receipt. We will check the payment securely with Dodo. Your payment details will not be public.": {
+      "es": "Si tu compra no aparece como verificada, introduce el ID de pago de tu recibo Dodo. Comprobaremos el pago de forma segura con Dodo. Tus datos de pago no serán públicos.",
+      "pt-BR": "Se sua compra não aparecer como verificada, informe o ID do pagamento no recibo Dodo. Verificaremos o pagamento com segurança junto à Dodo. Seus dados de pagamento não serão públicos.",
+      "fr": "Si votre achat n’apparaît pas comme vérifié, saisissez l’identifiant de paiement figurant sur votre reçu Dodo. Nous vérifierons le paiement de manière sécurisée auprès de Dodo. Vos données de paiement ne seront pas publiques."
+    },
+    "Dodo payment ID": {
+      "es": "ID de pago Dodo",
+      "pt-BR": "ID de pagamento Dodo",
+      "fr": "Identifiant de paiement Dodo"
+    },
+    "Verify my earlier purchase": {
+      "es": "Verificar mi compra anterior",
+      "pt-BR": "Verificar minha compra anterior",
+      "fr": "Vérifier mon achat précédent"
+    },
+    "pay_...": {
+      "es": "pay_...",
+      "pt-BR": "pay_...",
+      "fr": "pay_..."
+    },
+    "Buy direct ↗": {
+      "es": "Compra directa ↗",
+      "pt-BR": "Comprar direto ↗",
+      "fr": "Acheter directement ↗"
+    },
+    "Buy {title} directly via Dodo Payments": {
+      "es": "Comprar {title} directamente mediante Dodo Payments",
+      "pt-BR": "Comprar {title} diretamente pelo Dodo Payments",
+      "fr": "Acheter {title} directement via Dodo Payments"
+    },
+    "Showing all {visible} tools": {
+      "es": "Mostrando las {visible} herramientas",
+      "pt-BR": "Exibindo as {visible} ferramentas",
+      "fr": "Les {visible} outils sont affichés"
+    },
+    "Showing {visible} of {total} tools": {
+      "es": "Mostrando {visible} de {total} herramientas",
+      "pt-BR": "Exibindo {visible} de {total} ferramentas",
+      "fr": "{visible} outils affichés sur {total}"
+    },
+    "Signed in:": {
+      "es": "Has iniciado sesión:",
+      "pt-BR": "Você entrou como:",
+      "fr": "Connecté :"
+    },
+    "{average} / 5 · {count} review": {
+      "es": "{average} / 5 · {count} reseña",
+      "pt-BR": "{average} / 5 · {count} avaliação",
+      "fr": "{average} / 5 · {count} avis"
+    },
+    "{average} / 5 · {count} reviews": {
+      "es": "{average} / 5 · {count} reseñas",
+      "pt-BR": "{average} / 5 · {count} avaliações",
+      "fr": "{average} / 5 · {count} avis"
+    },
+    "No reviews yet": {
+      "es": "Aún no hay reseñas",
+      "pt-BR": "Ainda não há avaliações",
+      "fr": "Aucun avis pour le moment"
+    },
+    "No reviews yet. Be the first verified buyer to leave one.": {
+      "es": "Aún no hay reseñas. Sé el primer comprador verificado en dejar una.",
+      "pt-BR": "Ainda não há avaliações. Seja o primeiro comprador verificado a avaliar.",
+      "fr": "Aucun avis pour le moment. Soyez le premier acheteur vérifié à en publier un."
+    },
+    "✓ Verified purchase ·": {
+      "es": "✓ Compra verificada ·",
+      "pt-BR": "✓ Compra verificada ·",
+      "fr": "✓ Achat vérifié ·"
+    },
+    "Unable to load reviews right now.": {
+      "es": "No se pudieron cargar las reseñas en este momento.",
+      "pt-BR": "Não foi possível carregar as avaliações no momento.",
+      "fr": "Impossible de charger les avis pour le moment."
+    },
+    "Read / write reviews": {
+      "es": "Leer / escribir reseñas",
+      "pt-BR": "Ler / escrever avaliações",
+      "fr": "Lire / rédiger un avis"
+    },
+    "Reviews —": {
+      "es": "Reseñas —",
+      "pt-BR": "Avaliações —",
+      "fr": "Avis —"
+    },
+    "Enter your CableMint email and password.": {
+      "es": "Introduce tu correo y contraseña de CableMint.",
+      "pt-BR": "Informe seu e-mail e senha da CableMint.",
+      "fr": "Saisissez votre adresse e-mail et votre mot de passe CableMint."
+    },
+    "Signing in to CableMint…": {
+      "es": "Iniciando sesión en CableMint…",
+      "pt-BR": "Entrando na CableMint…",
+      "fr": "Connexion à CableMint…"
+    },
+    "Signed in. Your purchase will be checked when you submit a review.": {
+      "es": "Sesión iniciada. Tu compra se verificará al enviar la reseña.",
+      "pt-BR": "Login realizado. Sua compra será verificada ao enviar a avaliação.",
+      "fr": "Vous êtes connecté. Votre achat sera vérifié lors de la publication de votre avis."
+    },
+    "Could not sign in. Check your email and password or try again.": {
+      "es": "No se pudo iniciar sesión. Verifica tu correo y contraseña o vuelve a intentarlo.",
+      "pt-BR": "Não foi possível entrar. Verifique seu e-mail e senha ou tente novamente.",
+      "fr": "Connexion impossible. Vérifiez votre adresse e-mail et votre mot de passe ou réessayez."
+    },
+    "Enter your purchase email.": {
+      "es": "Introduce el correo de tu compra.",
+      "pt-BR": "Informe o e-mail da sua compra.",
+      "fr": "Saisissez l’adresse e-mail utilisée pour l’achat."
+    },
+    "Sending sign-in email…": {
+      "es": "Enviando correo de inicio de sesión…",
+      "pt-BR": "Enviando e-mail de acesso…",
+      "fr": "Envoi de l’e-mail de connexion…"
+    },
+    "Check your inbox for a secure sign-in link, then return here.": {
+      "es": "Revisa tu bandeja de entrada para encontrar el enlace seguro de inicio de sesión y vuelve aquí.",
+      "pt-BR": "Confira sua caixa de entrada para acessar o link seguro e volte aqui.",
+      "fr": "Consultez votre boîte de réception pour trouver le lien de connexion sécurisé, puis revenez ici."
+    },
+    "Could not send sign-in link:": {
+      "es": "No se pudo enviar el enlace de inicio de sesión:",
+      "pt-BR": "Não foi possível enviar o link de acesso:",
+      "fr": "Impossible d’envoyer le lien de connexion :"
+    },
+    "Signed out.": {
+      "es": "Sesión cerrada.",
+      "pt-BR": "Você saiu.",
+      "fr": "Vous êtes déconnecté."
+    },
+    "Sign in with your checkout email first.": {
+      "es": "Primero inicia sesión con el correo de tu compra.",
+      "pt-BR": "Primeiro, entre com o e-mail da sua compra.",
+      "fr": "Connectez-vous d’abord avec l’adresse e-mail utilisée pour l’achat."
+    },
+    "Verifying your payment with Dodo…": {
+      "es": "Verificando tu pago con Dodo…",
+      "pt-BR": "Verificando seu pagamento com a Dodo…",
+      "fr": "Vérification de votre paiement auprès de Dodo…"
+    },
+    "Verification failed": {
+      "es": "No se pudo verificar la compra",
+      "pt-BR": "Falha na verificação da compra",
+      "fr": "Échec de la vérification"
+    },
+    "Purchase verified! You can now submit your review.": {
+      "es": "¡Compra verificada! Ya puedes enviar tu reseña.",
+      "pt-BR": "Compra verificada! Agora você pode enviar sua avaliação.",
+      "fr": "Achat vérifié ! Vous pouvez maintenant publier votre avis."
+    },
+    "Please sign in again.": {
+      "es": "Vuelve a iniciar sesión.",
+      "pt-BR": "Entre novamente.",
+      "fr": "Veuillez vous reconnecter."
+    },
+    "Checking purchase and saving your review…": {
+      "es": "Verificando la compra y guardando tu reseña…",
+      "pt-BR": "Verificando a compra e salvando sua avaliação…",
+      "fr": "Vérification de l’achat et enregistrement de votre avis…"
+    },
+    "Unable to save review": {
+      "es": "No se pudo guardar la reseña",
+      "pt-BR": "Não foi possível salvar a avaliação",
+      "fr": "Impossible d’enregistrer l’avis"
+    },
+    "Thanks! Your verified review has been saved.": {
+      "es": "¡Gracias! Tu reseña verificada se guardó.",
+      "pt-BR": "Obrigado! Sua avaliação verificada foi salva.",
+      "fr": "Merci ! Votre avis vérifié a bien été enregistré."
+    },
+    "Show password": {
+      "es": "Mostrar contraseña",
+      "pt-BR": "Mostrar senha",
+      "fr": "Afficher le mot de passe"
+    },
+    "Sign-in options": {
+      "es": "Opciones de inicio de sesión",
+      "pt-BR": "Opções de login",
+      "fr": "Options de connexion"
+    },
+    "Remember me": {
+      "es": "Recordarme",
+      "pt-BR": "Lembrar de mim",
+      "fr": "Rester connecté"
+    },
+    "Remember email": {
+      "es": "Recordar correo",
+      "pt-BR": "Lembrar e-mail",
+      "fr": "Mémoriser l’e-mail"
+    },
+    "Save password with my browser": {
+      "es": "Guardar contraseña en mi navegador",
+      "pt-BR": "Salvar senha no meu navegador",
+      "fr": "Enregistrer le mot de passe dans mon navigateur"
+    },
+    "Your browser or password manager handles password saving and autofill.": {
+      "es": "Tu navegador o gestor de contraseñas se encarga de guardarlas y completarlas automáticamente.",
+      "pt-BR": "Seu navegador ou gerenciador de senhas cuida do salvamento e preenchimento automático.",
+      "fr": "Votre navigateur ou gestionnaire de mots de passe gère leur enregistrement et remplissage automatique."
+    },
+    "·": {
+      "es": "·",
+      "pt-BR": "·",
+      "fr": "·"
+    },
+    "you@example.com": {
+      "es": "tu@ejemplo.com",
+      "pt-BR": "voce@exemplo.com",
+      "fr": "vous@exemple.com"
+    },
+    "☆☆☆☆☆": {
+      "es": "☆☆☆☆☆",
+      "pt-BR": "☆☆☆☆☆",
+      "fr": "☆☆☆☆☆"
+    },
+    "Hide password": {
+      "es": "Ocultar contraseña",
+      "pt-BR": "Ocultar senha",
+      "fr": "Masquer le mot de passe"
     }
   }
 }

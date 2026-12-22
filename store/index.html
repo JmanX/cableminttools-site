@@ -93,6 +93,15 @@ a{color:inherit;text-decoration:none}button,input{font:inherit}button{cursor:poi
 .faqs{background:#fff;padding:20px 26px;border:1px solid #dce9e2;border-radius:17px;box-shadow:0 12px 35px #0c29270b}.faq-title{margin:0 0 4px!important;font-size:20px!important;letter-spacing:-.025em!important;color:var(--ink)!important}
 .faqs details{border-bottom:1px solid #e8efeb;padding:16px 0}.faqs details:last-child{border-bottom:0}.faqs summary{font-size:13px;font-weight:850;color:#214640;cursor:pointer;list-style:none;display:flex;align-items:center;justify-content:space-between;gap:18px}.faqs summary::-webkit-details-marker{display:none}.faqs summary:after{content:"+";color:#169461;font-size:19px}.faqs details[open] summary:after{content:"−"}.faqs details p{font-size:12px;color:#617976;line-height:1.7;margin:11px 0 0}.faqs a{text-decoration:underline;color:#127951}
 .site-footer{background:#0c222b;color:#c2d5d1;padding:35px 0}
+html.cm-theme-store[data-cm-locale] .site-footer .cm-language-note{color:#c2d5d1;border-color:#3d5757}
+html.cm-theme-store[data-cm-locale] .nav-shop{white-space:normal;text-align:center}
+html.cm-theme-store[data-cm-locale] .mock-row{grid-template-columns:34px minmax(0,1fr) minmax(68px,auto)}
+html.cm-theme-store[data-cm-locale] .mock-title>*{min-width:0}
+html.cm-theme-store[data-cm-locale] .mock-footer{flex-wrap:wrap;gap:6px 12px}
+html.cm-theme-store[data-cm-locale] .art-bottomline{max-width:calc(100% - 40px);overflow-wrap:anywhere}
+html.cm-theme-store[data-cm-locale] .ribbon{max-width:90%}
+@media(max-width:580px){html.cm-theme-store[data-cm-locale] .mock-row{grid-template-columns:29px minmax(0,1fr) minmax(55px,auto)}html.cm-theme-store[data-cm-locale] .mock-row .done{font-size:8px}html.cm-theme-store[data-cm-locale] .nav-right{padding-bottom:4px}}
+
 .footer-layout{display:flex;gap:24px;justify-content:space-between;align-items:start;flex-wrap:wrap}.footer-brand{display:inline-flex;gap:10px;align-items:center;font-weight:900;font-size:16px;color:#fff}.footer-brand img{height:34px;width:34px}.footer-note{font-size:12px;max-width:340px;color:#a7c0b9}.footer-links{display:flex;gap:19px;flex-wrap:wrap;font-size:12px;font-weight:800}.footer-links a:hover{color:#78e2b0}
 .notice{padding:12px 0;background:#fff2db;color:#705523;font-size:12px;border-bottom:1px solid #eddbb7}
 @media(min-width:1250px){.art-stamp{right:-10px}}
@@ -132,8 +141,15 @@ a{color:inherit;text-decoration:none}button,input{font:inherit}button{cursor:poi
 #cm-review-status{font-size:13px;font-weight:650}
 </style>
 <link rel="stylesheet" href="/cablemint-actions.css?v=20261221-mint-1">
+<link rel="stylesheet" href="/site-language.css?v=4">
+<link rel="alternate" hreflang="en" href="https://cableminttools.com/store/">
+<link rel="alternate" hreflang="es" href="https://cableminttools.com/es/store/">
+<link rel="alternate" hreflang="pt-BR" href="https://cableminttools.com/pt-br/store/">
+<link rel="alternate" hreflang="fr" href="https://cableminttools.com/fr/store/">
+<link rel="alternate" hreflang="x-default" href="https://cableminttools.com/store/">
 </head>
 <body>
+<nav class="cm-languages" aria-label="Language"><a href="/store/" hreflang="en" lang="en" aria-current="page">English</a><a href="/es/store/" hreflang="es" lang="es">Español</a><a href="/pt-br/store/" hreflang="pt-BR" lang="pt-BR">Português (Brasil)</a><a href="/fr/store/" hreflang="fr" lang="fr">Français</a></nav><script src="/site-locale.js?v=1"></script>
 <a class="skip" href="#catalog">Skip to products</a>
 <header class="site-header"><nav class="wrap nav" aria-label="Main navigation">
 <a class="brand" href="/" aria-label="CableMint Tools home"><img src="/logo.png" width="43" height="43" alt=""><span>CableMint Tools</span></a>

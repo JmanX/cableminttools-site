@@ -13,14 +13,14 @@ def once(old,new):
  global src
  assert src.count(old)==1,(old,src.count(old))
  src=src.replace(old,new,1)
-if '/field-tools/calculator-language.js?v=2' not in src:
+if '/field-tools/calculator-language.js?v=' not in src:
  once('</head>','<link rel="stylesheet" href="/site-language.css?v=4">\n</head>')
  once('<script>\nconst ', '<script>\nconst ') if False else None
  # Place script after the body is constructed, before application code starts.
  once('<script>\n', '<script>\n') if False else None
  m=re.search(r'<script>\s*\n', src[src.index('</footer>'):]); assert m
  at=src.index('</footer>')+m.start()
- src=src[:at]+'<script src="/field-tools/calculator-language.js?v=2"></script>\n'+src[at:]
+ src=src[:at]+'<script src="/field-tools/calculator-language.js?v=3"></script>\n'+src[at:]
  # If a localization script cannot load, the original functionality remains.
  once("function setMetrics(id,vals){const metrics=$(id).querySelectorAll('.metric strong');vals.forEach((v,i)=>{if(metrics[i])metrics[i].innerHTML=v})}",
  """function calcT(s){return window.CableMintCalculatorLanguage?.translate(s)||s}
@@ -45,6 +45,13 @@ if '/field-tools/calculator-language.js?v=2' not in src:
  dest=out/p;dest.parent.mkdir(parents=True,exist_ok=True);dest.write_text(src)
 else:
  dest=out/p;dest.parent.mkdir(parents=True,exist_ok=True);dest.write_text(src)
+# Localized navigation only; preserve the strict auth return target, formulas, data and IDs.
+src=re.sub(r'/field-tools/calculator-language\.js\?v=\d+', '/field-tools/calculator-language.js?v=3',src)
+old='link.href=offer.url;link.textContent=calcT(offer.label)'
+new='link.href=window.CableMintCalculatorLanguage?.storeUrl?.(offer.url)||offer.url;link.textContent=calcT(offer.label)'
+if old in src: src=src.replace(old,new,1)
+assert new in src
+dest.write_text(src)
 # Catalog is emitted as a standalone script; no network translation requests,
 # no user-entered text is passed to the dictionary and no stored values are changed.
 maps={k:{**{key:v[k] for key,v in C['attributes'].items() if k in v}, **{key:v[k] for key,v in C[p].items()}} for k in ('es','pt-BR','fr')}
@@ -106,7 +113,14 @@ function canonicalMetric(m){
  const labelText=Array.from(label.childNodes).map(n=>originals.get(n)||n.textContent).join('').trim();
  return labelText+': '+(originals.get(value)||value.textContent.trim());
 }
-window.CableMintCalculatorLanguage={translate,localizeMetric,canonicalMetric};
+function storeUrl(value){
+ try{
+  const u=new URL(value,location.origin);
+  if(u.origin===location.origin && u.pathname==='/store/' && !u.search) return '/'+prefixes[code]+'store/'+u.hash;
+ }catch{}
+ return value;
+}
+window.CableMintCalculatorLanguage={translate,localizeMetric,canonicalMetric,storeUrl};
 const mode=document.getElementById('calculatorsMode');
 if(!mode)return;
 const nav=document.createElement('nav');nav.className='cm-languages';
@@ -144,6 +158,7 @@ if(home){home.href='/'+prefixes[code];home.lang=code;}
 for(const a of mode.querySelectorAll('a[href]')){
  const u=new URL(a.href,location.origin);
  if(u.origin===location.origin && ['/device-capture/','/company-plan/'].includes(u.pathname))a.href='/'+prefixes[code]+u.pathname.slice(1)+u.hash;
+ if(u.origin===location.origin && u.pathname==='/store/' && !u.search)a.href=storeUrl(a.href);
 }
 const note=document.createElement('p');note.className='cm-language-note';note.lang=code;note.textContent=introductions[code];
 mode.append(note);

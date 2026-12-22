@@ -654,7 +654,7 @@ html:not([lang="en"]) :is(.accountactions button,.accountactions a,.workspaceact
 
 </div></main>
 <footer><div class="wrap">CableMint Field Tools<span class="footer-calculators"> · Calculations are planning aids, not engineering approval.</span></div></footer>
-<script src="/field-tools/calculator-language.js?v=2"></script>
+<script src="/field-tools/calculator-language.js?v=3"></script>
 <script>
 const $=id=>document.getElementById(id);
 const SUPABASE_URL='https://kgbrhdjbeosljpwghxte.supabase.co';
@@ -1158,7 +1158,7 @@ function showCalculatedOffer(tool){
  if(!box){
   box=document.createElement('div');box.className='cm-result-offer';
   const title=document.createElement('strong'),description=document.createElement('p'),link=document.createElement('a');
-  title.textContent=calcT(offer.title);description.textContent=calcT(offer.description);link.href=offer.url;link.textContent=calcT(offer.label)+' →';
+  title.textContent=calcT(offer.title);description.textContent=calcT(offer.description);link.href=window.CableMintCalculatorLanguage?.storeUrl?.(offer.url)||offer.url;link.textContent=calcT(offer.label)+' →';
   link.addEventListener('click',()=>{if(typeof gtag==='function')gtag('event','select_item',{item_list_name:'field_tool_result',item_id:tool,link_url:link.href});});
   box.append(title,description,link);card.appendChild(box);
  }

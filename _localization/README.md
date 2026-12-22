@@ -1,4 +1,4 @@
-# CableMint marketing localization · phase 3
+# CableMint marketing localization · phase 4
 
 English is authoritative. Phase 3 adds static translated Pricing pages, localized account and Personal Workspace controls and feedback in Field Tools, and shared locale preference cm_site_locale. Current calculation formulas, project data and device IDs, existing auth, protected data access, and checkout payloads are unchanged. PDF contents, stored results, certain scanner/provider messages, password recovery destination, and recordings remain in English. The Company workspace is independently deployed and not altered here; see COMPANY-HANDOFF.md and company-workspace-catalog.json. Native-language review remains pending.
 
@@ -29,3 +29,5 @@ English is authoritative. Phase 3 adds static translated Pricing pages, localize
 | Fiber optic | Fibra óptica | Fibra óptica | Fibre optique |
 
 Terminology references (technical vocabulary, not translations of CableMint copy): Cisco Spanish PoE documentation; Axis technical guides in Spanish, Brazilian Portuguese and French: https://help.axis.com/es-es/axis-os-web-interface-help , https://help.axis.com/pt-br/axis-p1368-e , https://help.axis.com/fr-fr/axis-p1265 . Native-speaker review pending, especially French and Brazilian Portuguese. Preserve identifiers and exact customer-entered values; do not translate model numbers, MAC addresses, serials, IDs or protocol acronyms.
+
+Phase 4 adds translated storefronts (Spanish, Brazilian Portuguese, French). Static page labels and dynamic review UI live in the keyed catalog; store_scripts.py localizes only presentation during generation. The nine SKU IDs, prices, checkout URLs, review API, canonical purchase success and sign-in return routes, and analytics events are unchanged. Downloaded files, provider checkout, purchase success and provider errors may remain in English. The Field Tools store links now follow the selected language.
